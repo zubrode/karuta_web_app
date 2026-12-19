@@ -11,6 +11,18 @@
   }
 }
 
+/* Escala global al ~80% para que todo quepa holgado con zoom 100% del navegador */
+html {
+  font-size: 12.8px;
+}
+
+/* En pantallas grandes muy anchas o si quieres aún más aire en portátil pequeño */
+@media (max-height: 760px) {
+  html {
+    font-size: 12px;
+  }
+}
+
 /* Tipografías clásicas por idioma */
 .font-jp {
   font-family: 'Shippori Mincho', serif;
