@@ -1,0 +1,6705 @@
+[
+  {
+    "id": "jp-001",
+    "deck": "jp",
+    "number": 1,
+    "author": {
+      "name": "Tenji Tennō",
+      "nativeName": "天智天皇"
+    },
+    "kimariji": {
+      "text": "あきの",
+      "display": "秋の",
+      "length": 3
+    },
+    "kamiNoKu": {
+      "lines": [
+        "秋の田の",
+        "かりほの庵の",
+        "苫をあらみ"
+      ],
+      "kana": "あきのたの かりほのいほの とまをあらみ",
+      "romaji": "Aki no ta no / kariho no io no / toma o arami"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "わが衣手は",
+        "露にぬれつつ"
+      ],
+      "kana": "わがころもでは つゆにぬれつつ",
+      "romaji": "Waga koromode wa / tsuyu ni nuretsutsu"
+    },
+    "notes": "En la choza provisional de los campos de arroz en otoño, el techo de paja es tan ralo que mis mangas se empapan de rocío.",
+    "audio": {
+      "src": "/audio/jp/jp-001.mp3",
+      "durationMs": 26514
+    }
+  },
+  {
+    "id": "jp-002",
+    "deck": "jp",
+    "number": 2,
+    "author": {
+      "name": "Jitō Tennō",
+      "nativeName": "持統天皇"
+    },
+    "kimariji": {
+      "text": "はるす",
+      "display": "春過",
+      "length": 3
+    },
+    "kamiNoKu": {
+      "lines": [
+        "春過ぎて",
+        "夏来にけらし",
+        "白妙の"
+      ],
+      "kana": "はるすぎて なつきにけらし しろたへの",
+      "romaji": "Haru sugite / natsu kinikerashi / shirotae no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "衣ほすてふ",
+        "天の香具山"
+      ],
+      "kana": "ころもほすてふ あまのかぐやま",
+      "romaji": "Koromo hosu chō / Ama no Kaguyama"
+    },
+    "notes": "Parece que la primavera ha pasado y ya ha llegado el verano, pues tienden a secar ropas blancas en el monte celestial Kaguyama.",
+    "audio": {
+      "src": "/audio/jp/jp-002.mp3",
+      "durationMs": 26749
+    }
+  },
+  {
+    "id": "jp-003",
+    "deck": "jp",
+    "number": 3,
+    "author": {
+      "name": "Kakinomoto no Hitomaro",
+      "nativeName": "柿本人麻呂"
+    },
+    "kimariji": {
+      "text": "あし",
+      "display": "あし",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あしびきの",
+        "山鳥の尾の",
+        "しだり尾の"
+      ],
+      "kana": "あしびきの やまどりのをの しだりをの",
+      "romaji": "Ashibiki no / yamadori no o no / shidari-o no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ながながし夜を",
+        "ひとりかも寝む"
+      ],
+      "kana": "ながながしよを ひとりかもねむ",
+      "romaji": "Naganagashi yo o / hitori kamo nemu"
+    },
+    "notes": "Tan larga como la cola caída de un faisán de montaña es esta noche interminable que tendré que dormir solo.",
+    "audio": {
+      "src": "/audio/jp/jp-003.mp3",
+      "durationMs": 26645
+    }
+  },
+  {
+    "id": "jp-004",
+    "deck": "jp",
+    "number": 4,
+    "author": {
+      "name": "Yamabe no Akahito",
+      "nativeName": "山部赤人"
+    },
+    "kimariji": {
+      "text": "たご",
+      "display": "田子",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "田子の浦に",
+        "うち出でて見れば",
+        "白妙の"
+      ],
+      "kana": "たごのうらに うちいでてみれば しろたへの",
+      "romaji": "Tago no ura ni / uchi-idete mireba / shirotae no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "富士の高嶺に",
+        "雪は降りつつ"
+      ],
+      "kana": "ふじのたかねに ゆきはふりつつ",
+      "romaji": "Fuji no takane ni / yuki wa furitsutsu"
+    },
+    "notes": "Al salir a la bahía de Tago y mirar hacia lo alto, sobre la blanca cumbre del monte Fuji sigue cayendo la nieve.",
+    "audio": {
+      "src": "/audio/jp/jp-004.mp3",
+      "durationMs": 27167
+    }
+  },
+  {
+    "id": "jp-005",
+    "deck": "jp",
+    "number": 5,
+    "author": {
+      "name": "Sarumaru Dayū",
+      "nativeName": "猿丸大夫"
+    },
+    "kimariji": {
+      "text": "おく",
+      "display": "奥",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "奥山に",
+        "紅葉踏みわけ",
+        "鳴く鹿の"
+      ],
+      "kana": "おくやまに もみぢふみわけ なくしかの",
+      "romaji": "Okuyama ni / momiji fumiwake / naku shika no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "声聞く時ぞ",
+        "秋は悲しき"
+      ],
+      "kana": "こゑきくときぞ あきはかなしき",
+      "romaji": "Koe kiku toki zo / aki wa kanashiki"
+    },
+    "notes": "En lo profundo de las montañas, cuando oigo el bramido del ciervo pisando las hojas rojas de arce, siento toda la melancolía del otoño.",
+    "audio": {
+      "src": "/audio/jp/jp-005.mp3",
+      "durationMs": 27716
+    }
+  },
+  {
+    "id": "jp-006",
+    "deck": "jp",
+    "number": 6,
+    "author": {
+      "name": "Chūnagon Yakamochi",
+      "nativeName": "中納言家持"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "かささぎの",
+        "わたせるはしに",
+        "おくしもの"
+      ],
+      "kana": "かささぎの わたせるはしに おくしもの",
+      "romaji": "Kasasagi no / wataseru hashi ni / oku shimo no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "しろきをみれば",
+        "よぞふけにける"
+      ],
+      "kana": "しろきをみれば よぞふけにける",
+      "romaji": "shiroki o mireba / yo zo fukenikeru"
+    },
+    "kimariji": {
+      "text": "かさ",
+      "length": 2,
+      "display": "かさ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-006.mp3",
+      "durationMs": 27507
+    },
+    "notes": "Cuando veo la blanca escarcha posada sobre el puente que tienden las urracas, comprendo cuánto ha avanzado la noche."
+  },
+  {
+    "id": "jp-007",
+    "deck": "jp",
+    "number": 7,
+    "author": {
+      "name": "Abe no Nakamaro",
+      "nativeName": "安倍仲麿"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あまのはら",
+        "ふりさけみれば",
+        "かすがなる"
+      ],
+      "kana": "あまのはら ふりさけみれば かすがなる",
+      "romaji": "Ama no hara / furisake mireba / Kasuga naru"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "みかさのやまに",
+        "いでしつきかも"
+      ],
+      "kana": "みかさのやまに いでしつきかも",
+      "romaji": "Mikasa no yama ni / ideshi tsuki kamo"
+    },
+    "kimariji": {
+      "text": "あまの",
+      "length": 3,
+      "display": "あまの"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-007.mp3",
+      "durationMs": 25887
+    },
+    "notes": "Al alzar la vista hacia la vasta llanura del cielo, pienso si será esta misma luna la que salía sobre el monte Mikasa en Kasuga."
+  },
+  {
+    "id": "jp-008",
+    "deck": "jp",
+    "number": 8,
+    "author": {
+      "name": "Kisen Hōshi",
+      "nativeName": "喜撰法師"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "わがいほは",
+        "みやこのたつみ",
+        "しかぞすむ"
+      ],
+      "kana": "わがいほは みやこのたつみ しかぞすむ",
+      "romaji": "Waga io wa / miyako no tatsumi / shika zo sumu"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "よをうぢやまと",
+        "ひとはいふなり"
+      ],
+      "kana": "よをうぢやまと ひとはいふなり",
+      "romaji": "yo o Ujiyama to / hito wa iu nari"
+    },
+    "kimariji": {
+      "text": "わがい",
+      "length": 3,
+      "display": "わがい"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-008.mp3",
+      "durationMs": 27481
+    },
+    "notes": "Mi ermita está al sureste de la capital y allí vivo en paz; sin embargo, la gente llama a este lugar el monte Uji (el monte de la melancolía)."
+  },
+  {
+    "id": "jp-009",
+    "deck": "jp",
+    "number": 9,
+    "author": {
+      "name": "Ono no Komachi",
+      "nativeName": "小野小町"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "はなのいろは",
+        "うつりにけりな",
+        "いたづらに"
+      ],
+      "kana": "はなのいろは うつりにけりな いたづらに",
+      "romaji": "Hana no iro wa / utsurinikeri na / itazura ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "わがみよにふる",
+        "ながめせしまに"
+      ],
+      "kana": "わがみよにふる ながめせしまに",
+      "romaji": "waga mi yo ni furu / nagame seshi ma ni"
+    },
+    "kimariji": {
+      "text": "はなの",
+      "length": 3,
+      "display": "はなの"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-009.mp3",
+      "durationMs": 27115
+    },
+    "notes": "El color de las flores se ha desvanecido en vano mientras yo dejaba pasar los días contemplando la larga lluvia y el paso de mi vida."
+  },
+  {
+    "id": "jp-010",
+    "deck": "jp",
+    "number": 10,
+    "author": {
+      "name": "Semimaru",
+      "nativeName": "蝉丸"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "これやこの",
+        "ゆくもかへるも",
+        "わかれては"
+      ],
+      "kana": "これやこの ゆくもかへるも わかれては",
+      "romaji": "Kore ya kono / yuku mo kaeru mo / wakarete wa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "しるもしらぬも",
+        "あふさかのせき"
+      ],
+      "kana": "しるもしらぬも あふさかのせき",
+      "romaji": "shiru mo shiranu mo / Ōsaka no seki"
+    },
+    "kimariji": {
+      "text": "これ",
+      "length": 2,
+      "display": "これ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-010.mp3",
+      "durationMs": 26096
+    },
+    "notes": "Este es el célebre paso de Ōsaka (la Colina del Encuentro), donde quienes van y quienes vuelven, conocidos y desconocidos, se separan y se reúnen."
+  },
+  {
+    "id": "jp-011",
+    "deck": "jp",
+    "number": 11,
+    "author": {
+      "name": "Sangi Takamura",
+      "nativeName": "参議篁"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "わたのはら",
+        "やそしまかけて",
+        "こぎいでぬと"
+      ],
+      "kana": "わたのはら やそしまかけて こぎいでぬと",
+      "romaji": "Wata no hara / yasoshima kakete / kogiidenu to"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ひとにはつげよ",
+        "あまのつりぶね"
+      ],
+      "kana": "ひとにはつげよ あまのつりぶね",
+      "romaji": "hito ni wa tsugeyo / ama no tsuribune"
+    },
+    "kimariji": {
+      "text": "わたのはらや",
+      "length": 6,
+      "display": "わたのはらや"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-011.mp3",
+      "durationMs": 26880
+    },
+    "notes": "Oh, barcas de pescadores: decidles a quienes quedan en la capital que ya he zarpado mar adentro rumbo a las ochenta islas del destierro."
+  },
+  {
+    "id": "jp-012",
+    "deck": "jp",
+    "number": 12,
+    "author": {
+      "name": "Sōjō Henjō",
+      "nativeName": "僧正遍昭"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あまつかぜ",
+        "くものかよひぢ",
+        "ふきとぢよ"
+      ],
+      "kana": "あまつかぜ くものかよひぢ ふきとぢよ",
+      "romaji": "Amatsukaze / kumo no kayoiji / fukitoji yo"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "をとめのすがた",
+        "しばしとどめむ"
+      ],
+      "kana": "をとめのすがた しばしとどめむ",
+      "romaji": "otome no sugata / shibashi todomen"
+    },
+    "kimariji": {
+      "text": "あまつ",
+      "length": 3,
+      "display": "あまつ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-012.mp3",
+      "durationMs": 26410
+    },
+    "notes": "Vientos celestiales, soplad y cerrad los senderos entre las nubes para retener un instante más la figura de estas doncellas danzantes."
+  },
+  {
+    "id": "jp-013",
+    "deck": "jp",
+    "number": 13,
+    "author": {
+      "name": "Yōzei-in",
+      "nativeName": "陽成院"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "つくばねの",
+        "みねよりおつる",
+        "みなのがは"
+      ],
+      "kana": "つくばねの みねよりおつる みなのがは",
+      "romaji": "Tsukubane no / mine yori otsuru / Minanogawa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "こひぞつもりて",
+        "ふちとなりぬる"
+      ],
+      "kana": "こひぞつもりて ふちとなりぬる",
+      "romaji": "koi zo tsumorite / fuchi to narinuru"
+    },
+    "kimariji": {
+      "text": "つく",
+      "length": 2,
+      "display": "つく"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-013.mp3",
+      "durationMs": 27193
+    },
+    "notes": "Como las aguas que caen desde la cumbre del monte Tsukuba formando el río Minano, mi amor se ha ido acumulando hasta volverse un abismo profundo."
+  },
+  {
+    "id": "jp-014",
+    "deck": "jp",
+    "number": 14,
+    "author": {
+      "name": "Kawara no Sadaijin",
+      "nativeName": "河原左大臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "みちのくの",
+        "しのぶもぢずり",
+        "たれゆゑに"
+      ],
+      "kana": "みちのくの しのぶもぢずり たれゆゑに",
+      "romaji": "Michinoku no / shinobu mojizuri / tare yue ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "みだれそめにし",
+        "われならなくに"
+      ],
+      "kana": "みだれそめにし われならなくに",
+      "romaji": "midaresomenishi / ware naranaku ni"
+    },
+    "kimariji": {
+      "text": "みち",
+      "length": 2,
+      "display": "みち"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-014.mp3",
+      "durationMs": 26828
+    },
+    "notes": "Como los intrincados dibujos teñidos en las telas de Shinobu en Michinoku, ¿por culpa de quién sino tuya se ha enredado así mi corazón?"
+  },
+  {
+    "id": "jp-015",
+    "deck": "jp",
+    "number": 15,
+    "author": {
+      "name": "Kōkō Tennō",
+      "nativeName": "光孝天皇"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "きみがため",
+        "はるののにいでて",
+        "わかなつむ"
+      ],
+      "kana": "きみがため はるののにいでて わかなつむ",
+      "romaji": "Kimi ga tame / haru no no ni idete / wakana tsumu"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "わがころもでに",
+        "ゆきはふりつつ"
+      ],
+      "kana": "わがころもでに ゆきはふりつつ",
+      "romaji": "waga koromode ni / yuki wa furitsutsu"
+    },
+    "kimariji": {
+      "text": "きみがためは",
+      "length": 6,
+      "display": "きみがためは"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-015.mp3",
+      "durationMs": 26122
+    },
+    "notes": "Por ti salgo a los campos primaverales a recoger tiernos brotes verdes, mientras la nieve sigue cayendo sobre las mangas de mi túnica."
+  },
+  {
+    "id": "jp-016",
+    "deck": "jp",
+    "number": 16,
+    "author": {
+      "name": "Chūnagon Yukihira",
+      "nativeName": "中納言行平"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "たちわかれ",
+        "いなばのやまの",
+        "みねにおふる"
+      ],
+      "kana": "たちわかれ いなばのやまの みねにおふる",
+      "romaji": "Tachiwakare / Inaba no yama no / mine ni ouru"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "まつとしきかば",
+        "いまかへりこむ"
+      ],
+      "kana": "まつとしきかば いまかへりこむ",
+      "romaji": "matsu to shikaba / ima kaerikon"
+    },
+    "kimariji": {
+      "text": "たち",
+      "length": 2,
+      "display": "たち"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-016.mp3",
+      "durationMs": 26645
+    },
+    "notes": "Aunque parta hacia el monte Inaba, si oigo que me esperas como los pinos ('matsu') que crecen en su cima, regresaré de inmediato junto a ti."
+  },
+  {
+    "id": "jp-017",
+    "deck": "jp",
+    "number": 17,
+    "author": {
+      "name": "Ariwara no Narihira Ason",
+      "nativeName": "在原業平朝臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ちはやぶる",
+        "かみよもきかず",
+        "たつたがは"
+      ],
+      "kana": "ちはやぶる かみよもきかず たつたがは",
+      "romaji": "Chihayaburu / kamiyo mo kikazu / Tatsutagawa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "からくれなゐに",
+        "みづくくるとは"
+      ],
+      "kana": "からくれなゐに みづくくるとは",
+      "romaji": "karakurenai ni / mizu kukuru to wa"
+    },
+    "kimariji": {
+      "text": "ちは",
+      "length": 2,
+      "display": "ちは"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-017.mp3",
+      "durationMs": 27585
+    },
+    "notes": "Ni siquiera en la era de los poderosos dioses se oyó jamás algo así: que las aguas del río Tatsuta se tiñeran de un rojo carmesí tan intenso con las hojas de arce."
+  },
+  {
+    "id": "jp-018",
+    "deck": "jp",
+    "number": 18,
+    "author": {
+      "name": "Fujiwara no Toshiyuki Ason",
+      "nativeName": "藤原敏行朝臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "すみのえの",
+        "きしによるなみ",
+        "よるさへや"
+      ],
+      "kana": "すみのえの きしによるなみ よるさへや",
+      "romaji": "Suminoe no / kishi ni yoru nami / yoru sae ya"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ゆめのかよひぢ",
+        "ひとめよくらむ"
+      ],
+      "kana": "ゆめのかよひぢ ひとめよくらむ",
+      "romaji": "yume no kayoiji / hitome yokuran"
+    },
+    "kimariji": {
+      "text": "す",
+      "length": 1,
+      "display": "す"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-018.mp3",
+      "durationMs": 27246
+    },
+    "notes": "Como las olas que se acercan a la costa de Suminoe, ¿acaso incluso de noche, en los senderos de los sueños, evitas las miradas ajenas y no vienes a verme?"
+  },
+  {
+    "id": "jp-019",
+    "deck": "jp",
+    "number": 19,
+    "author": {
+      "name": "Ise",
+      "nativeName": "伊勢"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "なにはがた",
+        "みじかきあしの",
+        "ふしのまも"
+      ],
+      "kana": "なにはがた みじかきあしの ふしのまも",
+      "romaji": "Naniwagata / mijikaki ashi no / fushi no ma mo"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "あはでこのよを",
+        "すぐしてよとや"
+      ],
+      "kana": "あはでこのよを すぐしてよとや",
+      "romaji": "awade kono yo o / sugushite yo to ya"
+    },
+    "kimariji": {
+      "text": "なにはが",
+      "length": 4,
+      "display": "なにはが"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-019.mp3",
+      "durationMs": 26358
+    },
+    "notes": "¿Me pides que pase esta vida sin volver a verte ni siquiera el breve instante que mide el nudo de un corto junco en la bahía de Naniwa?"
+  },
+  {
+    "id": "jp-020",
+    "deck": "jp",
+    "number": 20,
+    "author": {
+      "name": "Motoyoshi Shinnō",
+      "nativeName": "元良親王"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "わびぬれば",
+        "いまはたおなじ",
+        "なにはなる"
+      ],
+      "kana": "わびぬれば いまはたおなじ なにはなる",
+      "romaji": "Wabinureba / ima hata onaji / Naniwa naru"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "みをつくしても",
+        "あはむとぞおもふ"
+      ],
+      "kana": "みをつくしても あはむとぞおもふ",
+      "romaji": "mi o tsukushite mo / awan to zo omou"
+    },
+    "kimariji": {
+      "text": "わび",
+      "length": 2,
+      "display": "わび"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-020.mp3",
+      "durationMs": 28317
+    },
+    "notes": "Consumido por la pena, mi reputación ya da igual: aunque me cueste la vida entera (como las balizas de Naniwa), estoy decidido a volver a verte."
+  },
+  {
+    "id": "jp-021",
+    "deck": "jp",
+    "number": 21,
+    "author": {
+      "name": "Sosei Hōshi",
+      "nativeName": "素性法師"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "いまこむと",
+        "いひしばかりに",
+        "ながつきの"
+      ],
+      "kana": "いまこむと いひしばかりに ながつきの",
+      "romaji": "Ima kon to / iishi bakari ni / nagatsuki no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ありあけのつきを",
+        "まちいでつるかな"
+      ],
+      "kana": "ありあけのつきを まちいでつるかな",
+      "romaji": "ariake no tsuki o / machiidetsuru kana"
+    },
+    "kimariji": {
+      "text": "いまこ",
+      "length": 3,
+      "display": "いまこ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-021.mp3",
+      "durationMs": 28343
+    },
+    "notes": "Solo porque dijiste 'vendré enseguida', he esperado toda la larga noche de otoño hasta ver aparecer la luna del alba."
+  },
+  {
+    "id": "jp-022",
+    "deck": "jp",
+    "number": 22,
+    "author": {
+      "name": "Fun'ya no Yasuhide",
+      "nativeName": "文屋康秀"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ふくからに",
+        "あきのくさきの",
+        "しをるれば"
+      ],
+      "kana": "ふくからに あきのくさきの しをるれば",
+      "romaji": "Fuku kara ni / aki no kusaki no / shiorureba"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "むべやまかぜを",
+        "あらしといふらむ"
+      ],
+      "kana": "むべやまかぜを あらしといふらむ",
+      "romaji": "mube yamakaze o / arashi to iuran"
+    },
+    "kimariji": {
+      "text": "ふ",
+      "length": 1,
+      "display": "ふ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-022.mp3",
+      "durationMs": 28134
+    },
+    "notes": "En cuanto empieza a soplar, marchita las hierbas y los árboles del otoño; con razón al viento de la montaña ('yama' + 'kaze') se le llama tempestad ('arashi')."
+  },
+  {
+    "id": "jp-023",
+    "deck": "jp",
+    "number": 23,
+    "author": {
+      "name": "Ōe no Chisato",
+      "nativeName": "大江千里"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "つきみれば",
+        "ちぢにものこそ",
+        "かなしけれ"
+      ],
+      "kana": "つきみれば ちぢにものこそ かなしけれ",
+      "romaji": "Tsuki mireba / chiji ni mono koso / kanashikere"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "わがみひとつの",
+        "あきにはあらねど"
+      ],
+      "kana": "わがみひとつの あきにはあらねど",
+      "romaji": "waga mi hitotsu no / aki ni wa aranedo"
+    },
+    "kimariji": {
+      "text": "つき",
+      "length": 2,
+      "display": "つき"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-023.mp3",
+      "durationMs": 28343
+    },
+    "notes": "Al contemplar la luna, mil pensamientos melancólicos me invaden, aunque bien sé que el otoño no llega únicamente para mí."
+  },
+  {
+    "id": "jp-024",
+    "deck": "jp",
+    "number": 24,
+    "author": {
+      "name": "Kanke (Sugawara no Michizane)",
+      "nativeName": "菅家"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "このたびは",
+        "ぬさもとりあへず",
+        "たむけやま"
+      ],
+      "kana": "このたびは ぬさもとりあへず たむけやま",
+      "romaji": "Kono tabi wa / nusa mo toriaezu / Tamukeyama"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "もみぢのにしき",
+        "かみのまにまに"
+      ],
+      "kana": "もみぢのにしき かみのまにまに",
+      "romaji": "momiji no nishiki / kami no mani mani"
+    },
+    "kimariji": {
+      "text": "この",
+      "length": 2,
+      "display": "この"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-024.mp3",
+      "durationMs": 28395
+    },
+    "notes": "En este viaje partido con prisa no pude traer ofrendas de seda; aceptad, oh dioses del monte Tamuke, este brocado de hojas otoñales a vuestra voluntad."
+  },
+  {
+    "id": "jp-025",
+    "deck": "jp",
+    "number": 25,
+    "author": {
+      "name": "Sanjō Udaijin",
+      "nativeName": "三条右大臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "なにしおはば",
+        "あふさかやまの",
+        "さねかづら"
+      ],
+      "kana": "なにしおはば あふさかやまの さねかづら",
+      "romaji": "Na ni shi owaba / Ōsakayama no / sanekazura"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ひとにしられで",
+        "くるよしもがな"
+      ],
+      "kana": "ひとにしられで くるよしもがな",
+      "romaji": "hito ni shirarede / kuru yoshi mo gana"
+    },
+    "kimariji": {
+      "text": "なにし",
+      "length": 3,
+      "display": "なにし"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-025.mp3",
+      "durationMs": 26044
+    },
+    "notes": "Si haces honor a tu nombre —enredadera que invita a dormir juntos en la Colina del Encuentro—, ojalá hubiera modo de atraerte hacia mí sin que nadie lo sepa."
+  },
+  {
+    "id": "jp-026",
+    "deck": "jp",
+    "number": 26,
+    "author": {
+      "name": "Teishinkō",
+      "nativeName": "貞信公"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "をぐらやま",
+        "みねのもみぢば",
+        "こころあらば"
+      ],
+      "kana": "をぐらやま みねのもみぢば こころあらば",
+      "romaji": "Ogurayama / mine no momijiba / kokoro araba"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "いまひとたびの",
+        "みゆきまたなむ"
+      ],
+      "kana": "いまひとたびの みゆきまたなむ",
+      "romaji": "ima hitotabi no / miyuki matanan"
+    },
+    "kimariji": {
+      "text": "をぐ",
+      "length": 2,
+      "display": "をぐ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-026.mp3",
+      "durationMs": 26175
+    },
+    "notes": "Oh, hojas otoñales de la cumbre del monte Ogura: si tenéis corazón, esperad sin caer hasta que el emperador vuelva a visitaros una vez más."
+  },
+  {
+    "id": "jp-027",
+    "deck": "jp",
+    "number": 27,
+    "author": {
+      "name": "Chūnagon Kanesuke",
+      "nativeName": "中納言兼輔"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "みかのはら",
+        "わきてながるる",
+        "いづみがは"
+      ],
+      "kana": "みかのはら わきてながるる いづみがは",
+      "romaji": "Mika no hara / wakite nagaruru / Izumigawa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "いつみきとてか",
+        "こひしかるらむ"
+      ],
+      "kana": "いつみきとてか こひしかるらむ",
+      "romaji": "itsu miki tote ka / koishikaruran"
+    },
+    "kimariji": {
+      "text": "みかの",
+      "length": 3,
+      "display": "みかの"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-027.mp3",
+      "durationMs": 28473
+    },
+    "notes": "Como el río Izumi que brota dividiendo la llanura de Mika, ¿cuándo te vi ('itsu miki') para que ahora te eche tanto de menos?"
+  },
+  {
+    "id": "jp-028",
+    "deck": "jp",
+    "number": 28,
+    "author": {
+      "name": "Minamoto no Muneyuki Ason",
+      "nativeName": "源宗于朝臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "やまざとは",
+        "ふゆぞさびしさ",
+        "まさりける"
+      ],
+      "kana": "やまざとは ふゆぞさびしさ まさりける",
+      "romaji": "Yamazato wa / fuyu zo sabishisa / masarikeru"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ひとめもくさも",
+        "かれぬとおもへば"
+      ],
+      "kana": "ひとめもくさも かれぬとおもへば",
+      "romaji": "hitome mo kusa mo / karenu to omoeba"
+    },
+    "kimariji": {
+      "text": "やまざ",
+      "length": 3,
+      "display": "やまざ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-028.mp3",
+      "durationMs": 26018
+    },
+    "notes": "En la aldea de montaña, la soledad se vuelve aún más profunda en invierno, al pensar que tanto las visitas como las hierbas se han marchitado."
+  },
+  {
+    "id": "jp-029",
+    "deck": "jp",
+    "number": 29,
+    "author": {
+      "name": "Ōshikōchi no Mitsune",
+      "nativeName": "凡河内躬恒"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "こころあてに",
+        "をらばやをらむ",
+        "はつしもの"
+      ],
+      "kana": "こころあてに をらばやをらむ はつしもの",
+      "romaji": "Kokoroate ni / oraba ya oran / hatsushimo no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "おきまどはせる",
+        "しらぎくのはな"
+      ],
+      "kana": "おきまどはせる しらぎくのはな",
+      "romaji": "okimadowaseru / shiragiku no hana"
+    },
+    "kimariji": {
+      "text": "こころあ",
+      "length": 4,
+      "display": "こころあ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-029.mp3",
+      "durationMs": 27690
+    },
+    "notes": "Si intento cortar una flor, tendré que hacerlo al azar: la primera escarcha las cubre por igual y me confunde ante los crisantemos blancos."
+  },
+  {
+    "id": "jp-030",
+    "deck": "jp",
+    "number": 30,
+    "author": {
+      "name": "Mibu no Tadamine",
+      "nativeName": "壬生忠岑"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ありあけの",
+        "つれなくみえし",
+        "わかれより"
+      ],
+      "kana": "ありあけの つれなくみえし わかれより",
+      "romaji": "Ariake no / tsurenaku mieshi / wakare yori"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "あかつきばかり",
+        "うきものはなし"
+      ],
+      "kana": "あかつきばかり うきものはなし",
+      "romaji": "akatsuki bakari / uki mono wa nashi"
+    },
+    "kimariji": {
+      "text": "ありあ",
+      "length": 3,
+      "display": "ありあ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-030.mp3",
+      "durationMs": 27011
+    },
+    "notes": "Desde aquella despedida en que la luna del alba me pareció tan fría e indiferente, no hay momento más triste para mí que el amanecer."
+  },
+  {
+    "id": "jp-031",
+    "deck": "jp",
+    "number": 31,
+    "author": {
+      "name": "Sakanoue no Korenori",
+      "nativeName": "坂上是則"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あさぼらけ",
+        "ありあけのつきと",
+        "みるまでに"
+      ],
+      "kana": "あさぼらけ ありあけのつきと みるまでに",
+      "romaji": "Asaborake / ariake no tsuki to / miru made ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "よしののさとに",
+        "ふれるしらゆき"
+      ],
+      "kana": "よしののさとに ふれるしらゆき",
+      "romaji": "Yoshino no sato ni / fureru shirayuki"
+    },
+    "kimariji": {
+      "text": "あさぼらけあ",
+      "length": 6,
+      "display": "あさぼらけあ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-031.mp3",
+      "durationMs": 27272
+    },
+    "notes": "Al despuntar el alba, es tan luminosa que parece la luz de la luna de madrugada esta blanca nieve caída sobre la aldea de Yoshino."
+  },
+  {
+    "id": "jp-032",
+    "deck": "jp",
+    "number": 32,
+    "author": {
+      "name": "Harumichi no Tsuraki",
+      "nativeName": "春道列樹"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "やまがはに",
+        "かぜのかけたる",
+        "しがらみは"
+      ],
+      "kana": "やまがはに かぜのかけたる しがらみは",
+      "romaji": "Yamagawa ni / kaze no kaketaru / shigarami wa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ながれもあへぬ",
+        "もみぢなりけり"
+      ],
+      "kana": "ながれもあへぬ もみぢなりけり",
+      "romaji": "nagare mo aenu / momiji narikeri"
+    },
+    "kimariji": {
+      "text": "やまが",
+      "length": 3,
+      "display": "やまが"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-032.mp3",
+      "durationMs": 27272
+    },
+    "notes": "Ese dique que el viento ha tendido sobre el arroyo de montaña no son ramas entrelazadas, sino hojas de arce que no logran seguir la corriente."
+  },
+  {
+    "id": "jp-033",
+    "deck": "jp",
+    "number": 33,
+    "author": {
+      "name": "Ki no Tomonori",
+      "nativeName": "紀友則"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ひさかたの",
+        "ひかりのどけき",
+        "はるのひに"
+      ],
+      "kana": "ひさかたの ひかりのどけき はるのひに",
+      "romaji": "Hisakata no / hikari nodokeki / haru no hi ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "しづごころなく",
+        "はなのちるらむ"
+      ],
+      "kana": "しづごころなく はなのちるらむ",
+      "romaji": "shizugokoro naku / hana no chiruran"
+    },
+    "kimariji": {
+      "text": "ひさ",
+      "length": 2,
+      "display": "ひさ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-033.mp3",
+      "durationMs": 26984
+    },
+    "notes": "En un día de primavera de luz tan apacible y serena, ¿por qué caerán las flores de cerezo con tanta inquietud y prisa?"
+  },
+  {
+    "id": "jp-034",
+    "deck": "jp",
+    "number": 34,
+    "author": {
+      "name": "Fujiwara no Okikaze",
+      "nativeName": "藤原興風"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "たれをかも",
+        "しるひとにせむ",
+        "たかさごの"
+      ],
+      "kana": "たれをかも しるひとにせむ たかさごの",
+      "romaji": "Tare o ka mo / shiru hito ni sen / Takasago no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "まつもむかしの",
+        "ともならなくに"
+      ],
+      "kana": "まつもむかしの ともならなくに",
+      "romaji": "matsu mo mukashi no / tomo naranaku ni"
+    },
+    "kimariji": {
+      "text": "たれ",
+      "length": 2,
+      "display": "たれ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-034.mp3",
+      "durationMs": 27193
+    },
+    "notes": "¿A quién podré considerar ya un viejo conocido? Ni siquiera el ancestral pino de Takasago es un amigo de mis tiempos pasados."
+  },
+  {
+    "id": "jp-035",
+    "deck": "jp",
+    "number": 35,
+    "author": {
+      "name": "Ki no Tsurayuki",
+      "nativeName": "紀貫之"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ひとはいさ",
+        "こころもしらず",
+        "ふるさとは"
+      ],
+      "kana": "ひとはいさ こころもしらず ふるさとは",
+      "romaji": "Hito wa isa / kokoro mo shirazu / furusato wa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "はなぞむかしの",
+        "かににほひける"
+      ],
+      "kana": "はなぞむかしの かににほひける",
+      "romaji": "hana zo mukashi no / ka ni nioikeru"
+    },
+    "kimariji": {
+      "text": "ひとは",
+      "length": 3,
+      "display": "ひとは"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-035.mp3",
+      "durationMs": 26854
+    },
+    "notes": "No sé si el corazón de las personas habrá cambiado, pero en este antiguo lugar las flores siguen exhalando el mismo aroma de antaño."
+  },
+  {
+    "id": "jp-036",
+    "deck": "jp",
+    "number": 36,
+    "author": {
+      "name": "Kiyohara no Fukayabu",
+      "nativeName": "清原深養父"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "なつのよは",
+        "まだよひながら",
+        "あけぬるを"
+      ],
+      "kana": "なつのよは まだよひながら あけぬるを",
+      "romaji": "Natsu no yo wa / mada yoi nagara / akenuru o"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "くものいづこに",
+        "つきやどるらむ"
+      ],
+      "kana": "くものいづこに つきやどるらむ",
+      "romaji": "kumo no izuko ni / tsuki yadoruran"
+    },
+    "kimariji": {
+      "text": "なつ",
+      "length": 2,
+      "display": "なつ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-036.mp3",
+      "durationMs": 26932
+    },
+    "notes": "La noche de verano amanece cuando aún parece anochecer; ¿en qué rincón de las nubes habrá encontrado refugio tan pronto la luna?"
+  },
+  {
+    "id": "jp-037",
+    "deck": "jp",
+    "number": 37,
+    "author": {
+      "name": "Fun'ya no Asayasu",
+      "nativeName": "文屋朝康"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "しらつゆに",
+        "かぜのふきしく",
+        "あきののは"
+      ],
+      "kana": "しらつゆに かぜのふきしく あきののは",
+      "romaji": "Shiratsuyu ni / kaze no fukishiku / aki no no wa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "つらぬきとめぬ",
+        "たまぞちりける"
+      ],
+      "kana": "つらぬきとめぬ たまぞちりける",
+      "romaji": "tsuranukitomenu / tama zo chirikeru"
+    },
+    "kimariji": {
+      "text": "しら",
+      "length": 2,
+      "display": "しら"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-037.mp3",
+      "durationMs": 27481
+    },
+    "notes": "Cuando el viento barre las gotas de blanco rocío en la pradera otoñal, se dispersan por todas partes como perlas sin hilo que las sujete."
+  },
+  {
+    "id": "jp-038",
+    "deck": "jp",
+    "number": 38,
+    "author": {
+      "name": "Ukon",
+      "nativeName": "右近"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "わすらるる",
+        "みをばおもはず",
+        "ちかひてし"
+      ],
+      "kana": "わすらるる みをばおもはず ちかひてし",
+      "romaji": "Wasuraruru / mi o ba omowazu / chikaiteshi"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ひとのいのちの",
+        "をしくもあるかな"
+      ],
+      "kana": "ひとのいのちの をしくもあるかな",
+      "romaji": "hito no inochi no / oshiku mo aru kana"
+    },
+    "kimariji": {
+      "text": "わすら",
+      "length": 3,
+      "display": "わすら"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-038.mp3",
+      "durationMs": 25887
+    },
+    "notes": "No me importa ser olvidada por ti; lo que de veras me duele y temo es que pierdas la vida como castigo divino por romper tu juramento."
+  },
+  {
+    "id": "jp-039",
+    "deck": "jp",
+    "number": 39,
+    "author": {
+      "name": "Sangi Hitoshi",
+      "nativeName": "参議等"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あさぢふの",
+        "をののしのはら",
+        "しのぶれど"
+      ],
+      "kana": "あさぢふの をののしのはら しのぶれど",
+      "romaji": "Asajifu no / ono no shinohara / shinoburedo"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "あまりてなどか",
+        "ひとのこひしき"
+      ],
+      "kana": "あまりてなどか ひとのこひしき",
+      "romaji": "amarite nado ka / hito no koishiki"
+    },
+    "kimariji": {
+      "text": "あさぢ",
+      "length": 3,
+      "display": "あさぢ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-039.mp3",
+      "durationMs": 26593
+    },
+    "notes": "Como los bambúes enanos ('shino') de la llanura de Ono, intento ocultar ('shinoburedo') mi pasión, pero desborda y no puedo evitar amarte."
+  },
+  {
+    "id": "jp-040",
+    "deck": "jp",
+    "number": 40,
+    "author": {
+      "name": "Taira no Kanemori",
+      "nativeName": "平兼盛"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "しのぶれど",
+        "いろにいでにけり",
+        "わがこひは"
+      ],
+      "kana": "しのぶれど いろにいでにけり わがこひは",
+      "romaji": "Shinoburedo / iro ni idenikeri / waga koi wa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ものやおもふと",
+        "ひとのとふまで"
+      ],
+      "kana": "ものやおもふと ひとのとふまで",
+      "romaji": "mono ya omou to / hito no tou made"
+    },
+    "kimariji": {
+      "text": "しの",
+      "length": 2,
+      "display": "しの"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-040.mp3",
+      "durationMs": 27089
+    },
+    "notes": "Aunque intenté mantenerlo en secreto, mi amor acabó asomando a mi rostro hasta el punto de que la gente me pregunta: '¿En qué estás pensando?'"
+  },
+  {
+    "id": "jp-041",
+    "deck": "jp",
+    "number": 41,
+    "author": {
+      "name": "Mibu no Tadami",
+      "nativeName": "壬生忠見"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "こひすてふ",
+        "わがなはまだき",
+        "たちにけり"
+      ],
+      "kana": "こひすてふ わがなはまだき たちにけり",
+      "romaji": "Koisuchō / waga na wa madaki / tachinikeri"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ひとしれずこそ",
+        "おもひそめしか"
+      ],
+      "kana": "ひとしれずこそ おもひそめしか",
+      "romaji": "hito shirezu koso / omoisomeshika"
+    },
+    "kimariji": {
+      "text": "こひ",
+      "length": 2,
+      "display": "こひ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-041.mp3",
+      "durationMs": 26149
+    },
+    "notes": "El rumor de que estoy enamorado se ha extendido demasiado pronto, cuando apenas acababa de empezar a amarte en el más absoluto secreto."
+  },
+  {
+    "id": "jp-042",
+    "deck": "jp",
+    "number": 42,
+    "author": {
+      "name": "Kiyohara no Motosuke",
+      "nativeName": "清原元輔"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ちぎりきな",
+        "かたみにそでを",
+        "しぼりつつ"
+      ],
+      "kana": "ちぎりきな かたみにそでを しぼりつつ",
+      "romaji": "Chigiriki na / katami ni sode o / shiboritsutsu"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "すゑのまつやま",
+        "なみこさじとは"
+      ],
+      "kana": "すゑのまつやま なみこさじとは",
+      "romaji": "Sue no Matsuyama / nami kosaji to wa"
+    },
+    "kimariji": {
+      "text": "ちぎりき",
+      "length": 4,
+      "display": "ちぎりき"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-042.mp3",
+      "durationMs": 26880
+    },
+    "notes": "Nos juramos, escurriendo juntos nuestras mangas empapadas en lágrimas, que nuestro amor jamás cambiaría, como las olas nunca sobrepasan el monte Sue no Matsu."
+  },
+  {
+    "id": "jp-043",
+    "deck": "jp",
+    "number": 43,
+    "author": {
+      "name": "Chūnagon Atsutada",
+      "nativeName": "権中納言敦忠"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あひみての",
+        "のちのこころに",
+        "くらぶれば"
+      ],
+      "kana": "あひみての のちのこころに くらぶれば",
+      "romaji": "Aimite no / nochi no kokoro ni / kurabureba"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "むかしはものを",
+        "おもはざりけり"
+      ],
+      "kana": "むかしはものを おもはざりけり",
+      "romaji": "mukashi wa mono o / omowazarikeri"
+    },
+    "kimariji": {
+      "text": "あひ",
+      "length": 2,
+      "display": "あひ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-043.mp3",
+      "durationMs": 26593
+    },
+    "notes": "Comparado con la angustia que siente mi corazón después de haber estado contigo, antes de conocerte en verdad no sabía lo que era sufrir de amor."
+  },
+  {
+    "id": "jp-044",
+    "deck": "jp",
+    "number": 44,
+    "author": {
+      "name": "Chūnagon Asatada",
+      "nativeName": "中納言朝忠"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あふことの",
+        "たえてしなくは",
+        "なかなかに"
+      ],
+      "kana": "あふことの たえてしなくは なかなかに",
+      "romaji": "Au koto no / taete shinaku wa / nakanaka ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ひとをもみをも",
+        "うらみざらまし"
+      ],
+      "kana": "ひとをもみをも うらみざらまし",
+      "romaji": "hito o mo mi o mo / uramizaramashi"
+    },
+    "kimariji": {
+      "text": "あふこ",
+      "length": 3,
+      "display": "あふこ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-044.mp3",
+      "durationMs": 27298
+    },
+    "notes": "Si jamás llegáramos a encontrarnos, entonces no tendría motivos para reprocharte tu frialdad ni para lamentarme de mi propia suerte."
+  },
+  {
+    "id": "jp-045",
+    "deck": "jp",
+    "number": 45,
+    "author": {
+      "name": "Kentokukō",
+      "nativeName": "謙徳公"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あはれとも",
+        "いふべきひとは",
+        "おもほえで"
+      ],
+      "kana": "あはれとも いふべきひとは おもほえで",
+      "romaji": "Aware to mo / iu beki hito wa / omoede"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "みのいたづらに",
+        "なりぬべきかな"
+      ],
+      "kana": "みのいたづらに なりぬべきかな",
+      "romaji": "mi no itazura ni / narinubeki kana"
+    },
+    "kimariji": {
+      "text": "あはれ",
+      "length": 3,
+      "display": "あはれ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-045.mp3",
+      "durationMs": 27429
+    },
+    "notes": "No queda nadie de quien pueda esperar una palabra de compasión; así, mi vida está destinada a consumirse en vano."
+  },
+  {
+    "id": "jp-046",
+    "deck": "jp",
+    "number": 46,
+    "author": {
+      "name": "Sone no Yoshitada",
+      "nativeName": "曾禰好忠"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ゆらのとを",
+        "わたるふなびと",
+        "かぢをたえ"
+      ],
+      "kana": "ゆらのとを わたるふなびと かぢをたえ",
+      "romaji": "Yura no to o / wataru funabito / kaji o tae"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ゆくへもしらぬ",
+        "こひのみちかな"
+      ],
+      "kana": "ゆくへもしらぬ こひのみちかな",
+      "romaji": "yukue mo shiranu / koi no michi kana"
+    },
+    "kimariji": {
+      "text": "ゆら",
+      "length": 2,
+      "display": "ゆら"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-046.mp3",
+      "durationMs": 26018
+    },
+    "notes": "Como el barquero que cruza el estrecho de Yura y pierde su remo a la deriva, así avanzo por el camino del amor sin saber adónde me lleva."
+  },
+  {
+    "id": "jp-047",
+    "deck": "jp",
+    "number": 47,
+    "author": {
+      "name": "Egyō Hōshi",
+      "nativeName": "恵慶法師"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "やへむぐら",
+        "しげれるやどの",
+        "さびしきに"
+      ],
+      "kana": "やへむぐら しげれるやどの さびしきに",
+      "romaji": "Yaemugura / shigereru yado no / sabishiki ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ひとこそみえね",
+        "あきはきにけり"
+      ],
+      "kana": "ひとこそみえね あきはきにけり",
+      "romaji": "hito koso miene / aki wa kinikeri"
+    },
+    "kimariji": {
+      "text": "やへ",
+      "length": 2,
+      "display": "やへ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-047.mp3",
+      "durationMs": 26044
+    },
+    "notes": "En esta morada solitaria cubierta por la densa maleza, nadie viene de visita, pero el otoño sí ha llegado puntual."
+  },
+  {
+    "id": "jp-048",
+    "deck": "jp",
+    "number": 48,
+    "author": {
+      "name": "Minamoto no Shigeyuki",
+      "nativeName": "源重之"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "かぜをいたみ",
+        "いはうつなみの",
+        "おのれのみ"
+      ],
+      "kana": "かぜをいたみ いはうつなみの おのれのみ",
+      "romaji": "Kaze o itami / iwa utsu nami no / onore nomi"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "くだけてものを",
+        "おもふころかな"
+      ],
+      "kana": "くだけてものを おもふころかな",
+      "romaji": "kudakete mono o / omou koro kana"
+    },
+    "kimariji": {
+      "text": "かぜを",
+      "length": 3,
+      "display": "かぜを"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-048.mp3",
+      "durationMs": 25078
+    },
+    "notes": "Como las olas azotadas por el viento que se rompen solas contra las rocas impasibles, así se hace pedazos mi corazón por ti."
+  },
+  {
+    "id": "jp-049",
+    "deck": "jp",
+    "number": 49,
+    "author": {
+      "name": "Ōnakatomi no Yoshinobu Ason",
+      "nativeName": "大中臣能宣朝臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "みかきもり",
+        "ゑじのたくひの",
+        "よるはもえ"
+      ],
+      "kana": "みかきもり ゑじのたくひの よるはもえ",
+      "romaji": "Mikakimori / eji no taku hi no / yoru wa moe"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ひるはきえつつ",
+        "ものをこそおもへ"
+      ],
+      "kana": "ひるはきえつつ ものをこそおもへ",
+      "romaji": "hiru wa kietsutsu / mono o koso omoe"
+    },
+    "kimariji": {
+      "text": "みかき",
+      "length": 3,
+      "display": "みかき"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-049.mp3",
+      "durationMs": 26462
+    },
+    "notes": "Como las hogueras de los guardias del palacio imperial, que arden intensamente de noche y se apagan de día, así me consumo pensando en ti."
+  },
+  {
+    "id": "jp-050",
+    "deck": "jp",
+    "number": 50,
+    "author": {
+      "name": "Fujiwara no Yoshitaka",
+      "nativeName": "藤原義孝"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "きみがため",
+        "をしからざりし",
+        "いのちさへ"
+      ],
+      "kana": "きみがため をしからざりし いのちさへ",
+      "romaji": "Kimi ga tame / oshikarazarishi / inochi sae"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ながくもがなと",
+        "おもひけるかな"
+      ],
+      "kana": "ながくもがなと おもひけるかな",
+      "romaji": "nagaku mo gana to / omoikeru kana"
+    },
+    "kimariji": {
+      "text": "きみがためを",
+      "length": 6,
+      "display": "きみがためを"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-050.mp3",
+      "durationMs": 27115
+    },
+    "notes": "Por encontrarte hubiera dado incluso mi vida sin dudarlo; pero ahora que he estado contigo, deseo vivir muchos años más para volver a verte."
+  },
+  {
+    "id": "jp-051",
+    "deck": "jp",
+    "number": 51,
+    "author": {
+      "name": "Fujiwara no Sanekata Ason",
+      "nativeName": "藤原実方朝臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "かくとだに",
+        "えやはいぶきの",
+        "さしもぐさ"
+      ],
+      "kana": "かくとだに えやはいぶきの さしもぐさ",
+      "romaji": "Kaku to dani / eya wa Ibuki no / sashimogusa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "さしもしらじな",
+        "もゆるおもひを"
+      ],
+      "kana": "さしもしらじな もゆるおもひを",
+      "romaji": "sashimo shiraji na / moyuru omoi o"
+    },
+    "kimariji": {
+      "text": "かくと",
+      "length": 3,
+      "display": "かくと"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-051.mp3",
+      "durationMs": 26567
+    },
+    "notes": "Ni siquiera puedo decirte cuánto te amo; como la artemisa del monte Ibuki, seguramente ignoras cuánto arde mi pasión por ti."
+  },
+  {
+    "id": "jp-052",
+    "deck": "jp",
+    "number": 52,
+    "author": {
+      "name": "Fujiwara no Michinobu Ason",
+      "nativeName": "藤原道信朝臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あけぬれば",
+        "くるるものとは",
+        "しりながら"
+      ],
+      "kana": "あけぬれば くるるものとは しりながら",
+      "romaji": "Akenureba / kururu mono to wa / shirinagara"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "なほうらめしき",
+        "あさぼらけかな"
+      ],
+      "kana": "なほうらめしき あさぼらけかな",
+      "romaji": "nao urameshiki / asaborake kana"
+    },
+    "kimariji": {
+      "text": "あけ",
+      "length": 2,
+      "display": "あけ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-052.mp3",
+      "durationMs": 26462
+    },
+    "notes": "Aunque sé bien que cuando amanece volverá a caer la noche para reunirnos, qué amargo me resulta siempre el despuntar del alba."
+  },
+  {
+    "id": "jp-053",
+    "deck": "jp",
+    "number": 53,
+    "author": {
+      "name": "Udaishō Michitsuna no Haha",
+      "nativeName": "右大将道綱母"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "なげきつつ",
+        "ひとりぬるよの",
+        "あくるまは"
+      ],
+      "kana": "なげきつつ ひとりぬるよの あくるまは",
+      "romaji": "Nagekitsutsu / hitori nuru yo no / akuru ma wa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "いかにひさしき",
+        "ものとかはしる"
+      ],
+      "kana": "いかにひさしき ものとかはしる",
+      "romaji": "ika ni hisashiki / mono to ka wa shiru"
+    },
+    "kimariji": {
+      "text": "なげき",
+      "length": 3,
+      "display": "なげき"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-053.mp3",
+      "durationMs": 26044
+    },
+    "notes": "¿Acaso sabes tú cuán interminable se hace el tiempo hasta que amanece en una noche en la que duermo sola entre suspiros?"
+  },
+  {
+    "id": "jp-054",
+    "deck": "jp",
+    "number": 54,
+    "author": {
+      "name": "Gidōsanshi no Haha",
+      "nativeName": "儀同三司母"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "わすれじの",
+        "ゆくすゑまでは",
+        "かたければ"
+      ],
+      "kana": "わすれじの ゆくすゑまでは かたければ",
+      "romaji": "Wasureji no / yukusue made wa / katakereba"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "けふをかぎりの",
+        "いのちともがな"
+      ],
+      "kana": "けふをかぎりの いのちともがな",
+      "romaji": "kyō o kagiri no / inochi to mo gana"
+    },
+    "kimariji": {
+      "text": "わすれ",
+      "length": 3,
+      "display": "わすれ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-054.mp3",
+      "durationMs": 25130
+    },
+    "notes": "Como es difícil que tu promesa de no olvidarme dure hasta un futuro lejano, ojalá mi vida terminara hoy mismo en este instante feliz."
+  },
+  {
+    "id": "jp-055",
+    "deck": "jp",
+    "number": 55,
+    "author": {
+      "name": "Dainagon Kintō",
+      "nativeName": "大納言公任"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "たきのおとは",
+        "たえてひさしく",
+        "なりぬれど"
+      ],
+      "kana": "たきのおとは たえてひさしく なりぬれど",
+      "romaji": "Taki no oto wa / taete hisashiku / narinuredo"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "なこそながれて",
+        "なほきこえけれ"
+      ],
+      "kana": "なこそながれて なほきこえけれ",
+      "romaji": "na koso nagarete / nao kikoekere"
+    },
+    "kimariji": {
+      "text": "たき",
+      "length": 2,
+      "display": "たき"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-055.mp3",
+      "durationMs": 26488
+    },
+    "notes": "Aunque el sonido de esta cascada dejó de oírse hace ya mucho tiempo, su fama sigue fluyendo y resonando todavía hoy."
+  },
+  {
+    "id": "jp-056",
+    "deck": "jp",
+    "number": 56,
+    "author": {
+      "name": "Izumi Shikibu",
+      "nativeName": "和泉式部"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あらざらむ",
+        "このよのほかの",
+        "おもひでに"
+      ],
+      "kana": "あらざらむ このよのほかの おもひでに",
+      "romaji": "Arazaran / kono yo no hoka no / omoide ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "いまひとたびの",
+        "あふこともがな"
+      ],
+      "kana": "いまひとたびの あふこともがな",
+      "romaji": "ima hitotabi no / au koto mo gana"
+    },
+    "kimariji": {
+      "text": "あらざ",
+      "length": 3,
+      "display": "あらざ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-056.mp3",
+      "durationMs": 25809
+    },
+    "notes": "Pronto dejaré de existir en este mundo; como recuerdo para llevarme al más allá, deseo volver a verte una última vez."
+  },
+  {
+    "id": "jp-057",
+    "deck": "jp",
+    "number": 57,
+    "author": {
+      "name": "Murasaki Shikibu",
+      "nativeName": "紫式部"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "めぐりあひて",
+        "みしやそれとも",
+        "わかぬまに"
+      ],
+      "kana": "めぐりあひて みしやそれとも わかぬまに",
+      "romaji": "Meguriaite / mishi ya sore to mo / wakanu ma ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "くもがくれにし",
+        "よはのつきかな"
+      ],
+      "kana": "くもがくれにし よはのつきかな",
+      "romaji": "kumogakurenishi / yowa no tsuki kana"
+    },
+    "kimariji": {
+      "text": "め",
+      "length": 1,
+      "display": "め"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-057.mp3",
+      "durationMs": 27481
+    },
+    "notes": "Tras volver a encontrarnos después de tanto tiempo, antes siquiera de poder reconocerte bien, te ocultaste tras las nubes como la luna de medianoche."
+  },
+  {
+    "id": "jp-058",
+    "deck": "jp",
+    "number": 58,
+    "author": {
+      "name": "Daini no Sanmi",
+      "nativeName": "大弐三位"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ありまやま",
+        "ゐなのささはら",
+        "かぜふけば"
+      ],
+      "kana": "ありまやま ゐなのささはら かぜふけば",
+      "romaji": "Arimayama / Ina no sasahara / kaze fukeba"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "いでそよひとを",
+        "わすれやはする"
+      ],
+      "kana": "いでそよひとを わすれやはする",
+      "romaji": "ide soyo hito o / wasure ya wa suru"
+    },
+    "kimariji": {
+      "text": "ありま",
+      "length": 3,
+      "display": "ありま"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-058.mp3",
+      "durationMs": 25992
+    },
+    "notes": "Cuando el viento susurra entre los bambúes de Ina junto al monte Arima, ¡por supuesto que sí ('ide soyo')! ¿Cómo iba yo a olvidarte jamás?"
+  },
+  {
+    "id": "jp-059",
+    "deck": "jp",
+    "number": 59,
+    "author": {
+      "name": "Akazome Emon",
+      "nativeName": "赤染衛門"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "やすらはで",
+        "ねなましものを",
+        "さよふけて"
+      ],
+      "kana": "やすらはで ねなましものを さよふけて",
+      "romaji": "Yasurawade / nenamashi mono o / sayo fukete"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "かたぶくまでの",
+        "つきをみしかな"
+      ],
+      "kana": "かたぶくまでの つきをみしかな",
+      "romaji": "katabuku made no / tsuki o mishi kana"
+    },
+    "kimariji": {
+      "text": "やす",
+      "length": 2,
+      "display": "やす"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-059.mp3",
+      "durationMs": 27220
+    },
+    "notes": "Ojalá me hubiera ido a dormir sin dudar; esperándote en vano hasta muy avanzada la noche, acabé viendo cómo la luna se ocultaba en el horizonte."
+  },
+  {
+    "id": "jp-060",
+    "deck": "jp",
+    "number": 60,
+    "author": {
+      "name": "Koshikibu no Naishi",
+      "nativeName": "小式部内侍"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "おほえやま",
+        "いくののみちの",
+        "とほければ"
+      ],
+      "kana": "おほえやま いくののみちの とほければ",
+      "romaji": "Ōeyama / Ikuno no michi no / tōkereba"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "まだふみもみず",
+        "あまのはしだて"
+      ],
+      "kana": "まだふみもみず あまのはしだて",
+      "romaji": "mada fumi mo mizu / Ama no Hashidate"
+    },
+    "kimariji": {
+      "text": "おほえ",
+      "length": 3,
+      "display": "おほえ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-060.mp3",
+      "durationMs": 27193
+    },
+    "notes": "Como el camino por el monte Ōe y la llanura de Ikuno es tan largo, aún no he pisado Ama no Hashidate ni he recibido carta ('fumi') de mi madre."
+  },
+  {
+    "id": "jp-061",
+    "deck": "jp",
+    "number": 61,
+    "author": {
+      "name": "Ise no Taifu",
+      "nativeName": "伊勢大輔"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "いにしへの",
+        "ならのみやこの",
+        "やへざくら"
+      ],
+      "kana": "いにしへの ならのみやこの やへざくら",
+      "romaji": "Inishie no / Nara no miyako no / yaezakura"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "けふここのへに",
+        "にほひぬるかな"
+      ],
+      "kana": "けふここのへに にほひぬるかな",
+      "romaji": "kyō kokonoe ni / nioinuru kana"
+    },
+    "kimariji": {
+      "text": "いに",
+      "length": 2,
+      "display": "いに"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-061.mp3",
+      "durationMs": 26619
+    },
+    "notes": "Los cerezos de ocho pétalos de la antigua capital de Nara despliegan hoy todo su esplendor en el palacio imperial de nueve recintos."
+  },
+  {
+    "id": "jp-062",
+    "deck": "jp",
+    "number": 62,
+    "author": {
+      "name": "Sei Shōnagon",
+      "nativeName": "清少納言"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "よをこめて",
+        "とりのそらねは",
+        "はかるとも"
+      ],
+      "kana": "よをこめて とりのそらねは はかるとも",
+      "romaji": "Yo o komete / tori no sorane wa / hakaru to mo"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "よにあふさかの",
+        "せきはゆるさじ"
+      ],
+      "kana": "よにあふさかの せきはゆるさじ",
+      "romaji": "yo ni Ōsaka no / seki wa yurusaji"
+    },
+    "kimariji": {
+      "text": "よを",
+      "length": 2,
+      "display": "よを"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-062.mp3",
+      "durationMs": 26201
+    },
+    "notes": "Aunque intentes engañarme en plena noche imitando el canto del gallo, jamás se abrirá para ti la barrera de la Colina del Encuentro."
+  },
+  {
+    "id": "jp-063",
+    "deck": "jp",
+    "number": 63,
+    "author": {
+      "name": "Sakyō no Daibu Michimasa",
+      "nativeName": "左京大夫道雅"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "いまはただ",
+        "おもひたえなむ",
+        "とばかりを"
+      ],
+      "kana": "いまはただ おもひたえなむ とばかりを",
+      "romaji": "Ima wa tada / omoitaenan / to bakari o"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ひとづてならで",
+        "いふよしもがな"
+      ],
+      "kana": "ひとづてならで いふよしもがな",
+      "romaji": "hitozute narade / iu yoshi mo gana"
+    },
+    "kimariji": {
+      "text": "いまは",
+      "length": 3,
+      "display": "いまは"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-063.mp3",
+      "durationMs": 24999
+    },
+    "notes": "Ahora solo deseo encontrar la manera de decirte en persona, sin intermediarios, que voy a renunciar a nuestro amor."
+  },
+  {
+    "id": "jp-064",
+    "deck": "jp",
+    "number": 64,
+    "author": {
+      "name": "Gon Chūnagon Sadayori",
+      "nativeName": "権中納言定頼"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あさぼらけ",
+        "うぢのかはぎり",
+        "たえだえに"
+      ],
+      "kana": "あさぼらけ うぢのかはぎり たえだえに",
+      "romaji": "Asaborake / Uji no kawagiri / taedae ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "あらはれわたる",
+        "せぜのあじろぎ"
+      ],
+      "kana": "あらはれわたる せぜのあじろぎ",
+      "romaji": "arawarewataru / seze no ajirogi"
+    },
+    "kimariji": {
+      "text": "あさぼらけう",
+      "length": 6,
+      "display": "あさぼらけう"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-064.mp3",
+      "durationMs": 26305
+    },
+    "notes": "Al clarear el alba, entre jirones de niebla que se disipan sobre el río Uji, van apareciendo las estacas de pesca en los bajíos."
+  },
+  {
+    "id": "jp-065",
+    "deck": "jp",
+    "number": 65,
+    "author": {
+      "name": "Sagami",
+      "nativeName": "相模"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "うらみわび",
+        "ほさぬそでだに",
+        "あるものを"
+      ],
+      "kana": "うらみわび ほさぬそでだに あるものを",
+      "romaji": "Uramiwabi / hosanu sode dani / aru mono o"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "こひにくちなむ",
+        "なこそをしけれ"
+      ],
+      "kana": "こひにくちなむ なこそをしけれ",
+      "romaji": "koi ni kuchinan / na koso oshikere"
+    },
+    "kimariji": {
+      "text": "うら",
+      "length": 2,
+      "display": "うら"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-065.mp3",
+      "durationMs": 25940
+    },
+    "notes": "Ya bastante sufro con mis mangas siempre empapadas de llanto por tu desdén; lo que más lamento es que mi buen nombre se arruine por este amor."
+  },
+  {
+    "id": "jp-066",
+    "deck": "jp",
+    "number": 66,
+    "author": {
+      "name": "Saki no Daisōjō Gyōson",
+      "nativeName": "前大僧正行尊"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "もろともに",
+        "あはれとおもへ",
+        "やまざくら"
+      ],
+      "kana": "もろともに あはれとおもへ やまざくら",
+      "romaji": "Morotomo ni / aware to omoe / yamazakura"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "はなよりほかに",
+        "しるひともなし"
+      ],
+      "kana": "はなよりほかに しるひともなし",
+      "romaji": "hana yori hoka ni / shiru hito mo nashi"
+    },
+    "kimariji": {
+      "text": "もろ",
+      "length": 2,
+      "display": "もろ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-066.mp3",
+      "durationMs": 26828
+    },
+    "notes": "Compadécete tú también de mí, oh cerezo silvestre de la montaña: aparte de tus flores, no tengo aquí a nadie que me conozca."
+  },
+  {
+    "id": "jp-067",
+    "deck": "jp",
+    "number": 67,
+    "author": {
+      "name": "Suō no Naishi",
+      "nativeName": "周防内侍"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "はるのよの",
+        "ゆめばかりなる",
+        "たまくらに"
+      ],
+      "kana": "はるのよの ゆめばかりなる たまくらに",
+      "romaji": "Haru no yo no / yume bakari naru / tamakura ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "かひなくたたむ",
+        "なこそをしけれ"
+      ],
+      "kana": "かひなくたたむ なこそをしけれ",
+      "romaji": "kainaku tatan / na koso oshikere"
+    },
+    "kimariji": {
+      "text": "はるの",
+      "length": 3,
+      "display": "はるの"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-067.mp3",
+      "durationMs": 26514
+    },
+    "notes": "Si apoyara mi cabeza en tu brazo siquiera el breve instante de un sueño primaveral, sería una lástima arruinar mi reputación por nada."
+  },
+  {
+    "id": "jp-068",
+    "deck": "jp",
+    "number": 68,
+    "author": {
+      "name": "Sanjō-in",
+      "nativeName": "三条院"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "こころにも",
+        "あらでうきよに",
+        "ながらへば"
+      ],
+      "kana": "こころにも あらでうきよに ながらへば",
+      "romaji": "Kokoro ni mo / arade ukiyo ni / nagaraeba"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "こひしかるべき",
+        "よはのつきかな"
+      ],
+      "kana": "こひしかるべき よはのつきかな",
+      "romaji": "koishikarubeki / yowa no tsuki kana"
+    },
+    "kimariji": {
+      "text": "こころに",
+      "length": 4,
+      "display": "こころに"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-068.mp3",
+      "durationMs": 27063
+    },
+    "notes": "Si contra mi voluntad sigo viviendo en este mundo amargo y sombrío, cuánto echaré de menos esta luna de medianoche."
+  },
+  {
+    "id": "jp-069",
+    "deck": "jp",
+    "number": 69,
+    "author": {
+      "name": "Nōin Hōshi",
+      "nativeName": "能因法師"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あらしふく",
+        "みむろのやまの",
+        "もみぢばは"
+      ],
+      "kana": "あらしふく みむろのやまの もみぢばは",
+      "romaji": "Arashi fuku / Mimuro no yama no / momijiba wa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "たつたのかはの",
+        "にしきなりけり"
+      ],
+      "kana": "たつたのかはの にしきなりけり",
+      "romaji": "Tatsuta no kawa no / nishiki narikeri"
+    },
+    "kimariji": {
+      "text": "あらし",
+      "length": 3,
+      "display": "あらし"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-069.mp3",
+      "durationMs": 24738
+    },
+    "notes": "Las hojas otoñales del monte Mimuro arrastradas por la tempestad se convierten en un magnífico brocado sobre las aguas del río Tatsuta."
+  },
+  {
+    "id": "jp-070",
+    "deck": "jp",
+    "number": 70,
+    "author": {
+      "name": "Ryōzen Hōshi",
+      "nativeName": "良暹法師"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "さびしさに",
+        "やどをたちいでて",
+        "ながむれば"
+      ],
+      "kana": "さびしさに やどをたちいでて ながむれば",
+      "romaji": "Sabishisa ni / yado o tachiidete / nagamureba"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "いづくもおなじ",
+        "あきのゆふぐれ"
+      ],
+      "kana": "いづくもおなじ あきのゆふぐれ",
+      "romaji": "izuko mo onaji / aki no yūgure"
+    },
+    "kimariji": {
+      "text": "さ",
+      "length": 1,
+      "display": "さ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-070.mp3",
+      "durationMs": 25104
+    },
+    "notes": "Abrumado por la soledad salí de mi cabaña y miré a mi alrededor, pero en todas partes reinaba el mismo crepúsculo de otoño."
+  },
+  {
+    "id": "jp-071",
+    "deck": "jp",
+    "number": 71,
+    "author": {
+      "name": "Dainagon Tsunenobu",
+      "nativeName": "大納言経信"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ゆふされば",
+        "かどたのいなば",
+        "おとづれて"
+      ],
+      "kana": "ゆふされば かどたのいなば おとづれて",
+      "romaji": "Yūsareba / kadota no inaba / otozurete"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "あしのまろやに",
+        "あきかぜぞふく"
+      ],
+      "kana": "あしのまろやに あきかぜぞふく",
+      "romaji": "ashi no maroya ni / akikaze zo fuku"
+    },
+    "kimariji": {
+      "text": "ゆふ",
+      "length": 2,
+      "display": "ゆふ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-071.mp3",
+      "durationMs": 25966
+    },
+    "notes": "Al caer la tarde, el viento otoñal susurra entre las espigas de arroz frente a la puerta y penetra en mi humilde choza de juncos."
+  },
+  {
+    "id": "jp-072",
+    "deck": "jp",
+    "number": 72,
+    "author": {
+      "name": "Yūshi Naishinnō-ke no Kii",
+      "nativeName": "祐子内親王家紀伊"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "おとにきく",
+        "たかしのはまの",
+        "あだなみは"
+      ],
+      "kana": "おとにきく たかしのはまの あだなみは",
+      "romaji": "Oto ni kiku / Takashi no hama no / adanami wa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "かけじやそでの",
+        "ぬれもこそすれ"
+      ],
+      "kana": "かけじやそでの ぬれもこそすれ",
+      "romaji": "kakeji ya sode no / nure mo koso sure"
+    },
+    "kimariji": {
+      "text": "おと",
+      "length": 2,
+      "display": "おと"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-072.mp3",
+      "durationMs": 26462
+    },
+    "notes": "No me acercaré a las olas inconstantes de la célebre playa de Takashi; no vaya a ser que acabe con las mangas empapadas en lágrimas por tu fama de infiel."
+  },
+  {
+    "id": "jp-073",
+    "deck": "jp",
+    "number": 73,
+    "author": {
+      "name": "Saki no Chūnagon Masafusa",
+      "nativeName": "前中納言匡房"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "たかさごの",
+        "をのへのさくら",
+        "さきにけり"
+      ],
+      "kana": "たかさごの をのへのさくら さきにけり",
+      "romaji": "Takasago no / onoe no sakura / sakinikeri"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "とやまのかすみ",
+        "たたずもあらなむ"
+      ],
+      "kana": "とやまのかすみ たたずもあらなむ",
+      "romaji": "toyama no kasumi / tatazu mo aranan"
+    },
+    "kimariji": {
+      "text": "たか",
+      "length": 2,
+      "display": "たか"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-073.mp3",
+      "durationMs": 25417
+    },
+    "notes": "Ya han florecido los cerezos en las cumbres lejanas; ojalá la bruma de las montañas cercanas no se levante para ocultarlos."
+  },
+  {
+    "id": "jp-074",
+    "deck": "jp",
+    "number": 74,
+    "author": {
+      "name": "Minamoto no Toshiyori Ason",
+      "nativeName": "源俊頼朝臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "うかりける",
+        "ひとをはつせの",
+        "やまおろしよ"
+      ],
+      "kana": "うかりける ひとをはつせの やまおろしよ",
+      "romaji": "Ukarikeru / hito o Hatsuse no / yamaoroshi yo"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "はげしかれとは",
+        "いのらぬものを"
+      ],
+      "kana": "はげしかれとは いのらぬものを",
+      "romaji": "hageshikare to wa / inoranu mono o"
+    },
+    "kimariji": {
+      "text": "うか",
+      "length": 2,
+      "display": "うか"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-074.mp3",
+      "durationMs": 25652
+    },
+    "notes": "Oh, viento helado que desciendes del monte Hatsuse: yo recé para ablandar a quien me rechaza, jamás para que se volviera aún más cruel."
+  },
+  {
+    "id": "jp-075",
+    "deck": "jp",
+    "number": 75,
+    "author": {
+      "name": "Fujiwara no Mototoshi",
+      "nativeName": "藤原基俊"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ちぎりおきし",
+        "させもがつゆを",
+        "いのちにて"
+      ],
+      "kana": "ちぎりおきし させもがつゆを いのちにて",
+      "romaji": "Chigiriokishi / sasemo ga tsuyu o / inochi nite"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "あはれことしの",
+        "あきもいぬめり"
+      ],
+      "kana": "あはれことしの あきもいぬめり",
+      "romaji": "aware kotoshi no / aki mo inumeri"
+    },
+    "kimariji": {
+      "text": "ちぎりお",
+      "length": 4,
+      "display": "ちぎりお"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-075.mp3",
+      "durationMs": 25704
+    },
+    "notes": "Sosteniendo mi vida en tu promesa como en una gota de rocío sobre la artemisa, ay, parece que también el otoño de este año toca a su fin."
+  },
+  {
+    "id": "jp-076",
+    "deck": "jp",
+    "number": 76,
+    "author": {
+      "name": "Hōshōji no Nyūdō Saki no Kanpaku Daijōdaijin",
+      "nativeName": "法性寺入道前関白太政大臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "わたのはら",
+        "こぎいでてみれば",
+        "ひさかたの"
+      ],
+      "kana": "わたのはら こぎいでてみれば ひさかたの",
+      "romaji": "Wata no hara / kogiidete mireba / hisakata no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "くもゐにまがふ",
+        "おきつしらなみ"
+      ],
+      "kana": "くもゐにまがふ おきつしらなみ",
+      "romaji": "kumoi ni magau / okitsu shiranami"
+    },
+    "kimariji": {
+      "text": "わたのはらこ",
+      "length": 6,
+      "display": "わたのはらこ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-076.mp3",
+      "durationMs": 26619
+    },
+    "notes": "Al remar hacia la inmensa llanura del mar y mirar a lo lejos, las blancas olas de alta mar se confunden en el horizonte con las nubes del cielo."
+  },
+  {
+    "id": "jp-077",
+    "deck": "jp",
+    "number": 77,
+    "author": {
+      "name": "Sutoku-in",
+      "nativeName": "崇徳院"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "せをはやみ",
+        "いはにせかるる",
+        "たきがはの"
+      ],
+      "kana": "せをはやみ いはにせかるる たきがはの",
+      "romaji": "Se o hayami / iwa ni sekaruru / takigawa no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "われてもすゑに",
+        "あはむとぞおもふ"
+      ],
+      "kana": "われてもすゑに あはむとぞおもふ",
+      "romaji": "warete mo sue ni / awan to zo omou"
+    },
+    "kimariji": {
+      "text": "せ",
+      "length": 1,
+      "display": "せ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-077.mp3",
+      "durationMs": 25704
+    },
+    "notes": "Como las rápidas aguas de un torrente que se dividen al chocar contra una roca pero vuelven a unirse más adelante, aunque ahora nos separen, nos reencontraremos al final."
+  },
+  {
+    "id": "jp-078",
+    "deck": "jp",
+    "number": 78,
+    "author": {
+      "name": "Minamoto no Kanemasa",
+      "nativeName": "源兼昌"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あはぢしま",
+        "かよふちどりの",
+        "なくこゑに"
+      ],
+      "kana": "あはぢしま かよふちどりの なくこゑに",
+      "romaji": "Awajishima / kayou chidori no / naku koe ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "いくよねざめぬ",
+        "すまのせきもり"
+      ],
+      "kana": "いくよねざめぬ すまのせきもり",
+      "romaji": "iku yo nezamenu / Suma no sekimori"
+    },
+    "kimariji": {
+      "text": "あはぢ",
+      "length": 3,
+      "display": "あはぢ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-078.mp3",
+      "durationMs": 25809
+    },
+    "notes": "¿Cuántas noches se habrán despertado sobresaltados los guardias de la barrera de Suma al oír los tristes gritos de los chorlitos que vuelan hacia la isla de Awaji?"
+  },
+  {
+    "id": "jp-079",
+    "deck": "jp",
+    "number": 79,
+    "author": {
+      "name": "Sakyō no Daibu Akisuke",
+      "nativeName": "左京大夫顕輔"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "あきかぜに",
+        "たなびくくもの",
+        "たえまより"
+      ],
+      "kana": "あきかぜに たなびくくもの たえまより",
+      "romaji": "Akikaze ni / tanabiku kumo no / taema yori"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "もれいづるつきの",
+        "かげのさやけさ"
+      ],
+      "kana": "もれいづるつきの かげのさやけさ",
+      "romaji": "moreizuru tsuki no / kage no sayakesa"
+    },
+    "kimariji": {
+      "text": "あきか",
+      "length": 3,
+      "display": "あきか"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-079.mp3",
+      "durationMs": 26723
+    },
+    "notes": "Qué claridad tan pura y luminosa tiene la luz de la luna que se filtra por los claros de las nubes arrastradas por el viento de otoño."
+  },
+  {
+    "id": "jp-080",
+    "deck": "jp",
+    "number": 80,
+    "author": {
+      "name": "Taikenmon'in no Horikawa",
+      "nativeName": "待賢門院堀河"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ながからむ",
+        "こころもしらず",
+        "くろかみの"
+      ],
+      "kana": "ながからむ こころもしらず くろかみの",
+      "romaji": "Nagakaran / kokoro mo shirazu / kurokami no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "みだれてけさは",
+        "ものをこそおもへ"
+      ],
+      "kana": "みだれてけさは ものをこそおもへ",
+      "romaji": "midarete kesa wa / mono o koso omoe"
+    },
+    "kimariji": {
+      "text": "ながか",
+      "length": 3,
+      "display": "ながか"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-080.mp3",
+      "durationMs": 25940
+    },
+    "notes": "Sin saber si tu amor durará mucho tiempo ('nagakaran'), esta mañana mis pensamientos están tan enredados como mis largos cabellos negros."
+  },
+  {
+    "id": "jp-081",
+    "deck": "jp",
+    "number": 81,
+    "author": {
+      "name": "Go Tokudaiji no Sadaijin",
+      "nativeName": "後徳大寺左大臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ほととぎす",
+        "なきつるかたを",
+        "ながむれば"
+      ],
+      "kana": "ほととぎす なきつるかたを ながむれば",
+      "romaji": "Hototogisu / nakitsuru kata o / nagamureba"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ただありあけの",
+        "つきぞのこれる"
+      ],
+      "kana": "ただありあけの つきぞのこれる",
+      "romaji": "tada ariake no / tsuki zo nokoreru"
+    },
+    "kimariji": {
+      "text": "ほ",
+      "length": 1,
+      "display": "ほ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-081.mp3",
+      "durationMs": 25182
+    },
+    "notes": "Cuando dirijo la mirada hacia el lugar donde cantó el cuco hace un instante, solo queda en el cielo la pálida luna del alba."
+  },
+  {
+    "id": "jp-082",
+    "deck": "jp",
+    "number": 82,
+    "author": {
+      "name": "Dōin Hōshi",
+      "nativeName": "道因法師"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "おもひわび",
+        "さてもいのちは",
+        "あるものを"
+      ],
+      "kana": "おもひわび さてもいのちは あるものを",
+      "romaji": "Omoiwabi / sate mo inochi wa / aru mono o"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "うきにたへぬは",
+        "なみだなりけり"
+      ],
+      "kana": "うきにたへぬは なみだなりけり",
+      "romaji": "uki ni taenu wa / namida narikeri"
+    },
+    "kimariji": {
+      "text": "おも",
+      "length": 2,
+      "display": "おも"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-082.mp3",
+      "durationMs": 26331
+    },
+    "notes": "Aunque me consuma de pena por tu desdén, mi vida sigue adelante; pero lo que no logra resistir tanta tristeza son mis lágrimas."
+  },
+  {
+    "id": "jp-083",
+    "deck": "jp",
+    "number": 83,
+    "author": {
+      "name": "Kōtaigōgū no Daibu Shunzei",
+      "nativeName": "皇太后宮大夫俊成"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "よのなかよ",
+        "みちこそなけれ",
+        "おもひいる"
+      ],
+      "kana": "よのなかよ みちこそなけれ おもひいる",
+      "romaji": "Yo no naka yo / michi koso nakere / omoiiru"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "やまのおくにも",
+        "しかぞなくなる"
+      ],
+      "kana": "やまのおくにも しかぞなくなる",
+      "romaji": "yama no oku ni mo / shika zo naku naru"
+    },
+    "kimariji": {
+      "text": "よのなかよ",
+      "length": 5,
+      "display": "よのなかよ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-083.mp3",
+      "durationMs": 26984
+    },
+    "notes": "Oh, este mundo: no hay vía de escape del dolor; incluso en lo más profundo de las montañas donde busco retiro, se oye bramar de pena al ciervo."
+  },
+  {
+    "id": "jp-084",
+    "deck": "jp",
+    "number": 84,
+    "author": {
+      "name": "Fujiwara no Kiyosuke Ason",
+      "nativeName": "藤原清輔朝臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ながらへば",
+        "またこのごろや",
+        "しのばれむ"
+      ],
+      "kana": "ながらへば またこのごろや しのばれむ",
+      "romaji": "Nagaraeba / mata konogoro ya / shinobaren"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "うしとみしよぞ",
+        "いまはこひしき"
+      ],
+      "kana": "うしとみしよぞ いまはこひしき",
+      "romaji": "ushi to mishi yo zo / ima wa koishiki"
+    },
+    "kimariji": {
+      "text": "ながら",
+      "length": 3,
+      "display": "ながら"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-084.mp3",
+      "durationMs": 25548
+    },
+    "notes": "Si sigo viviendo, tal vez algún día recuerde con nostalgia estos tiempos presentes; pues aquellos días pasados que creí amargos hoy los añoro."
+  },
+  {
+    "id": "jp-085",
+    "deck": "jp",
+    "number": 85,
+    "author": {
+      "name": "Shun'e Hōshi",
+      "nativeName": "俊恵法師"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "よもすがら",
+        "ものおもふころは",
+        "あけやらで"
+      ],
+      "kana": "よもすがら ものおもふころは あけやらで",
+      "romaji": "Yomosugara / mono omou koro wa / akeyarade"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ねやのひまさへ",
+        "つれなかりけり"
+      ],
+      "kana": "ねやのひまさへ つれなかりけり",
+      "romaji": "neya no hima sae / tsurenakarikeri"
+    },
+    "kimariji": {
+      "text": "よも",
+      "length": 2,
+      "display": "よも"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-085.mp3",
+      "durationMs": 26253
+    },
+    "notes": "En estos días en que paso la noche entera sumido en pensamientos de amor, no termina de amanecer y hasta las rendijas de mi alcoba parecen crueles por no dejar pasar la luz."
+  },
+  {
+    "id": "jp-086",
+    "deck": "jp",
+    "number": 86,
+    "author": {
+      "name": "Saigyō Hōshi",
+      "nativeName": "西行法師"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "なげけとて",
+        "つきやはものを",
+        "おもはする"
+      ],
+      "kana": "なげけとて つきやはものを おもはする",
+      "romaji": "Nageke tote / tsuki ya wa mono o / omowasuru"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "かこちがほなる",
+        "わがなみだかな"
+      ],
+      "kana": "かこちがほなる わがなみだかな",
+      "romaji": "kakochigao naru / waga namida kana"
+    },
+    "kimariji": {
+      "text": "なげけ",
+      "length": 3,
+      "display": "なげけ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-086.mp3",
+      "durationMs": 24869
+    },
+    "notes": "¿Acaso la luna me ordena que suspire y sufra? Y sin embargo, qué rostro tan lleno de reproche hacia ella tienen mis lágrimas."
+  },
+  {
+    "id": "jp-087",
+    "deck": "jp",
+    "number": 87,
+    "author": {
+      "name": "Jakuren Hōshi",
+      "nativeName": "寂蓮法師"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "むらさめの",
+        "つゆもまだひぬ",
+        "まきのはに"
+      ],
+      "kana": "むらさめの つゆもまだひぬ まきのはに",
+      "romaji": "Murasame no / tsuyu mo mada hinu / maki no ha ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "きりたちのぼる",
+        "あきのゆふぐれ"
+      ],
+      "kana": "きりたちのぼる あきのゆふぐれ",
+      "romaji": "kiri tachinoboru / aki no yūgure"
+    },
+    "kimariji": {
+      "text": "む",
+      "length": 1,
+      "display": "む"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-087.mp3",
+      "durationMs": 25783
+    },
+    "notes": "Sobre las hojas de los cipreses aún húmedas por el rocío de un chubasco pasajero, asciende la niebla en este crepúsculo de otoño."
+  },
+  {
+    "id": "jp-088",
+    "deck": "jp",
+    "number": 88,
+    "author": {
+      "name": "Kōkamon'in no Bettō",
+      "nativeName": "皇嘉門院別当"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "なにはえの",
+        "あしのかりねの",
+        "ひとよゆゑ"
+      ],
+      "kana": "なにはえの あしのかりねの ひとよゆゑ",
+      "romaji": "Naniwae no / ashi no karine no / hitoyo yue"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "みをつくしてや",
+        "こひわたるべき"
+      ],
+      "kana": "みをつくしてや こひわたるべき",
+      "romaji": "mi o tsukushite ya / koiwataru beki"
+    },
+    "kimariji": {
+      "text": "なにはえ",
+      "length": 4,
+      "display": "なにはえ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-088.mp3",
+      "durationMs": 26253
+    },
+    "notes": "Por una sola noche fugaz ('hitoyo') —breve como el nudo de un junco cortado en la bahía de Naniwa—, ¿tendré que pasar toda mi vida amándote con toda el alma?"
+  },
+  {
+    "id": "jp-089",
+    "deck": "jp",
+    "number": 89,
+    "author": {
+      "name": "Shokushi Naishinnō",
+      "nativeName": "式子内親王"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "たまのをよ",
+        "たえなばたえね",
+        "ながらへば"
+      ],
+      "kana": "たまのをよ たえなばたえね ながらへば",
+      "romaji": "Tama no o yo / taenaba taene / nagaraeba"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "しのぶることの",
+        "よわりもぞする"
+      ],
+      "kana": "しのぶることの よわりもぞする",
+      "romaji": "shinoburu koto no / yowari mo zo suru"
+    },
+    "kimariji": {
+      "text": "たま",
+      "length": 2,
+      "display": "たま"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-089.mp3",
+      "durationMs": 25678
+    },
+    "notes": "Oh, hilo de mi vida: si has de romperte, rómpete ya; porque si sigo viviendo, temo que mis fuerzas para ocultar este amor prohibido acaben flaqueando."
+  },
+  {
+    "id": "jp-090",
+    "deck": "jp",
+    "number": 90,
+    "author": {
+      "name": "Inpu Mon'in no Taifu",
+      "nativeName": "殷富門院大輔"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "みせばやな",
+        "をじまのあまの",
+        "そでだにも"
+      ],
+      "kana": "みせばやな をじまのあまの そでだにも",
+      "romaji": "Misebaya na / Ojima no ama no / sode dani mo"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ぬれにぞぬれし",
+        "いろはかはらず"
+      ],
+      "kana": "ぬれにぞぬれし いろはかはらず",
+      "romaji": "nure ni zo nureshi / iro wa kawarazu"
+    },
+    "kimariji": {
+      "text": "みせ",
+      "length": 2,
+      "display": "みせ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-090.mp3",
+      "durationMs": 24921
+    },
+    "notes": "¡Cómo quisiera mostrarte mis mangas! Incluso las mangas de las pescadoras de Ojima, empapadas por las olas, no cambian de color como las mías teñidas por lágrimas de sangre."
+  },
+  {
+    "id": "jp-091",
+    "deck": "jp",
+    "number": 91,
+    "author": {
+      "name": "Go Kyōgoku Sesshō Saki no Daijōdaijin",
+      "nativeName": "後京極摂政前太政大臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "きりぎりす",
+        "なくやしもよの",
+        "さむしろに"
+      ],
+      "kana": "きりぎりす なくやしもよの さむしろに",
+      "romaji": "Kirigirisu / naku ya shimoyo no / samushiro ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ころもかたしき",
+        "ひとりかもねむ"
+      ],
+      "kana": "ころもかたしき ひとりかもねむ",
+      "romaji": "koromo katashiki / hitori ka mo nen"
+    },
+    "kimariji": {
+      "text": "きり",
+      "length": 2,
+      "display": "きり"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-091.mp3",
+      "durationMs": 25051
+    },
+    "notes": "En esta noche helada en que cantan los grillos, tendiendo una sola manga de mi túnica sobre la fría estera, ¿habré de dormir solo otra vez?"
+  },
+  {
+    "id": "jp-092",
+    "deck": "jp",
+    "number": 92,
+    "author": {
+      "name": "Nijō-in no Sanuki",
+      "nativeName": "二条院讃岐"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "わがそでは",
+        "しほひにみえぬ",
+        "おきのいしの"
+      ],
+      "kana": "わがそでは しほひにみえぬ おきのいしの",
+      "romaji": "Waga sode wa / shiohi ni mienu / oki no ishi no"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ひとこそしらね",
+        "かわくまもなし"
+      ],
+      "kana": "ひとこそしらね かわくまもなし",
+      "romaji": "hito koso shirane / kawaku ma mo nashi"
+    },
+    "kimariji": {
+      "text": "わがそ",
+      "length": 3,
+      "display": "わがそ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-092.mp3",
+      "durationMs": 25051
+    },
+    "notes": "Mis mangas son como una roca sumergida en alta mar que ni siquiera asoma en bajamar: nadie lo sabe, pero no tienen ni un solo instante para secarse."
+  },
+  {
+    "id": "jp-093",
+    "deck": "jp",
+    "number": 93,
+    "author": {
+      "name": "Kamakura no Udaijin (Minamoto no Sanetomo)",
+      "nativeName": "鎌倉右大臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "よのなかは",
+        "つねにもがもな",
+        "なぎさこぐ"
+      ],
+      "kana": "よのなかは つねにもがもな なぎさこぐ",
+      "romaji": "Yo no naka wa / tsune ni mo gamo na / nagisa kogu"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "あまのをぶねの",
+        "つなでかなしも"
+      ],
+      "kana": "あまのをぶねの つなでかなしも",
+      "romaji": "ama no obune no / tsunade kanashi mo"
+    },
+    "kimariji": {
+      "text": "よのなかは",
+      "length": 5,
+      "display": "よのなかは"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-093.mp3",
+      "durationMs": 25391
+    },
+    "notes": "¡Ojalá este mundo permaneciera siempre así, sereno y eterno! Qué conmovedora resulta la escena de los pescadores remando junto a la orilla y tirando de las sirgas de sus barcas."
+  },
+  {
+    "id": "jp-094",
+    "deck": "jp",
+    "number": 94,
+    "author": {
+      "name": "Sangi Masatsune",
+      "nativeName": "参議雅経"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "みよしのの",
+        "やまのあきかぜ",
+        "さよふけて"
+      ],
+      "kana": "みよしのの やまのあきかぜ さよふけて",
+      "romaji": "Miyoshino no / yama no akikaze / sayo fukete"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ふるさとさむく",
+        "ころもうつなり"
+      ],
+      "kana": "ふるさとさむく ころもうつなり",
+      "romaji": "furusato samuku / koromo utsu nari"
+    },
+    "kimariji": {
+      "text": "みよ",
+      "length": 2,
+      "display": "みよ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-094.mp3",
+      "durationMs": 26358
+    },
+    "notes": "Avanzada la noche, el viento otoñal desciende frío desde las montañas de Yoshino y en la antigua aldea se oye el golpeteo de los mazos batiendo las telas."
+  },
+  {
+    "id": "jp-095",
+    "deck": "jp",
+    "number": 95,
+    "author": {
+      "name": "Saki no Daisōjō Jien",
+      "nativeName": "前大僧正慈円"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "おほけなく",
+        "うきよのたみに",
+        "おほふかな"
+      ],
+      "kana": "おほけなく うきよのたみに おほふかな",
+      "romaji": "Ōkenaku / ukiyo no tami ni / ōu kana"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "わがたつそまに",
+        "すみぞめのそで"
+      ],
+      "kana": "わがたつそまに すみぞめのそで",
+      "romaji": "waga tatsu soma ni / sumizome no sode"
+    },
+    "kimariji": {
+      "text": "おほけ",
+      "length": 3,
+      "display": "おほけ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-095.mp3",
+      "durationMs": 26358
+    },
+    "notes": "Aunque sea presuntuoso por mi parte, quisiera cubrir y proteger a toda la gente de este mundo afligido con las mangas negras de mi hábito monacal desde el monte Hiei."
+  },
+  {
+    "id": "jp-096",
+    "deck": "jp",
+    "number": 96,
+    "author": {
+      "name": "Nyūdō Saki no Daijōdaijin",
+      "nativeName": "入道前太政大臣"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "はなさそふ",
+        "あらしのにはの",
+        "ゆきならで"
+      ],
+      "kana": "はなさそふ あらしのにはの ゆきならで",
+      "romaji": "Hana sasou / arashi no niwa no / yuki narade"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ふりゆくものは",
+        "わがみなりけり"
+      ],
+      "kana": "ふりゆくものは わがみなりけり",
+      "romaji": "furiyuku mono wa / waga mi narikeri"
+    },
+    "kimariji": {
+      "text": "はなさ",
+      "length": 3,
+      "display": "はなさ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-096.mp3",
+      "durationMs": 26044
+    },
+    "notes": "No son los pétalos de cerezo que la tempestad arrastra como nieve sobre el jardín lo que de verdad cae y envejece ('furiyuku'), sino mi propia persona."
+  },
+  {
+    "id": "jp-097",
+    "deck": "jp",
+    "number": 97,
+    "author": {
+      "name": "Gon Chūnagon Sadaie (Fujiwara no Teika)",
+      "nativeName": "権中納言定家"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "こぬひとを",
+        "まつほのうらの",
+        "ゆふなぎに"
+      ],
+      "kana": "こぬひとを まつほのうらの ゆふなぎに",
+      "romaji": "Konu hito o / Matsuho no ura no / yūnagi ni"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "やくやもしほの",
+        "みもこがれつつ"
+      ],
+      "kana": "やくやもしほの みもこがれつつ",
+      "romaji": "yaku ya moshio no / mi mo kogaretsutsu"
+    },
+    "kimariji": {
+      "text": "こぬ",
+      "length": 2,
+      "display": "こぬ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-097.mp3",
+      "durationMs": 25548
+    },
+    "notes": "Esperando en la calma del atardecer en la bahía de Matsuho a quien no llega, mi cuerpo arde de deseo como las algas marinas que queman para extraer sal."
+  },
+  {
+    "id": "jp-098",
+    "deck": "jp",
+    "number": 98,
+    "author": {
+      "name": "Ju'nii Ietaka",
+      "nativeName": "従二位家隆"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "かぜそよぐ",
+        "ならのをがはの",
+        "ゆふぐれは"
+      ],
+      "kana": "かぜそよぐ ならのをがはの ゆふぐれは",
+      "romaji": "Kaze soyogu / Nara no ogawa no / yūgure wa"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "みそぎぞなつの",
+        "しるしなりける"
+      ],
+      "kana": "みそぎぞなつの しるしなりける",
+      "romaji": "misogi zo natsu no / shirushi narikeru"
+    },
+    "kimariji": {
+      "text": "かぜそ",
+      "length": 3,
+      "display": "かぜそ"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-098.mp3",
+      "durationMs": 26305
+    },
+    "notes": "En el crepúsculo junto al arroyo de Nara, donde el viento susurra fresco entre los robles, solo las purificaciones rituales recuerdan que aún es verano."
+  },
+  {
+    "id": "jp-099",
+    "deck": "jp",
+    "number": 99,
+    "author": {
+      "name": "Go Toba-in",
+      "nativeName": "後鳥羽院"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ひともをし",
+        "ひともうらめし",
+        "あぢきなく"
+      ],
+      "kana": "ひともをし ひともうらめし あぢきなく",
+      "romaji": "Hito mo oshi / hito mo urameshi / ajikinaku"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "よをおもふゆゑに",
+        "ものおもふみは"
+      ],
+      "kana": "よをおもふゆゑに ものおもふみは",
+      "romaji": "yo o omou yue ni / mono omou mi wa"
+    },
+    "kimariji": {
+      "text": "ひとも",
+      "length": 3,
+      "display": "ひとも"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-099.mp3",
+      "durationMs": 26984
+    },
+    "notes": "Siento afecto por la gente y a la vez me causa amargura; al preocuparme por el destino de este mundo vano, mi corazón vive sumido en la congoja."
+  },
+  {
+    "id": "jp-100",
+    "deck": "jp",
+    "number": 100,
+    "author": {
+      "name": "Juntoku-in",
+      "nativeName": "順徳院"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "ももしきや",
+        "ふるきのきばの",
+        "しのぶにも"
+      ],
+      "kana": "ももしきや ふるきのきばの しのぶにも",
+      "romaji": "Momoshiki ya / furuki nokiba no / shinobu ni mo"
+    },
+    "shimoNoKu": {
+      "lines": [
+        "なほあまりある",
+        "むかしなりけり"
+      ],
+      "kana": "なほあまりある むかしなりけり",
+      "romaji": "nao amari aru / mukashi narikeri"
+    },
+    "kimariji": {
+      "text": "もも",
+      "length": 2,
+      "display": "もも"
+    },
+    "audio": {
+      "src": "/audio/jp/jp-100.mp3",
+      "durationMs": 26645
+    },
+    "notes": "Al contemplar los helechos ('shinobu') que crecen en los antiguos aleros del palacio imperial, siento una nostalgia ('shinobu') inagotable por el esplendor del pasado."
+  },
+  {
+    "id": "es-001",
+    "deck": "es",
+    "number": 1,
+    "author": {
+      "name": "Pedro Calderón de la Barca",
+      "work": "La vida es sueño"
+    },
+    "kimariji": {
+      "text": "que es la",
+      "display": "¿Qué es la",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¿Qué es la vida? Un frenesí.",
+        "¿Qué es la vida? Una ilusión,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "una sombra, una ficción,",
+        "y el mayor bien es pequeño;"
+      ]
+    },
+    "notes": "Monólogo de Segismundo (Jornada II, Escena XIX). Décima octosílaba del Siglo de Oro.",
+    "audio": {
+      "src": "/audio/es/es-001.mp3",
+      "durationMs": 11688
+    }
+  },
+  {
+    "id": "es-002",
+    "deck": "es",
+    "number": 2,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima XXIII"
+    },
+    "kimariji": {
+      "text": "por una",
+      "display": "Por una",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Por una mirada, un mundo;",
+        "por una sonrisa, un cielo;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "por un beso... ¡yo no sé",
+        "qué te diera por un beso!"
+      ]
+    },
+    "notes": "Cuarteta asonantada de las Rimas de Bécquer (Romanticismo español).",
+    "audio": {
+      "src": "/audio/es/es-002.mp3",
+      "durationMs": 10992
+    }
+  },
+  {
+    "id": "es-003",
+    "deck": "es",
+    "number": 3,
+    "author": {
+      "name": "Antonio Machado",
+      "work": "Proverbios y cantares XXIX"
+    },
+    "kimariji": {
+      "text": "caminante",
+      "display": "Caminante",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Caminante, son tus huellas",
+        "el camino y nada más;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "caminante, no hay camino,",
+        "se hace camino al andar."
+      ]
+    },
+    "notes": "Campos de Castilla (1912). Generación del 98.",
+    "audio": {
+      "src": "/audio/es/es-003.mp3",
+      "durationMs": 11952
+    }
+  },
+  {
+    "id": "es-004",
+    "deck": "es",
+    "number": 4,
+    "author": {
+      "name": "Federico García Lorca",
+      "work": "Romance sonámbulo"
+    },
+    "kimariji": {
+      "text": "verde",
+      "display": "Verde",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Verde que te quiero verde.",
+        "Verde viento. Verdes ramas."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "El barco sobre la mar",
+        "y el caballo en la montaña."
+      ]
+    },
+    "notes": "Romancero gitano (1928). Generación del 27.",
+    "audio": {
+      "src": "/audio/es/es-004.mp3",
+      "durationMs": 10272
+    }
+  },
+  {
+    "id": "es-005",
+    "deck": "es",
+    "number": 5,
+    "author": {
+      "name": "Sor Juana Inés de la Cruz",
+      "work": "Redondillas"
+    },
+    "kimariji": {
+      "text": "hombres",
+      "display": "Hombres",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Hombres necios que acusáis",
+        "a la mujer sin razón,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "sin ver que sois la ocasión",
+        "de lo mismo que culpáis:"
+      ]
+    },
+    "notes": "Sátira filosófica en redondillas octosílabas (Barroco hispano).",
+    "audio": {
+      "src": "/audio/es/es-005.mp3",
+      "durationMs": 10152
+    }
+  },
+  {
+    "id": "es-006",
+    "deck": "es",
+    "number": 6,
+    "author": {
+      "name": "José Martí",
+      "work": "Versos sencillos (I)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Yo soy un hombre sincero",
+        "de donde crece la palma,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y antes de morirme quiero",
+        "echar mis versos del alma."
+      ]
+    },
+    "kimariji": {
+      "text": "yo soy un hombre",
+      "display": "Yo soy un hombre",
+      "length": 16
+    },
+    "audio": {
+      "src": "/audio/es/es-006.mp3",
+      "durationMs": 9144
+    },
+    "notes": "Estrofa inicial de los Versos sencillos (1891) del poeta cubano José Martí, escrita en redondillas octosílabas."
+  },
+  {
+    "id": "es-007",
+    "deck": "es",
+    "number": 7,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima XI"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Yo soy ardiente, yo soy morena,",
+        "yo soy el símbolo de la pasión,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "de ansia de goces mi alma está llena.",
+        "¿A mí me buscas? No es a ti, no."
+      ]
+    },
+    "kimariji": {
+      "text": "yo soy ardiente",
+      "display": "Yo soy ardiente",
+      "length": 15
+    },
+    "audio": {
+      "src": "/audio/es/es-007.mp3",
+      "durationMs": 13224
+    },
+    "notes": "Diálogo lírico de las Rimas (1871) donde tres voces femeninas representan distintos ideales del amor romántico."
+  },
+  {
+    "id": "es-008",
+    "deck": "es",
+    "number": 8,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima XI"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Yo soy un sueño, un imposible,",
+        "vano fantasma de niebla y luz;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "soy incorpórea, soy intangible:",
+        "no puedo amarte. ¡Oh, ven; ven tú!"
+      ]
+    },
+    "kimariji": {
+      "text": "yo soy un sueno",
+      "display": "Yo soy un sueño",
+      "length": 15
+    },
+    "audio": {
+      "src": "/audio/es/es-008.mp3",
+      "durationMs": 15744
+    },
+    "notes": "Estrofa final de la Rima XI de Bécquer: la voz del ideal inalcanzable que atrae al poeta precisamente por ser intangible."
+  },
+  {
+    "id": "es-009",
+    "deck": "es",
+    "number": 9,
+    "author": {
+      "name": "Antonio Machado",
+      "work": "Soledades (LIX)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En el corazón tenía",
+        "la espina de una pasión;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "logré arrancármela un día:",
+        "ya no siento el corazón."
+      ]
+    },
+    "kimariji": {
+      "text": "en el",
+      "display": "En el",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-009.mp3",
+      "durationMs": 9984
+    },
+    "notes": "Breve copla de Antonio Machado (1907) inspirada en la lírica popular andaluza sobre el vacío que deja el desamor."
+  },
+  {
+    "id": "es-010",
+    "deck": "es",
+    "number": 10,
+    "author": {
+      "name": "Miguel Hernández",
+      "work": "Nanas de la cebolla"
+    },
+    "kimariji": {
+      "text": "tu risa",
+      "display": "Tu risa",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Tu risa me hace libre,",
+        "me pone alas.",
+        "Soledades me quita,",
+        "cárcel me arranca."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Boca que vuela,",
+        "corazón que en tus labios",
+        "relampaguea."
+      ]
+    },
+    "notes": "Estrofa de las «Nanas de la cebolla» (Cancionero y romancero de ausencias), escrita por Miguel Hernández en prisión en 1939.",
+    "audio": {
+      "src": "/audio/es/es-010.mp3",
+      "durationMs": 12168
+    }
+  },
+  {
+    "id": "es-011",
+    "deck": "es",
+    "number": 11,
+    "author": {
+      "name": "Juana de Ibarbourou",
+      "work": "Lo quiero con la sangre, con el hueso"
+    },
+    "kimariji": {
+      "text": "lo",
+      "display": "Lo",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Lo quiero con la sangre, con el hueso,",
+        "con el ojo que mira y el aliento,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "con la frente que inclina el pensamiento,",
+        "con este corazón caliente y preso,"
+      ]
+    },
+    "notes": "Cuarteto de la poetisa uruguaya Juana de Ibarbourou («Juana de América»).",
+    "audio": {
+      "src": "/audio/es/es-011.mp3",
+      "durationMs": 12984
+    }
+  },
+  {
+    "id": "es-012",
+    "deck": "es",
+    "number": 12,
+    "author": {
+      "name": "José Martí",
+      "work": "Versos sencillos (XXXIX)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cultivo una rosa blanca",
+        "en junio como en enero"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "para el amigo sincero",
+        "que me da su mano franca."
+      ]
+    },
+    "kimariji": {
+      "text": "cultivo",
+      "display": "Cultivo",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-012.mp3",
+      "durationMs": 10680
+    },
+    "notes": "Poema XXXIX de Versos sencillos (1891) de José Martí, célebre símbolo de amistad y nobleza en toda Hispanoamérica."
+  },
+  {
+    "id": "es-013",
+    "deck": "es",
+    "number": 13,
+    "author": {
+      "name": "Santa Teresa de Jesús",
+      "work": "Glosa a lo divino"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Aquesta divina prisión",
+        "del amor con que yo vivo"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ha hecho a Dios mi cautivo,",
+        "y libre mi corazón;"
+      ]
+    },
+    "kimariji": {
+      "text": "aquesta",
+      "display": "Aquesta",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-013.mp3",
+      "durationMs": 8928
+    },
+    "notes": "Primera estrofa de las célebres coplas místicas de Santa Teresa de Jesús en el Siglo de Oro español."
+  },
+  {
+    "id": "es-014",
+    "deck": "es",
+    "number": 14,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima LIII"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Volverán las oscuras golondrinas",
+        "en tu balcón sus nidos a colgar,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y otra vez con el ala a sus cristales",
+        "jugando llamarán."
+      ]
+    },
+    "kimariji": {
+      "text": "volveran",
+      "display": "Volverán",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-014.mp3",
+      "durationMs": 11592
+    },
+    "notes": "Estrofa inicial de la Rima LIII de Bécquer, que contrapone el ciclo eterno de la naturaleza con lo irrepetible del amor perdido."
+  },
+  {
+    "id": "es-015",
+    "deck": "es",
+    "number": 15,
+    "author": {
+      "name": "Sor Juana Inés de la Cruz",
+      "work": "Soneto CXLV"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Este que ves, engaño colorido,",
+        "que del arte ostentando los primores,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "con falsos silogismos de colores",
+        "es cauteloso engaño del sentido;"
+      ]
+    },
+    "kimariji": {
+      "text": "este",
+      "display": "Este",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-015.mp3",
+      "durationMs": 10536
+    },
+    "notes": "Cuarteto inicial del célebre soneto barroco de la poetisa novohispana Sor Juana Inés de la Cruz ante su propio retrato."
+  },
+  {
+    "id": "es-016",
+    "deck": "es",
+    "number": 16,
+    "author": {
+      "name": "José de Espronceda",
+      "work": "Canción del pirata"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Con diez cañones por banda,",
+        "viento en popa, a toda vela,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no corta el mar, sino vuela",
+        "un velero bergantín."
+      ]
+    },
+    "kimariji": {
+      "text": "con",
+      "display": "Con",
+      "length": 3
+    },
+    "audio": {
+      "src": "/audio/es/es-016.mp3",
+      "durationMs": 14040
+    },
+    "notes": "Estrofa inicial de la Canción del pirata (1835), himno romántico a la libertad de José de Espronceda."
+  },
+  {
+    "id": "es-017",
+    "deck": "es",
+    "number": 17,
+    "author": {
+      "name": "Rubén Darío",
+      "work": "Canción de otoño en primavera"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Juventud, divino tesoro,",
+        "¡ya te vas para no volver!"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Cuando quiero llorar, no lloro...",
+        "y a veces lloro sin querer."
+      ]
+    },
+    "kimariji": {
+      "text": "juventud",
+      "display": "Juventud",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-017.mp3",
+      "durationMs": 11520
+    },
+    "notes": "Estribillo inmortal de Cantos de vida y esperanza (1905) del poeta nicaragüense Rubén Darío."
+  },
+  {
+    "id": "es-018",
+    "deck": "es",
+    "number": 18,
+    "author": {
+      "name": "Francisco de Quevedo",
+      "work": "Letrilla satírica"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Y pues quien le trae al lado",
+        "es hermoso, aunque sea fiero,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "poderoso caballero",
+        "es don Dinero."
+      ]
+    },
+    "kimariji": {
+      "text": "y pues quien",
+      "display": "Y pues quien",
+      "length": 12
+    },
+    "audio": {
+      "src": "/audio/es/es-018.mp3",
+      "durationMs": 10464
+    },
+    "notes": "Vuelta y estribillo de la célebre letrilla satírica barroca de Francisco de Quevedo sobre el poder del dinero."
+  },
+  {
+    "id": "es-019",
+    "deck": "es",
+    "number": 19,
+    "author": {
+      "name": "Amado Nervo",
+      "work": "En paz"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Mas no me prometiste tan solo noches buenas,",
+        "y en cambio tuve algunas santamente serenas..."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Amé, fui amado, el sol acarició mi faz.",
+        "¡Vida, nada me debes! ¡Vida, estamos en paz!"
+      ]
+    },
+    "kimariji": {
+      "text": "mas",
+      "display": "Mas",
+      "length": 3
+    },
+    "audio": {
+      "src": "/audio/es/es-019.mp3",
+      "durationMs": 17712
+    },
+    "notes": "Versos finales de 'En paz' (Elevación, 1917), poema testamentario del escritor mexicano Amado Nervo."
+  },
+  {
+    "id": "es-020",
+    "deck": "es",
+    "number": 20,
+    "author": {
+      "name": "Garcilaso de la Vega",
+      "work": "Soneto XXIII"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En tanto que de rosa y azucena",
+        "se muestra la color en vuestro gesto,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y que vuestro mirar ardiente, honesto,",
+        "enciende al corazón y lo refrena;"
+      ]
+    },
+    "kimariji": {
+      "text": "en tanto",
+      "display": "En tanto",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-020.mp3",
+      "durationMs": 12336
+    },
+    "notes": "Cuarteto inicial del soneto renacentista de Garcilaso de la Vega sobre el tópico clásico del carpe diem."
+  },
+  {
+    "id": "es-021",
+    "deck": "es",
+    "number": 21,
+    "author": {
+      "name": "Luis de Góngora",
+      "work": "Letrilla"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Y pues nadie me ha de ver",
+        "ni a mi necedad mirar,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ándeme yo caliente",
+        "y ríase la gente."
+      ]
+    },
+    "kimariji": {
+      "text": "y pues nadie",
+      "display": "Y pues nadie",
+      "length": 12
+    },
+    "audio": {
+      "src": "/audio/es/es-021.mp3",
+      "durationMs": 8184
+    },
+    "notes": "Vuelta y estribillo epicúreo de Luis de Góngora (1581) que reivindica los placeres sencillos frente a las ambiciones."
+  },
+  {
+    "id": "es-022",
+    "deck": "es",
+    "number": 22,
+    "author": {
+      "name": "Rosalía de Castro",
+      "work": "En las orillas del Sar"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Dicen que no hablan las plantas,",
+        "ni las fuentes, ni los pájaros,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ni el onda con sus rumores,",
+        "ni con su brillo los astros."
+      ]
+    },
+    "kimariji": {
+      "text": "dicen",
+      "display": "Dicen",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-022.mp3",
+      "durationMs": 10536
+    },
+    "notes": "Versos de En las orillas del Sar (1884) de Rosalía de Castro, obra cumbre del posromanticismo en lengua castellana."
+  },
+  {
+    "id": "es-023",
+    "deck": "es",
+    "number": 23,
+    "author": {
+      "name": "Lope de Vega",
+      "work": "La Dorotea"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A mis soledades voy,",
+        "de mis soledades vengo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "porque para andar conmigo",
+        "me bastan mis pensamientos."
+      ]
+    },
+    "kimariji": {
+      "text": "a",
+      "display": "A",
+      "length": 1
+    },
+    "audio": {
+      "src": "/audio/es/es-023.mp3",
+      "durationMs": 7296
+    },
+    "notes": "Célebre romancillo incluido en La Dorotea (1632) de Lope de Vega sobre la serenidad de la introspección."
+  },
+  {
+    "id": "es-024",
+    "deck": "es",
+    "number": 24,
+    "author": {
+      "name": "Jorge Luis Borges",
+      "work": "El remordimiento"
+    },
+    "kimariji": {
+      "text": "he",
+      "display": "He",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "He cometido el peor de los pecados",
+        "que un hombre puede cometer. No he sido feliz"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Que los glaciares del olvido",
+        "me arrastren y me pierdan, despiadados."
+      ]
+    },
+    "notes": "Cuarteto inicial del célebre soneto «El remordimiento» (La moneda de hierro, 1976) de Jorge Luis Borges.",
+    "audio": {
+      "src": "/audio/es/es-024.mp3",
+      "durationMs": 18240
+    }
+  },
+  {
+    "id": "es-025",
+    "deck": "es",
+    "number": 25,
+    "author": {
+      "name": "José Asunción Silva",
+      "work": "Nocturno"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Una noche,",
+        "una noche toda llena de perfumes,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "de murmullos y de músicas de alas,",
+        "una noche en que ardían en la sombra."
+      ]
+    },
+    "kimariji": {
+      "text": "una",
+      "display": "Una",
+      "length": 3
+    },
+    "audio": {
+      "src": "/audio/es/es-025.mp3",
+      "durationMs": 13896
+    },
+    "notes": "Arranque rítmico del célebre Nocturno del poeta colombiano José Asunción Silva, precursor del Modernismo."
+  },
+  {
+    "id": "es-026",
+    "deck": "es",
+    "number": 26,
+    "author": {
+      "name": "Alfonsina Storni",
+      "work": "Tú me quieres blanca"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ni un rayo de luna filtrado me haya.",
+        "Ni una margarita se diga mi hermana."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Tú me quieres nívea:",
+        "Tú me quieres blanca.",
+        "Tú me quieres alba."
+      ]
+    },
+    "kimariji": {
+      "text": "ni",
+      "display": "Ni",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-026.mp3",
+      "durationMs": 15288
+    },
+    "notes": "Poema de El dulce daño (1918) de la escritora argentina Alfonsina Storni, referente del posmodernismo hispanoamericano."
+  },
+  {
+    "id": "es-027",
+    "deck": "es",
+    "number": 27,
+    "author": {
+      "name": "José Santos Chocano",
+      "work": "Blasón"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cuando me siento inca, le rindo vasallaje,",
+        "al Sol, que me da el cetro de su poder real;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "cuando me siento hispano y evoco el coloniaje,",
+        "parecen mis estrofas trompetas de cristal."
+      ]
+    },
+    "kimariji": {
+      "text": "cuando me",
+      "display": "Cuando me",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-027.mp3",
+      "durationMs": 16296
+    },
+    "notes": "Soneto emblemático de Alma América (1906) del poeta peruano José Santos Chocano, figura clave del mundonovismo."
+  },
+  {
+    "id": "es-028",
+    "deck": "es",
+    "number": 28,
+    "author": {
+      "name": "Gutierre de Cetina",
+      "work": "Madrigal"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ojos claros, serenos,",
+        "si de un dulce mirar sois alabados,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¿por qué, si me miráis, miráis airados?"
+      ]
+    },
+    "kimariji": {
+      "text": "ojos",
+      "display": "Ojos",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-028.mp3",
+      "durationMs": 8784
+    },
+    "notes": "Madrigal renacentista por excelencia. La pregunta retórica a los ojos de la amada condensa la paradoja del amor cortés entre la dulzura y la ira."
+  },
+  {
+    "id": "es-029",
+    "deck": "es",
+    "number": 29,
+    "author": {
+      "name": "San Juan de la Cruz",
+      "work": "Noche oscura del alma"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En una noche oscura,",
+        "con ansias, en amores inflamada,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¡oh dichosa ventura!,",
+        "salí sin ser notada,",
+        "estando ya mi casa sosegada."
+      ]
+    },
+    "kimariji": {
+      "text": "en una",
+      "display": "En una",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-029.mp3",
+      "durationMs": 11280
+    },
+    "notes": "Lira inicial de la 'Noche oscura', cumbre de la mística española. La salida nocturna del alma hacia la unión con Dios se expresa con una sencillez lírica inigualable."
+  },
+  {
+    "id": "es-030",
+    "deck": "es",
+    "number": 30,
+    "author": {
+      "name": "Fray Luis de León",
+      "work": "Oda a la vida retirada"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Qué descansada vida",
+        "la del que huye del mundanal ruido,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y sigue la escondida",
+        "senda, por donde han ido",
+        "los pocos sabios que en el mundo han sido!"
+      ]
+    },
+    "kimariji": {
+      "text": "que descansada",
+      "display": "¡Qué descansada",
+      "length": 14
+    },
+    "audio": {
+      "src": "/audio/es/es-030.mp3",
+      "durationMs": 16728
+    },
+    "notes": "Lira inicial de la oda más famosa de Fray Luis. El elogio del retiro y la paz del campo frente al ruido del mundo resume el ideal renacentista del 'beatus ille'."
+  },
+  {
+    "id": "es-031",
+    "deck": "es",
+    "number": 31,
+    "author": {
+      "name": "Luis de Góngora",
+      "work": "Soneto a Córdoba"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Oh excelso muro, oh torres coronadas",
+        "de honor, de majestad, de gallardía!"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¡Oh gran río, gran rey de Andalucía,",
+        "de arenas nobles, ya que no doradas!"
+      ]
+    },
+    "kimariji": {
+      "text": "oh",
+      "display": "¡Oh",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-031.mp3",
+      "durationMs": 19704
+    },
+    "notes": "Cuarteto inicial del soneto dedicado a Córdoba. Góngora despliega la hipérbole y el apóstrofe barroco para exaltar la ciudad, con el Guadalquivir como 'rey de Andalucía'."
+  },
+  {
+    "id": "es-032",
+    "deck": "es",
+    "number": 32,
+    "author": {
+      "name": "Francisco de Quevedo",
+      "work": "Amor constante más allá de la muerte"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Su cuerpo dejará, no su cuidado;",
+        "serán ceniza, mas tendrá sentido;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "polvo serán, mas polvo enamorado."
+      ]
+    },
+    "kimariji": {
+      "text": "su",
+      "display": "Su",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-032.mp3",
+      "durationMs": 8904
+    },
+    "notes": "Terceto final del soneto metafísico más célebre del Barroco español, publicado póstumamente en El Parnaso español (1648)."
+  },
+  {
+    "id": "es-033",
+    "deck": "es",
+    "number": 33,
+    "author": {
+      "name": "Francisco de Quevedo",
+      "work": "Salmo XVII (Miré los muros de la patria mía)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Miré los muros de la patria mía,",
+        "si un tiempo fuertes, ya desmoronados,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "de la carrera de la edad cansados,",
+        "por quien caduca ya su valentía."
+      ]
+    },
+    "kimariji": {
+      "text": "mire",
+      "display": "Miré",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-033.mp3",
+      "durationMs": 11088
+    },
+    "notes": "Cuarteto inicial del soneto de la meditación sobre la decadencia y la muerte. La mirada a los muros derruidos de la patria abre el desengaño barroco sobre la fugacidad de todo lo humano."
+  },
+  {
+    "id": "es-034",
+    "deck": "es",
+    "number": 34,
+    "author": {
+      "name": "José de Espronceda",
+      "work": "Canción del pirata"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Que es mi barco mi tesoro,",
+        "que es mi dios la libertad,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "mi ley, la fuerza y el viento,",
+        "mi única patria, la mar."
+      ]
+    },
+    "kimariji": {
+      "text": "que es mi",
+      "display": "Que es mi",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-034.mp3",
+      "durationMs": 11064
+    },
+    "notes": "Estribillo inmortal de la 'Canción del pirata' (1835) de José de Espronceda, manifiesto del individualismo y la libertad romántica."
+  },
+  {
+    "id": "es-035",
+    "deck": "es",
+    "number": 35,
+    "author": {
+      "name": "Sor Juana Inés de la Cruz",
+      "work": "Soneto (Esta tarde, mi bien, cuando te hablaba)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Esta tarde, mi bien, cuando te hablaba,",
+        "como en tu rostro y tus acciones vía"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que con palabras no te persuadía,",
+        "que el corazón me vieses deseaba;"
+      ]
+    },
+    "kimariji": {
+      "text": "esta",
+      "display": "Esta",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-035.mp3",
+      "durationMs": 10752
+    },
+    "notes": "Cuarteto inicial del soneto en que Sor Juana confiesa el deseo de mostrar el amor con el corazón antes que con palabras. La 'Décima Musa' mexicana une conceptismo y emoción."
+  },
+  {
+    "id": "es-036",
+    "deck": "es",
+    "number": 36,
+    "author": {
+      "name": "José Martí",
+      "work": "Versos sencillos (XLIV)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Tiene el leopardo un abrigo",
+        "en su monte seco y pardo:"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "yo tengo más que el leopardo,",
+        "porque tengo un buen amigo."
+      ]
+    },
+    "kimariji": {
+      "text": "tiene",
+      "display": "Tiene",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-036.mp3",
+      "durationMs": 9552
+    },
+    "notes": "Redondilla octosílaba de los Versos sencillos (1891) de José Martí que exalta el valor de la amistad por encima de cualquier riqueza."
+  },
+  {
+    "id": "es-037",
+    "deck": "es",
+    "number": 37,
+    "author": {
+      "name": "Rubén Darío",
+      "work": "Sonatina"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "La princesa está triste... ¿Qué tendrá la princesa?",
+        "Los suspiros se escapan de su boca de fresa,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que ha perdido la risa, que ha perdido el color."
+      ]
+    },
+    "kimariji": {
+      "text": "la princesa",
+      "display": "La princesa",
+      "length": 11
+    },
+    "audio": {
+      "src": "/audio/es/es-037.mp3",
+      "durationMs": 11520
+    },
+    "notes": "Apertura de 'Sonatina', incluida en Prosas profanas (1896). Rubén Darío consolida el Modernismo con esta princesa melancólica y la musicalidad del verso alejandrino."
+  },
+  {
+    "id": "es-038",
+    "deck": "es",
+    "number": 38,
+    "author": {
+      "name": "Manuel Acuña",
+      "work": "Nocturno a Rosario"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Pues bien! yo necesito",
+        "decirte que te adoro,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "decirte que te quiero",
+        "con todo el corazón;"
+      ]
+    },
+    "kimariji": {
+      "text": "pues",
+      "display": "¡Pues",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-038.mp3",
+      "durationMs": 7128
+    },
+    "notes": "Arranque del 'Nocturno' más célebre de la poesía mexicana. Manuel Acuña escribió estos versos desesperados antes de suicidarse a los 24 años; el poema es emblema del romanticismo hispanoamericano."
+  },
+  {
+    "id": "es-039",
+    "deck": "es",
+    "number": 39,
+    "author": {
+      "name": "Antonio Machado",
+      "work": "Soledades, galerías y otros poemas"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Anoche cuando dormía",
+        "soñé, ¡bendita ilusión!,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que una fontana fluía",
+        "dentro de mi corazón."
+      ]
+    },
+    "kimariji": {
+      "text": "anoche",
+      "display": "Anoche",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-039.mp3",
+      "durationMs": 8664
+    },
+    "notes": "Primera cuarteta del poema en que Machado alegoriza el despertar espiritual. La fontana, la colmena y el sol son imágenes del corazón que se abre a la fe y al amor."
+  },
+  {
+    "id": "es-040",
+    "deck": "es",
+    "number": 40,
+    "author": {
+      "name": "Federico García Lorca",
+      "work": "La guitarra"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Empieza el llanto",
+        "de la guitarra."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Se rompen las copas",
+        "de la madrugada."
+      ]
+    },
+    "kimariji": {
+      "text": "empieza",
+      "display": "Empieza",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-040.mp3",
+      "durationMs": 10392
+    },
+    "notes": "Estrofa inicial de 'La guitarra' (Poema del cante jondo, 1931), donde Federico García Lorca convierte el toque flamenco en un lamento cósmico."
+  },
+  {
+    "id": "es-041",
+    "deck": "es",
+    "number": 41,
+    "author": {
+      "name": "Rafael Alberti",
+      "work": "Se equivocó la paloma"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Se equivocó la paloma.",
+        "Se equivocaba."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Por ir al Norte, fue al Sur.",
+        "Creyó que el trigo era agua."
+      ]
+    },
+    "kimariji": {
+      "text": "se equivoco",
+      "display": "Se equivocó",
+      "length": 11
+    },
+    "audio": {
+      "src": "/audio/es/es-041.mp3",
+      "durationMs": 11880
+    },
+    "notes": "Inicio del poema musicado por Carlos Guastavino. La paloma equivocada es imagen del extravío amoroso y existencial, con la aparente sencillez característica de Alberti."
+  },
+  {
+    "id": "es-042",
+    "deck": "es",
+    "number": 42,
+    "author": {
+      "name": "Miguel Hernández",
+      "work": "Vientos del pueblo me llevan"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Vientos del pueblo me llevan,",
+        "vientos del pueblo me arrastran,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "me esparcen el corazón",
+        "y me aventan la garganta."
+      ]
+    },
+    "kimariji": {
+      "text": "vientos",
+      "display": "Vientos",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-042.mp3",
+      "durationMs": 9744
+    },
+    "notes": "Cuarteta inicial de 'Vientos del pueblo me llevan' (1937), poema emblemático de la poesía cívica y comprometida de Miguel Hernández."
+  },
+  {
+    "id": "es-043",
+    "deck": "es",
+    "number": 43,
+    "author": {
+      "name": "Pablo Neruda",
+      "work": "Poema 20 (Puedo escribir los versos más tristes esta noche)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Puedo escribir los versos más tristes esta noche.",
+        "Escribir, por ejemplo: «La noche está estrellada,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y tiritan, azules, los astros, a lo lejos».",
+        "El viento de la noche gira en el cielo y canta."
+      ]
+    },
+    "kimariji": {
+      "text": "puedo",
+      "display": "Puedo",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-043.mp3",
+      "durationMs": 17160
+    },
+    "notes": "Apertura del poema más célebre de 'Veinte poemas de amor y una canción desesperada' (1924). La melancolía del amor perdido y la noche estrellada definen la voz inicial de Neruda."
+  },
+  {
+    "id": "es-044",
+    "deck": "es",
+    "number": 44,
+    "author": {
+      "name": "Gabriela Mistral",
+      "work": "Piececitos"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Piececitos de niño,",
+        "azulosos de frío,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¡cómo os ven y no os cubren,",
+        "Dios mío!"
+      ]
+    },
+    "kimariji": {
+      "text": "piececitos",
+      "display": "Piececitos",
+      "length": 10
+    },
+    "audio": {
+      "src": "/audio/es/es-044.mp3",
+      "durationMs": 9288
+    },
+    "notes": "Cuarteta inicial de uno de los poemas más conmovedores de 'Ternura'. Gabriela Mistral, Nobel de Literatura 1945, denuncia la indiferencia ante la infancia desvalida."
+  },
+  {
+    "id": "es-045",
+    "deck": "es",
+    "number": 45,
+    "author": {
+      "name": "César Vallejo",
+      "work": "Piedra negra sobre una piedra blanca"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Me moriré en París con aguacero,",
+        "un día del cual tengo ya el recuerdo."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Me moriré en París —y no me corro—",
+        "tal vez un jueves, como es hoy, de otoño."
+      ]
+    },
+    "kimariji": {
+      "text": "me morire",
+      "display": "Me moriré",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-045.mp3",
+      "durationMs": 14328
+    },
+    "notes": "Cuarteto inicial del célebre soneto póstumo de Poemas humanos (1939), donde el poeta peruano César Vallejo profetiza su propia muerte en París."
+  },
+  {
+    "id": "es-046",
+    "deck": "es",
+    "number": 46,
+    "author": {
+      "name": "Nicolás Guillén",
+      "work": "La muralla"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Para hacer esta muralla,",
+        "tráiganme todas las manos:"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "los negros, sus manos negras,",
+        "los blancos, sus blancas manos."
+      ]
+    },
+    "kimariji": {
+      "text": "para hacer",
+      "display": "Para hacer",
+      "length": 10
+    },
+    "audio": {
+      "src": "/audio/es/es-046.mp3",
+      "durationMs": 10176
+    },
+    "notes": "Estrofa inicial de 'La muralla' (La paloma de vuelo popular, 1958), célebre poema del poeta nacional cubano Nicolás Guillén en favor de la fraternidad."
+  },
+  {
+    "id": "es-047",
+    "deck": "es",
+    "number": 47,
+    "author": {
+      "name": "Jorge Luis Borges",
+      "work": "Poema de los dones"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Nadie rebaje a lágrima o reproche",
+        "esta declaración de la maestría"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "de Dios, que con magnífica ironía",
+        "me dio a la vez los libros y la noche."
+      ]
+    },
+    "kimariji": {
+      "text": "nadie",
+      "display": "Nadie",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-047.mp3",
+      "durationMs": 13176
+    },
+    "notes": "Cuarteto inicial del poema en que Borges asume su ceguera como don irónico. La biblioteca y la noche, los libros y la oscuridad, definen la paradoxa de su destino literario."
+  },
+  {
+    "id": "es-048",
+    "deck": "es",
+    "number": 48,
+    "author": {
+      "name": "Octavio Paz",
+      "work": "Hermandad"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Soy hombre: duro poco",
+        "y es enorme la noche."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Pero miro hacia arriba:",
+        "las estrellas escriben."
+      ]
+    },
+    "kimariji": {
+      "text": "soy hombre",
+      "display": "Soy hombre",
+      "length": 10
+    },
+    "audio": {
+      "src": "/audio/es/es-048.mp3",
+      "durationMs": 11232
+    },
+    "notes": "Estrofa inicial de 'Hermandad' (Árbol adentro, 1987), breve meditación cósmica de Octavio Paz sobre la condición humana frente al universo."
+  },
+  {
+    "id": "es-049",
+    "deck": "es",
+    "number": 49,
+    "author": {
+      "name": "Mario Benedetti",
+      "work": "Te quiero"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Tus manos son mi caricia,",
+        "mis acordes cotidianos;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "te quiero porque tus manos",
+        "trabajan por la justicia."
+      ]
+    },
+    "kimariji": {
+      "text": "tus",
+      "display": "Tus",
+      "length": 3
+    },
+    "audio": {
+      "src": "/audio/es/es-049.mp3",
+      "durationMs": 9336
+    },
+    "notes": "Cuarteta inicial del poema más popular de Benedetti. El amor cotidiano y comprometido, lejos del romanticismo idealizado, define la voz del poeta uruguayo."
+  },
+  {
+    "id": "es-050",
+    "deck": "es",
+    "number": 50,
+    "author": {
+      "name": "José Asunción Silva",
+      "work": "Los maderos de San Juan"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Aserrín, aserrán!",
+        "Los maderos de San Juan"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "piden queso, piden pan;",
+        "los de Roque, alfandoque."
+      ]
+    },
+    "kimariji": {
+      "text": "aserrin",
+      "display": "¡Aserrín",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-050.mp3",
+      "durationMs": 11472
+    },
+    "notes": "Estribillo popular con el que arranca 'Los maderos de San Juan' (1892), célebre poema nostálgico del modernista colombiano José Asunción Silva."
+  },
+  {
+    "id": "es-051",
+    "deck": "es",
+    "number": 51,
+    "author": {
+      "name": "Delmira Agustini",
+      "work": "El intruso"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Amor, la noche estaba trágica y sollozante",
+        "cuando tu llave de oro cantó en mi cerradura;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "luego, la puerta abierta sobre la sombra helante,",
+        "tu forma fue una mancha de luz y de blancura."
+      ]
+    },
+    "kimariji": {
+      "text": "amor",
+      "display": "Amor",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-051.mp3",
+      "durationMs": 15624
+    },
+    "notes": "Cuarteto inicial de 'El intruso'. Delmira Agustini, pionera del erotismo femenino en la poesía hispanoamericana, imagina la llegada del amante como una presencia fantasmal y luminosa."
+  },
+  {
+    "id": "es-052",
+    "deck": "es",
+    "number": 52,
+    "author": {
+      "name": "Alfonsina Storni",
+      "work": "Hombre pequeñito"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Hombre pequeñito, hombre pequeñito,",
+        "suelta a tu canario que quiere volar..."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Yo soy el canario, hombre pequeñito,",
+        "déjame saltar."
+      ]
+    },
+    "kimariji": {
+      "text": "hombre",
+      "display": "Hombre",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-052.mp3",
+      "durationMs": 16152
+    },
+    "notes": "Estrofa inicial de 'Hombre pequeñito' (Irremediablemente, 1919), alegato de libertad e independencia de la poeta argentina Alfonsina Storni."
+  },
+  {
+    "id": "es-053",
+    "deck": "es",
+    "number": 53,
+    "author": {
+      "name": "Emilio Prados",
+      "work": "Cerré mi puerta al mundo"
+    },
+    "kimariji": {
+      "text": "cerre",
+      "display": "Cerré",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cerré mi puerta al mundo;",
+        "se me perdió la carne por el sueño…"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Me quedé, interno, mágico, invisible,",
+        "desnudo como un ciego."
+      ]
+    },
+    "notes": "Poema de Emilio Prados (Generación del 27), de tono intimista y surrealista.",
+    "audio": {
+      "src": "/audio/es/es-053.mp3",
+      "durationMs": 14352
+    }
+  },
+  {
+    "id": "es-054",
+    "deck": "es",
+    "number": 54,
+    "author": {
+      "name": "Vicente Huidobro",
+      "work": "Arte poética"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Por qué cantáis la rosa, ¡oh Poetas!",
+        "Hacedla florecer en el poema;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "solo para nosotros",
+        "viven todas las cosas bajo el Sol."
+      ]
+    },
+    "kimariji": {
+      "text": "por que",
+      "display": "Por qué",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-054.mp3",
+      "durationMs": 11664
+    },
+    "notes": "Estrofa final de 'Arte poética' (El espejo de agua, 1916), donde Vicente Huidobro exige al poeta dar vida propia a las cosas dentro del poema."
+  },
+  {
+    "id": "es-055",
+    "deck": "es",
+    "number": 55,
+    "author": {
+      "name": "Juan Ramón Jiménez",
+      "work": "El viaje definitivo"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Y yo me iré. Y se quedarán los pájaros",
+        "cantando;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y se quedará mi huerto, con su verde árbol,",
+        "y con su pozo blanco."
+      ]
+    },
+    "kimariji": {
+      "text": "y yo",
+      "display": "Y yo",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-055.mp3",
+      "durationMs": 10272
+    },
+    "notes": "Arranque del poema más antologado de Juan Ramón. La serena aceptación de la muerte convive con la permanencia del mundo natural, en la línea de su poesía desnuda y esencial."
+  },
+  {
+    "id": "es-056",
+    "deck": "es",
+    "number": 56,
+    "author": {
+      "name": "Pedro Salinas",
+      "work": "La voz a ti debida (Para vivir no quiero)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Para vivir no quiero",
+        "islas, palacios, torres."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¡Qué alegría más alta:",
+        "vivir en los pronombres!"
+      ]
+    },
+    "kimariji": {
+      "text": "para vivir",
+      "display": "Para vivir",
+      "length": 10
+    },
+    "audio": {
+      "src": "/audio/es/es-056.mp3",
+      "durationMs": 20664
+    },
+    "notes": "Cuarteta emblemática de 'La voz a ti debida'. Salinas renuncia a la retórica del amor para quedarse con la esencia: el tú y el yo, los pronombres como patria del enamorado."
+  },
+  {
+    "id": "es-057",
+    "deck": "es",
+    "number": 57,
+    "author": {
+      "name": "Luis Cernuda",
+      "work": "Donde habite el olvido (I)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Allá, allá lejos;",
+        "donde habite el olvido."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "En los vastos jardines sin aurora",
+        "donde yo solo sea memoria de una piedra."
+      ]
+    },
+    "kimariji": {
+      "text": "alla",
+      "display": "Allá",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-057.mp3",
+      "durationMs": 13224
+    },
+    "notes": "Estrofa del poema titular de 'Donde habite el olvido' (1934), donde Luis Cernuda retoma el verso de Bécquer para expresar el anhelo de paz tras el desamor."
+  },
+  {
+    "id": "es-058",
+    "deck": "es",
+    "number": 58,
+    "author": {
+      "name": "Dulce María Loynaz",
+      "work": "Si me quieres, quiéreme entera"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Si me quieres, quiéreme entera,",
+        "no por zonas de luz o sombra..."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Si me quieres, quiéreme negra",
+        "y blanca, y gris, y verde, y rubia,"
+      ]
+    },
+    "kimariji": {
+      "text": "si",
+      "display": "Si",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-058.mp3",
+      "durationMs": 13296
+    },
+    "notes": "Cuarteta inicial del poema que la RAE difundió en la voz de Rozalén. La poeta cubana exige un amor total, sin fragmentos ni selecciones, en una de las declaraciones amorosas más rotundas del siglo XX."
+  },
+  {
+    "id": "es-059",
+    "deck": "es",
+    "number": 59,
+    "author": {
+      "name": "Jaime Gil de Biedma",
+      "work": "No volveré a ser joven"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Que la vida iba en serio",
+        "uno lo empieza a comprender más tarde"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "—como todos los jóvenes, yo vine",
+        "a llevarme la vida por delante."
+      ]
+    },
+    "kimariji": {
+      "text": "que la",
+      "display": "Que la",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-059.mp3",
+      "durationMs": 9888
+    },
+    "notes": "Arranque del poema más célebre de Gil de Biedma, incluido por la RAE en 'Amamos la poesía'. La toma de conciencia de la juventud perdida y de la seriedad de la vida define la poesía de la experiencia."
+  },
+  {
+    "id": "es-060",
+    "deck": "es",
+    "number": 60,
+    "author": {
+      "name": "Blas de Otero",
+      "work": "A la inmensa mayoría"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Aquí tenéis, en canto y alma, al hombre",
+        "aquel que amó, vivió, murió por dentro"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y un buen día bajó a la calle: entonces",
+        "comprendió: y rompió todos sus versos."
+      ]
+    },
+    "kimariji": {
+      "text": "aqui",
+      "display": "Aquí",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-060.mp3",
+      "durationMs": 14784
+    },
+    "notes": "Cuarteto inicial del poema que abre el libro homónimo de 1955. Blas de Otero representa el giro de la poesía existencial a la poesía social, con la calle y la colectividad como nuevo destinatario."
+  },
+  {
+    "id": "es-061",
+    "deck": "es",
+    "number": 61,
+    "author": {
+      "name": "Ángel González",
+      "work": "Quisiera, a veces, que borrase el tiempo"
+    },
+    "kimariji": {
+      "text": "quisieraa",
+      "display": "Quisiera,a",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quisiera,a veces,",
+        "que borrase el tiempo los nombres y los hechos de esta historia"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "como borrará un día mis palabras",
+        "que la repiten siempre tercas, roncas."
+      ]
+    },
+    "notes": "Poema de Ángel González sobre el paso del tiempo, el olvido y la persistencia de la memoria.",
+    "audio": {
+      "src": "/audio/es/es-061.mp3",
+      "durationMs": 12408
+    }
+  },
+  {
+    "id": "es-062",
+    "deck": "es",
+    "number": 62,
+    "author": {
+      "name": "Claudio Rodríguez",
+      "work": "Don de la ebriedad (Primera poesía)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Siempre la claridad viene del cielo;",
+        "es un don: no se halla entre las cosas"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "sino muy por encima, y las ocupa",
+        "haciendo de ellas vida."
+      ]
+    },
+    "kimariji": {
+      "text": "siempre",
+      "display": "Siempre",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-062.mp3",
+      "durationMs": 10872
+    },
+    "notes": "Arranque del libro que Claudio Rodríguez publicó con apenas veintitrés años. La claridad como don que desciende y transfigura lo real define una de las poéticas más originales de la posguerra española."
+  },
+  {
+    "id": "es-063",
+    "deck": "es",
+    "number": 63,
+    "author": {
+      "name": "Gloria Fuertes",
+      "work": "Pienso mesa y digo silla"
+    },
+    "kimariji": {
+      "text": "pienso",
+      "display": "Pienso",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Pienso mesa y digo silla,",
+        "compro pan y me lo dejo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "lo que aprendo se me olvida,",
+        "lo que pasa es que te quiero."
+      ]
+    },
+    "notes": "Poema breve y muy popular de Gloria Fuertes sobre el despiste enamorado.",
+    "audio": {
+      "src": "/audio/es/es-063.mp3",
+      "durationMs": 10320
+    }
+  },
+  {
+    "id": "es-064",
+    "deck": "es",
+    "number": 64,
+    "author": {
+      "name": "José Hierro",
+      "work": "Toca la vida sus palmas"
+    },
+    "kimariji": {
+      "text": "toca",
+      "display": "Toca",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Toca la vida sus palmas",
+        "y tañe sus instrumentos."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Acaso encienda su música",
+        "sólo para que olvidemos."
+      ]
+    },
+    "notes": "Poema breve de José Hierro sobre la música de la vida como consuelo frente al paso del tiempo.",
+    "audio": {
+      "src": "/audio/es/es-064.mp3",
+      "durationMs": 11088
+    }
+  },
+  {
+    "id": "es-065",
+    "deck": "es",
+    "number": 65,
+    "author": {
+      "name": "Octavio Paz",
+      "work": "Entre irse y quedarse duda el día"
+    },
+    "kimariji": {
+      "text": "entre",
+      "display": "Entre",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Entre irse y quedarse duda el día,",
+        "enamorado de su transparencia."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "La tarde circular es ya bahía:",
+        "en su quieto vaivén se mece el mundo."
+      ]
+    },
+    "notes": "Estrofas iniciales de «Entre irse y quedarse duda el día» (Árbol adentro, 1987) del poeta mexicano Octavio Paz, Premio Nobel de Literatura 1990.",
+    "audio": {
+      "src": "/audio/es/es-065.mp3",
+      "durationMs": 13368
+    }
+  },
+  {
+    "id": "es-066",
+    "deck": "es",
+    "number": 66,
+    "author": {
+      "name": "Silvio Rodríguez",
+      "work": "Ojalá"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ojalá pase algo que te borre de pronto",
+        "Una luz cegadora, un disparo de nieve"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Ojalá por lo menos que me lleve la muerte",
+        "Para no verte tanto, para no verte siempre"
+      ]
+    },
+    "kimariji": {
+      "text": "ojala",
+      "display": "Ojalá",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-066.mp3",
+      "durationMs": 15024
+    },
+    "notes": "Estrofa de 'Ojalá', una de las composiciones más emblemáticas del cantautor cubano Silvio Rodríguez."
+  },
+  {
+    "id": "es-067",
+    "deck": "es",
+    "number": 67,
+    "author": {
+      "name": "Garcilaso de la Vega",
+      "work": "Égloga I"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El dulce lamentar de dos pastores,",
+        "Salicio juntamente y Nemoroso,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "he de cantar, sus quejas imitando;",
+        "cuyas ovejas al cantar sabroso"
+      ]
+    },
+    "kimariji": {
+      "text": "el dulce",
+      "display": "El dulce",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-067.mp3",
+      "durationMs": 11976
+    },
+    "notes": "Apertura de la Égloga I, considerada la obra maestra de Garcilaso. Los pastores Salicio y Nemoroso encarnan el amor correspondido y el amor perdido, en la cumbre de la poesía pastoril renacentista."
+  },
+  {
+    "id": "es-068",
+    "deck": "es",
+    "number": 68,
+    "author": {
+      "name": "Vicente Aleixandre",
+      "work": "Se querían"
+    },
+    "kimariji": {
+      "text": "se que",
+      "display": "Sé que",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Sé que lunas se extinguen, renacen, viven, lloran."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Sé que dos cuerpos aman, dos almas se confunden."
+      ]
+    },
+    "notes": "Versos del poema «Se querían» (La destrucción o el amor, 1935) de Vicente Aleixandre, Premio Nobel de Literatura.",
+    "audio": {
+      "src": "/audio/es/es-068.mp3",
+      "durationMs": 18888
+    }
+  },
+  {
+    "id": "es-069",
+    "deck": "es",
+    "number": 69,
+    "author": {
+      "name": "Miguel de Unamuno",
+      "work": "Castilla"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Tú me levantas, tierra de Castilla,",
+        "en la rugosa palma de tu mano,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "al cielo que te enciende y te refresca,",
+        "al cielo, tu amo."
+      ]
+    },
+    "kimariji": {
+      "text": "tu me",
+      "display": "Tú me",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-069.mp3",
+      "durationMs": 12840
+    },
+    "notes": "Estrofa inicial de 'Castilla' (Poesías, 1907), donde Miguel de Unamuno convierte el paisaje austero de la meseta en símbolo espiritual."
+  },
+  {
+    "id": "es-070",
+    "deck": "es",
+    "number": 70,
+    "author": {
+      "name": "José Santos Chocano",
+      "work": "Blasón"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Soy el cantor de América autóctono y salvaje:",
+        "mi lira tiene un alma, mi canto un ideal."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Mi verso no se mece colgado de un ramaje",
+        "con un vaivén pausado de hamaca tropical."
+      ]
+    },
+    "kimariji": {
+      "text": "soy el",
+      "display": "Soy el",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-070.mp3",
+      "durationMs": 18000
+    },
+    "notes": "Cuarteto inicial de 'Blasón' (Alma América, 1906), célebre manifiesto poético del modernista peruano José Santos Chocano."
+  },
+  {
+    "id": "es-071",
+    "deck": "es",
+    "number": 71,
+    "author": {
+      "name": "Manuel Machado",
+      "work": "Cante hondo (Copla)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Vino, sentimiento,",
+        "guitarra y poesía"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "hacen los cantares",
+        "de la patria mía."
+      ]
+    },
+    "kimariji": {
+      "text": "vino",
+      "display": "Vino",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-071.mp3",
+      "durationMs": 8736
+    },
+    "notes": "Seguidilla emblemática de 'Cante hondo' (1912), donde Manuel Machado condensa la esencia lírica del folclore andaluz."
+  },
+  {
+    "id": "es-072",
+    "deck": "es",
+    "number": 72,
+    "author": {
+      "name": "Nicolás Guillén",
+      "work": "Balada de los dos abuelos"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Sombras que sólo yo veo,",
+        "me escoltan mis dos abuelos."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Lanza con punta de hueso,",
+        "tambor de cuero y madera:"
+      ]
+    },
+    "kimariji": {
+      "text": "sombras",
+      "display": "Sombras",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-072.mp3",
+      "durationMs": 17256
+    },
+    "notes": "Arranque de la 'Balada de los dos abuelos', poema central de la negritud hispanoamericana. Guillén funde las raíces africana y española en una sola identidad mestiza, con el ritmo del son como base."
+  },
+  {
+    "id": "es-073",
+    "deck": "es",
+    "number": 73,
+    "author": {
+      "name": "Francisco de Quevedo",
+      "work": "A una nariz"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Érase un hombre a una nariz pegado,",
+        "érase una nariz superlativa,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "érase una alquitara medio viva,",
+        "érase un pez espada mal barbado;"
+      ]
+    },
+    "kimariji": {
+      "text": "erase",
+      "display": "Érase",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-073.mp3",
+      "durationMs": 12936
+    },
+    "notes": "Soneto burlesco de Quevedo, probablemente dirigido contra Góngora. La acumulación hiperbólica de metáforas sobre la nariz es un ejemplo supremo del conceptismo y del humor satírico barroco."
+  },
+  {
+    "id": "es-074",
+    "deck": "es",
+    "number": 74,
+    "author": {
+      "name": "Jorge Guillén",
+      "work": "Cántico (Las doce en el reloj)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Queda curvo el firmamento,",
+        "compacto azul, sobre el día."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Es el redondeamiento",
+        "del esplendor: mediodía."
+      ]
+    },
+    "kimariji": {
+      "text": "queda",
+      "display": "Queda",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-074.mp3",
+      "durationMs": 12648
+    },
+    "notes": "Cuarteta de 'Cántico', obra cumbre de la poesía pura en la Generación del 27. Guillén celebra la plenitud del mediodía como epifanía del ser y de la alegría de existir."
+  },
+  {
+    "id": "es-075",
+    "deck": "es",
+    "number": 75,
+    "author": {
+      "name": "Gerardo Diego",
+      "work": "El ciprés de Silos"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Enhiesto surtidor de sombra y sueño",
+        "que acongojas el cielo con tu lanza."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Chorro que a las estrellas casi alcanza",
+        "devanado a sí mismo en loco empeño."
+      ]
+    },
+    "kimariji": {
+      "text": "enhiesto",
+      "display": "Enhiesto",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-075.mp3",
+      "durationMs": 16056
+    },
+    "notes": "Cuarteto inicial del soneto más famoso de Gerardo Diego, dedicado al ciprés del monasterio de Silos. La fusión de tradición clásica y vanguardia caracteriza la poética del autor."
+  },
+  {
+    "id": "es-076",
+    "deck": "es",
+    "number": 76,
+    "author": {
+      "name": "Anónimo",
+      "work": "Romance de Abenámar"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Abenámar, Abenámar,",
+        "moro de la morería!"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "el día que tú naciste",
+        "grandes señales había."
+      ]
+    },
+    "kimariji": {
+      "text": "abenamar",
+      "display": "¡Abenámar",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-076.mp3",
+      "durationMs": 9336
+    },
+    "notes": "Arranque del romance fronterizo más célebre del Romancero viejo. El diálogo entre el rey Juan II y el moro Abenámar sobre la belleza de Granada es una de las cimas de la poesía tradicional española."
+  },
+  {
+    "id": "es-077",
+    "deck": "es",
+    "number": 77,
+    "author": {
+      "name": "Jorge Manrique",
+      "work": "Coplas por la muerte de su padre (I)"
+    },
+    "kimariji": {
+      "text": "cuan",
+      "display": "cuán",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "cuán presto se va el placer,",
+        "cómo, después de acordado,",
+        "da dolor;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "cómo, a nuestro parecer,",
+        "cualquier tiempo pasado",
+        "fue mejor."
+      ]
+    },
+    "notes": "Segunda sextilla de la Copla I de Jorge Manrique (siglo XV), adaptada a la ortografía moderna.",
+    "audio": {
+      "src": "/audio/es/es-077.mp3",
+      "durationMs": 14208
+    }
+  },
+  {
+    "id": "es-078",
+    "deck": "es",
+    "number": 78,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima XXI (¿Qué es poesía?)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¿Qué es poesía?, dices mientras clavas",
+        "en mi pupila tu pupila azul."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¡Qué es poesía! ¿Y tú me lo preguntas?",
+        "Poesía... eres tú."
+      ]
+    },
+    "kimariji": {
+      "text": "que es poesia",
+      "display": "¿Qué es poesía?",
+      "length": 13
+    },
+    "audio": {
+      "src": "/audio/es/es-078.mp3",
+      "durationMs": 13464
+    },
+    "notes": "La rima más breve y célebre de Bécquer. La identificación entre poesía y la persona amada condensa el ideal romántico del amor como experiencia estética suprema."
+  },
+  {
+    "id": "es-079",
+    "deck": "es",
+    "number": 79,
+    "author": {
+      "name": "Rosalía de Castro",
+      "work": "Negra sombra"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cuando pienso que te fuiste,",
+        "negra sombra que me asombras,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "al pie de mi cabecera",
+        "tornas haciéndome mofa."
+      ]
+    },
+    "kimariji": {
+      "text": "cuando pienso",
+      "display": "Cuando pienso",
+      "length": 13
+    },
+    "audio": {
+      "src": "/audio/es/es-079.mp3",
+      "durationMs": 16008
+    },
+    "notes": "Estrofa central de 'Negra sombra', el poema más universal de Rosalía de Castro. La obsesión por la figura fantasmal del ser ausente define la poética doliente de la autora gallega."
+  },
+  {
+    "id": "es-080",
+    "deck": "es",
+    "number": 80,
+    "author": {
+      "name": "Antonio Machado",
+      "work": "Retrato"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Mi infancia son recuerdos de un patio de Sevilla,",
+        "y un huerto claro donde madura el limonero;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "mi juventud, veinte años en tierra de Castilla;",
+        "mi historia, algunos casos que recordar no quiero."
+      ]
+    },
+    "kimariji": {
+      "text": "mi",
+      "display": "Mi",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-080.mp3",
+      "durationMs": 15336
+    },
+    "notes": "Arranque del poema autobiográfico más célebre de Machado, incluido en 'Campos de Castilla'. La síntesis de su vida entre Sevilla y Castilla se ha convertido en una de las cuartetas más reconocibles de la poesía española."
+  },
+  {
+    "id": "es-081",
+    "deck": "es",
+    "number": 81,
+    "author": {
+      "name": "Federico García Lorca",
+      "work": "La aurora"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "La aurora de Nueva York tiene",
+        "cuatro columnas de cieno"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y un huracán de negras palomas",
+        "que chapotean en las aguas podridas."
+      ]
+    },
+    "kimariji": {
+      "text": "la aurora",
+      "display": "La aurora",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-081.mp3",
+      "durationMs": 8880
+    },
+    "notes": "Arranque de 'La aurora', de 'Poeta en Nueva York'. La visión desgarrada de la ciudad moderna como espacio de injusticia y deshumanización marca la etapa surrealista de Lorca."
+  },
+  {
+    "id": "es-082",
+    "deck": "es",
+    "number": 82,
+    "author": {
+      "name": "Vicente Aleixandre",
+      "work": "Unidad en ella"
+    },
+    "kimariji": {
+      "text": "cuerpo",
+      "display": "Cuerpo",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cuerpo feliz que fluye entre mis manos,",
+        "rostro amado donde contemplo el mundo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "donde graciosos pájaros se copian fugitivos,",
+        "volando a la región donde nada se olvida."
+      ]
+    },
+    "notes": "Cuarteto inicial de «Unidad en ella» (La destrucción o el amor, 1935) de Vicente Aleixandre, Premio Nobel de Literatura 1977.",
+    "audio": {
+      "src": "/audio/es/es-082.mp3",
+      "durationMs": 15792
+    }
+  },
+  {
+    "id": "es-083",
+    "deck": "es",
+    "number": 83,
+    "author": {
+      "name": "Pablo Neruda",
+      "work": "Poema 15 (Me gustas cuando callas)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Me gustas cuando callas porque estás como ausente,",
+        "y me oyes desde lejos, y mi voz no te toca."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Parece que los ojos se te hubieran volado",
+        "y parece que un beso te cerrara la boca."
+      ]
+    },
+    "kimariji": {
+      "text": "me gustas",
+      "display": "Me gustas",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-083.mp3",
+      "durationMs": 21480
+    },
+    "notes": "Arranque del poema más popular de 'Veinte poemas de amor'. La contemplación del silencio de la amada como forma de presencia ausente es una de las imágenes más replicadas de Neruda."
+  },
+  {
+    "id": "es-084",
+    "deck": "es",
+    "number": 84,
+    "author": {
+      "name": "Marqués de Santillana",
+      "work": "Serranilla de la vaquera de la Finojosa"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Moza tan fermosa",
+        "non vi en la frontera,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "como una vaquera",
+        "de la Finojosa."
+      ]
+    },
+    "kimariji": {
+      "text": "moza",
+      "display": "Moza",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-084.mp3",
+      "durationMs": 10200
+    },
+    "notes": "Arranque de la serranilla más célebre del Marqués de Santillana, figura central de la lírica culta del siglo XV. La belleza de la vaquera en la frontera de Castilla inaugura el paisaje pastoril en la poesía castellana."
+  },
+  {
+    "id": "es-085",
+    "deck": "es",
+    "number": 85,
+    "author": {
+      "name": "José Hernández",
+      "work": "Martín Fierro (La vuelta)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Los hermanos sean unidos,",
+        "porque esa es la ley primera;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "tengan unión verdadera",
+        "en cualquier tiempo que sea,"
+      ]
+    },
+    "kimariji": {
+      "text": "los hermanos",
+      "display": "Los hermanos",
+      "length": 12
+    },
+    "audio": {
+      "src": "/audio/es/es-085.mp3",
+      "durationMs": 12264
+    },
+    "notes": "Célebres versos de 'La vuelta de Martín Fierro' (1879), máxima moral y fraterna de la poesía gauchesca argentina de José Hernández."
+  },
+  {
+    "id": "es-086",
+    "deck": "es",
+    "number": 86,
+    "author": {
+      "name": "Gertrudis Gómez de Avellaneda",
+      "work": "Al partir"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Perla del mar! ¡Estrella de Occidente!",
+        "¡Hermosa Cuba! tu brillante cielo"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "la noche cubre con su opaco velo",
+        "como cubre el dolor mi triste frente."
+      ]
+    },
+    "kimariji": {
+      "text": "perla",
+      "display": "¡Perla",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-086.mp3",
+      "durationMs": 14472
+    },
+    "notes": "Cuarteto inicial del soneto 'Al partir', escrito al abandonar Cuba rumbo a España. Gómez de Avellaneda, la 'Tula', inaugura el romanticismo hispanoamericano con esta despedida entre el amor a la patria y el dolor del destierro."
+  },
+  {
+    "id": "es-087",
+    "deck": "es",
+    "number": 87,
+    "author": {
+      "name": "Manuel Gutiérrez Nájera",
+      "work": "La duquesa Job"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En dulce charla de sobremesa,",
+        "mientras me fumo un rico cigarro,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "dice don Pedro: ¡Cuán bella es esa",
+        "que pasa ahora con tanto garbo!"
+      ]
+    },
+    "kimariji": {
+      "text": "en dulce",
+      "display": "En dulce",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-087.mp3",
+      "durationMs": 10872
+    },
+    "notes": "Arranque del poema más popular de Gutiérrez Nájera, pionero del Modernismo mexicano. La descripción elegante y mundana de la duquesa Job retrata la vida burguesa del Porfiriato con ironía y gracia."
+  },
+  {
+    "id": "es-088",
+    "deck": "es",
+    "number": 88,
+    "author": {
+      "name": "Rodrigo Caro",
+      "work": "Canción a las ruinas de Itálica"
+    },
+    "kimariji": {
+      "text": "estos",
+      "display": "Estos",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Estos, Fabio, ¡ay dolor!, que ves ahora",
+        "campos de soledad, mustio collado,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "fueron un tiempo Itálica famosa:",
+        "aquí ya de laurel ya de jazmines",
+        "coronados los héroes se sentaron;"
+      ]
+    },
+    "notes": "Arranque de la «Canción a las ruinas de Itálica» (1595), cumbre de la poesía barroca sevillana en la que Rodrigo Caro contempla las ruinas romanas como emblema del tempus fugit.",
+    "audio": {
+      "src": "/audio/es/es-088.mp3",
+      "durationMs": 16488
+    }
+  },
+  {
+    "id": "es-089",
+    "deck": "es",
+    "number": 89,
+    "author": {
+      "name": "Francisco de Rioja",
+      "work": "A la rosa"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Pura, encendida rosa,",
+        "émula de la llama"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que sale con el día,",
+        "¿cómo naces tan llena de alegría?"
+      ]
+    },
+    "kimariji": {
+      "text": "pura",
+      "display": "Pura",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-089.mp3",
+      "durationMs": 9360
+    },
+    "notes": "Arranque de la 'Silva a la rosa' de Francisco de Rioja, poeta sevillano del Siglo de Oro. La rosa como símbolo de la belleza efímera que nace y muere en un solo día es uno de los motivos más bellos del barroco español."
+  },
+  {
+    "id": "es-090",
+    "deck": "es",
+    "number": 90,
+    "author": {
+      "name": "José María Heredia",
+      "work": "En una tempestad"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Huracán, huracán, venir te siento,",
+        "y en tu soplo abrasado"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "respiro entusiasmado",
+        "del señor de los aires el aliento."
+      ]
+    },
+    "kimariji": {
+      "text": "huracan",
+      "display": "Huracán",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-090.mp3",
+      "durationMs": 9936
+    },
+    "notes": "Arranque de la oda 'En una tempestad', del cubano José María Heredia, considerado el primer romántico de América. La exaltación de la fuerza sublime de la naturaleza anticipa el gusto romántico por lo grandioso y lo terrible."
+  },
+  {
+    "id": "es-091",
+    "deck": "es",
+    "number": 91,
+    "author": {
+      "name": "Baldomero Fernández Moreno",
+      "work": "Setenta balcones y ninguna flor"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Setenta balcones hay en esta casa,",
+        "setenta balcones y ninguna flor."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¿A sus habitantes, Señor, qué les pasa?",
+        "¿Odian el perfume, odian el color?"
+      ]
+    },
+    "kimariji": {
+      "text": "setenta",
+      "display": "Setenta",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-091.mp3",
+      "durationMs": 12888
+    },
+    "notes": "Cuarteto inicial del poema más célebre de Fernández Moreno, poeta argentino del sencillismo. La pregunta a Dios ante la ausencia de flores en los balcones porteños es una crítica tierna a la deshumanización de la ciudad moderna."
+  },
+  {
+    "id": "es-092",
+    "deck": "es",
+    "number": 92,
+    "author": {
+      "name": "Gabriela Mistral",
+      "work": "Meciendo"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El mar sus millares de olas",
+        "mece, divino."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Oyendo a los mares amantes,",
+        "mezo a mi niño."
+      ]
+    },
+    "kimariji": {
+      "text": "el mar",
+      "display": "El mar",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-092.mp3",
+      "durationMs": 10752
+    },
+    "notes": "Estrofa inicial de 'Meciendo' (Ternura, 1924), una de las canciones de cuna más célebres de la poeta chilena Gabriela Mistral, Premio Nobel de Literatura 1945."
+  },
+  {
+    "id": "es-093",
+    "deck": "es",
+    "number": 93,
+    "author": {
+      "name": "Jaime Sabines",
+      "work": "Los amorosos"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Los amorosos callan.",
+        "El amor es el silencio más fino,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "el más tembloroso, el más insoportable."
+      ]
+    },
+    "kimariji": {
+      "text": "los amorosos",
+      "display": "Los amorosos",
+      "length": 12
+    },
+    "audio": {
+      "src": "/audio/es/es-093.mp3",
+      "durationMs": 8832
+    },
+    "notes": "Arranque de 'Los amorosos', el poema más célebre de Jaime Sabines, poeta chiapaneco de la generación del 50. La definición del amor como silencio ha convertido estos versos en un clásico contemporáneo."
+  },
+  {
+    "id": "es-094",
+    "deck": "es",
+    "number": 94,
+    "author": {
+      "name": "Nicanor Parra",
+      "work": "Poemas y antipoemas"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Los poetas bajaron del Olimpo.",
+        "No crean ustedes que esto es una humorada,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "una simple manera de llamar la atención.",
+        "Es una cosa seria."
+      ]
+    },
+    "kimariji": {
+      "text": "los poetas",
+      "display": "Los poetas",
+      "length": 10
+    },
+    "audio": {
+      "src": "/audio/es/es-094.mp3",
+      "durationMs": 9264
+    },
+    "notes": "Arranque del poema-manifiesto de la antipoesía, publicado en 'Poemas y antipoemas' (1954). Parra, Premio Cervantes 2011, derriba la solemnidad del poeta vate y propone una poesía conversacional, irónica y cotidiana."
+  },
+  {
+    "id": "es-095",
+    "deck": "es",
+    "number": 95,
+    "author": {
+      "name": "Salvador Díaz Mirón",
+      "work": "A Gloria"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No intentes convencerme de torpeza",
+        "con los delirios de tu mente loca:"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "mi razón es al par luz y firmeza,",
+        "firmeza y luz como el cristal de roca."
+      ]
+    },
+    "kimariji": {
+      "text": "no intentes",
+      "display": "No intentes",
+      "length": 11
+    },
+    "audio": {
+      "src": "/audio/es/es-095.mp3",
+      "durationMs": 13824
+    },
+    "notes": "Cuarteto inicial de 'A Gloria' (1892), poema más célebre del poeta mexicano Salvador Díaz Mirón, precursor del Modernismo."
+  },
+  {
+    "id": "es-096",
+    "deck": "es",
+    "number": 96,
+    "author": {
+      "name": "Idea Vilariño",
+      "work": "Poemas de amor (Ya no será)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ya no será,",
+        "ya no viviremos juntos,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no criaremos más gatos,",
+        "no tendremos más hijos."
+      ]
+    },
+    "kimariji": {
+      "text": "ya",
+      "display": "Ya",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-096.mp3",
+      "durationMs": 7848
+    },
+    "notes": "Arranque del poema más famoso de Idea Vilariño, poeta uruguaya de la generación del 45. La enumeración negativa del amor que no fue, con su tono coloquial y desgarrado, la consagró como una de las grandes voces amorosas del Río de la Plata."
+  },
+  {
+    "id": "es-097",
+    "deck": "es",
+    "number": 97,
+    "author": {
+      "name": "Gioconda Belli",
+      "work": "Y Dios me hizo mujer"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Y Dios me hizo mujer,",
+        "de pelo largo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ojos, nariz y boca de mujer.",
+        "Y Dios me hizo mujer..."
+      ]
+    },
+    "kimariji": {
+      "text": "y dios",
+      "display": "Y Dios",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-097.mp3",
+      "durationMs": 11832
+    },
+    "notes": "Arranque del poema más célebre de la nicaragüense Gioconda Belli. La afirmación gozosa de la identidad femenina y del cuerpo como territorio de libertad la convirtió en un himno del feminismo latinoamericano."
+  },
+  {
+    "id": "es-098",
+    "deck": "es",
+    "number": 98,
+    "author": {
+      "name": "Miguel de Unamuno",
+      "work": "La oración del ateo"
+    },
+    "kimariji": {
+      "text": "sufro",
+      "display": "Sufro",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Sufro yo a tu costa,",
+        "Dios no existente,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "pues si Tú existieras,",
+        "existiría yo también de veras."
+      ]
+    },
+    "notes": "Terceto final de «La oración del ateo» (Rosario de sonetos líricos, 1911), paradoja existencial con la que Miguel de Unamuno culmina uno de sus sonetos más célebres.",
+    "audio": {
+      "src": "/audio/es/es-098.mp3",
+      "durationMs": 9600
+    }
+  },
+  {
+    "id": "es-099",
+    "deck": "es",
+    "number": 99,
+    "author": {
+      "name": "José Emilio Pacheco",
+      "work": "Alta traición"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No amo mi patria.",
+        "Su fulgor abstracto es inasible."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Pero (aunque suene mal) daría la vida",
+        "por diez lugares suyos, cierta gente."
+      ]
+    },
+    "kimariji": {
+      "text": "no amo",
+      "display": "No amo",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-099.mp3",
+      "durationMs": 11208
+    },
+    "notes": "Arranque de 'Alta traición', el poema más célebre del mexicano José Emilio Pacheco. La distinción entre la patria abstracta y los lugares concretos que se aman ha convertido estos versos en una de las declaraciones de amor a México más citadas."
+  },
+  {
+    "id": "es-100",
+    "deck": "es",
+    "number": 100,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima IV (No digáis que agotado su tesoro)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No digáis que agotado su tesoro,",
+        "de asuntos falta, enmudeció la lira:"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "podrá no haber poetas; pero siempre",
+        "habrá poesía."
+      ]
+    },
+    "kimariji": {
+      "text": "no digais",
+      "display": "No digáis",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-100.mp3",
+      "durationMs": 15576
+    },
+    "notes": "Estrofa inicial de la Rima IV de Gustavo Adolfo Bécquer, declaración universal sobre la eternidad de la poesía y cierre simbólico perfecto para una antología de cien poemas."
+  }
+]

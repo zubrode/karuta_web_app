@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+    color: #1c1917;
+  }
+}
+
+/* Tipografías clásicas por idioma */
+.font-jp {
+  font-family: 'Shippori Mincho', serif;
+}
+
+.font-es {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Textura de Tatami tradicional (trenzado de junco igusa en CSS puro) */
+.bg-tatami {
+  background-color: #d8cfa8;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(120, 108, 68, 0.14) 0px,
+      rgba(120, 108, 68, 0.14) 2px,
+      transparent 2px,
+      transparent 6px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(95, 84, 48, 0.10) 0px,
+      rgba(95, 84, 48, 0.10) 3px,
+      rgba(255, 250, 230, 0.18) 3px,
+      rgba(255, 250, 230, 0.18) 6px
+    );
+}
+
+/* Utilidades para el giro 3D de la Flashcard */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Papel marfil tradicional estilo washi con sutil textura */
+.bg-washi {
+  background-color: #fbf8f1;
+  background-image:
+    radial-gradient(rgba(160, 140, 100, 0.12) 1px, transparent 0),
+    radial-gradient(rgba(120, 140, 110, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* Dorso verde tradicional de las cartas de Karuta (Uragami / Uraban) */
+.karuta-back-green {
+  background-color: #194d33;
+  background-image:
+    radial-gradient(rgba(232, 212, 162, 0.14) 1px, transparent 0),
+    radial-gradient(rgba(10, 35, 22, 0.28) 1px, transparent 0),
+    linear-gradient(145deg, #215e3f 0%, #16442d 55%, #103321 100%);
+  background-size: 16px 16px, 16px 16px, 100% 100%;
+  background-position: 0 0, 8px 8px, 0 0;
+  border: 3px solid #f4ebd9;
+  box-shadow:
+    inset 0 0 0 1.5px rgba(212, 175, 55, 0.65),
+    0 6px 14px -3px rgba(0, 0, 0, 0.42);
+}
+
+/* Marco tradicional doblado (verde Hyakunin Isshu para JP, rojo granate para ES) */
+.karuta-frame-jp {
+  border: 9px solid #1b6b3a;
+  box-shadow:
+    inset 0 0 0 1.5px #114726,
+    0 14px 28px -6px rgba(0, 0, 0, 0.35);
+}
+
+.karuta-frame-es {
+  border: 9px solid #8b1e24;
+  box-shadow:
+    inset 0 0 0 1.5px #581014,
+    0 14px 28px -6px rgba(0, 0, 0, 0.35);
+}
+
+/* Variante de marco fino para el tablero de partida */
+.karuta-frame-jp-board {
+  border: 4px solid #1b6b3a;
+  box-shadow:
+    inset 0 0 0 1px #114726,
+    0 6px 14px -3px rgba(0, 0, 0, 0.32);
+}
+
+.karuta-frame-es-board {
+  border: 4px solid #8b1e24;
+  box-shadow:
+    inset 0 0 0 1px #581014,
+    0 6px 14px -3px rgba(0, 0, 0, 0.32);
+}
