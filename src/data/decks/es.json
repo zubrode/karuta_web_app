@@ -1,0 +1,3105 @@
+[
+  {
+    "id": "es-001",
+    "deck": "es",
+    "number": 1,
+    "author": {
+      "name": "Pedro Calderón de la Barca",
+      "work": "La vida es sueño"
+    },
+    "kimariji": {
+      "text": "que es la",
+      "display": "¿Qué es la",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¿Qué es la vida? Un frenesí.",
+        "¿Qué es la vida? Una ilusión,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "una sombra, una ficción,",
+        "y el mayor bien es pequeño;"
+      ]
+    },
+    "notes": "Monólogo de Segismundo (Jornada II, Escena XIX). Décima octosílaba del Siglo de Oro.",
+    "audio": {
+      "src": "/audio/es/es-001.mp3",
+      "durationMs": 11688
+    }
+  },
+  {
+    "id": "es-002",
+    "deck": "es",
+    "number": 2,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima XXIII"
+    },
+    "kimariji": {
+      "text": "por una",
+      "display": "Por una",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Por una mirada, un mundo;",
+        "por una sonrisa, un cielo;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "por un beso... ¡yo no sé",
+        "qué te diera por un beso!"
+      ]
+    },
+    "notes": "Cuarteta asonantada de las Rimas de Bécquer (Romanticismo español).",
+    "audio": {
+      "src": "/audio/es/es-002.mp3",
+      "durationMs": 10992
+    }
+  },
+  {
+    "id": "es-003",
+    "deck": "es",
+    "number": 3,
+    "author": {
+      "name": "Antonio Machado",
+      "work": "Proverbios y cantares XXIX"
+    },
+    "kimariji": {
+      "text": "caminante",
+      "display": "Caminante",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Caminante, son tus huellas",
+        "el camino y nada más;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "caminante, no hay camino,",
+        "se hace camino al andar."
+      ]
+    },
+    "notes": "Campos de Castilla (1912). Generación del 98.",
+    "audio": {
+      "src": "/audio/es/es-003.mp3",
+      "durationMs": 11952
+    }
+  },
+  {
+    "id": "es-004",
+    "deck": "es",
+    "number": 4,
+    "author": {
+      "name": "Federico García Lorca",
+      "work": "Romance sonámbulo"
+    },
+    "kimariji": {
+      "text": "verde",
+      "display": "Verde",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Verde que te quiero verde.",
+        "Verde viento. Verdes ramas."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "El barco sobre la mar",
+        "y el caballo en la montaña."
+      ]
+    },
+    "notes": "Romancero gitano (1928). Generación del 27.",
+    "audio": {
+      "src": "/audio/es/es-004.mp3",
+      "durationMs": 10272
+    }
+  },
+  {
+    "id": "es-005",
+    "deck": "es",
+    "number": 5,
+    "author": {
+      "name": "Sor Juana Inés de la Cruz",
+      "work": "Redondillas"
+    },
+    "kimariji": {
+      "text": "hombres",
+      "display": "Hombres",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Hombres necios que acusáis",
+        "a la mujer sin razón,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "sin ver que sois la ocasión",
+        "de lo mismo que culpáis:"
+      ]
+    },
+    "notes": "Sátira filosófica en redondillas octosílabas (Barroco hispano).",
+    "audio": {
+      "src": "/audio/es/es-005.mp3",
+      "durationMs": 10152
+    }
+  },
+  {
+    "id": "es-006",
+    "deck": "es",
+    "number": 6,
+    "author": {
+      "name": "José Martí",
+      "work": "Versos sencillos (I)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Yo soy un hombre sincero",
+        "de donde crece la palma,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y antes de morirme quiero",
+        "echar mis versos del alma."
+      ]
+    },
+    "kimariji": {
+      "text": "yo soy un hombre",
+      "display": "Yo soy un hombre",
+      "length": 16
+    },
+    "audio": {
+      "src": "/audio/es/es-006.mp3",
+      "durationMs": 9144
+    },
+    "notes": "Estrofa inicial de los Versos sencillos (1891) del poeta cubano José Martí, escrita en redondillas octosílabas."
+  },
+  {
+    "id": "es-007",
+    "deck": "es",
+    "number": 7,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima XI"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Yo soy ardiente, yo soy morena,",
+        "yo soy el símbolo de la pasión,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "de ansia de goces mi alma está llena.",
+        "¿A mí me buscas? No es a ti, no."
+      ]
+    },
+    "kimariji": {
+      "text": "yo soy ardiente",
+      "display": "Yo soy ardiente",
+      "length": 15
+    },
+    "audio": {
+      "src": "/audio/es/es-007.mp3",
+      "durationMs": 13224
+    },
+    "notes": "Diálogo lírico de las Rimas (1871) donde tres voces femeninas representan distintos ideales del amor romántico."
+  },
+  {
+    "id": "es-008",
+    "deck": "es",
+    "number": 8,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima XI"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Yo soy un sueño, un imposible,",
+        "vano fantasma de niebla y luz;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "soy incorpórea, soy intangible:",
+        "no puedo amarte. ¡Oh, ven; ven tú!"
+      ]
+    },
+    "kimariji": {
+      "text": "yo soy un sueno",
+      "display": "Yo soy un sueño",
+      "length": 15
+    },
+    "audio": {
+      "src": "/audio/es/es-008.mp3",
+      "durationMs": 15744
+    },
+    "notes": "Estrofa final de la Rima XI de Bécquer: la voz del ideal inalcanzable que atrae al poeta precisamente por ser intangible."
+  },
+  {
+    "id": "es-009",
+    "deck": "es",
+    "number": 9,
+    "author": {
+      "name": "Antonio Machado",
+      "work": "Soledades (LIX)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En el corazón tenía",
+        "la espina de una pasión;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "logré arrancármela un día:",
+        "ya no siento el corazón."
+      ]
+    },
+    "kimariji": {
+      "text": "en el",
+      "display": "En el",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-009.mp3",
+      "durationMs": 9984
+    },
+    "notes": "Breve copla de Antonio Machado (1907) inspirada en la lírica popular andaluza sobre el vacío que deja el desamor."
+  },
+  {
+    "id": "es-010",
+    "deck": "es",
+    "number": 10,
+    "author": {
+      "name": "Miguel Hernández",
+      "work": "Nanas de la cebolla"
+    },
+    "kimariji": {
+      "text": "tu risa",
+      "display": "Tu risa",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Tu risa me hace libre,",
+        "me pone alas.",
+        "Soledades me quita,",
+        "cárcel me arranca."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Boca que vuela,",
+        "corazón que en tus labios",
+        "relampaguea."
+      ]
+    },
+    "notes": "Estrofa de las «Nanas de la cebolla» (Cancionero y romancero de ausencias), escrita por Miguel Hernández en prisión en 1939.",
+    "audio": {
+      "src": "/audio/es/es-010.mp3",
+      "durationMs": 12168
+    }
+  },
+  {
+    "id": "es-011",
+    "deck": "es",
+    "number": 11,
+    "author": {
+      "name": "Juana de Ibarbourou",
+      "work": "Lo quiero con la sangre, con el hueso"
+    },
+    "kimariji": {
+      "text": "lo",
+      "display": "Lo",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Lo quiero con la sangre, con el hueso,",
+        "con el ojo que mira y el aliento,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "con la frente que inclina el pensamiento,",
+        "con este corazón caliente y preso,"
+      ]
+    },
+    "notes": "Cuarteto de la poetisa uruguaya Juana de Ibarbourou («Juana de América»).",
+    "audio": {
+      "src": "/audio/es/es-011.mp3",
+      "durationMs": 12984
+    }
+  },
+  {
+    "id": "es-012",
+    "deck": "es",
+    "number": 12,
+    "author": {
+      "name": "José Martí",
+      "work": "Versos sencillos (XXXIX)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cultivo una rosa blanca",
+        "en junio como en enero"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "para el amigo sincero",
+        "que me da su mano franca."
+      ]
+    },
+    "kimariji": {
+      "text": "cultivo",
+      "display": "Cultivo",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-012.mp3",
+      "durationMs": 10680
+    },
+    "notes": "Poema XXXIX de Versos sencillos (1891) de José Martí, célebre símbolo de amistad y nobleza en toda Hispanoamérica."
+  },
+  {
+    "id": "es-013",
+    "deck": "es",
+    "number": 13,
+    "author": {
+      "name": "Santa Teresa de Jesús",
+      "work": "Glosa a lo divino"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Aquesta divina prisión",
+        "del amor con que yo vivo"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ha hecho a Dios mi cautivo,",
+        "y libre mi corazón;"
+      ]
+    },
+    "kimariji": {
+      "text": "aquesta",
+      "display": "Aquesta",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-013.mp3",
+      "durationMs": 8928
+    },
+    "notes": "Primera estrofa de las célebres coplas místicas de Santa Teresa de Jesús en el Siglo de Oro español."
+  },
+  {
+    "id": "es-014",
+    "deck": "es",
+    "number": 14,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima LIII"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Volverán las oscuras golondrinas",
+        "en tu balcón sus nidos a colgar,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y otra vez con el ala a sus cristales",
+        "jugando llamarán."
+      ]
+    },
+    "kimariji": {
+      "text": "volveran",
+      "display": "Volverán",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-014.mp3",
+      "durationMs": 11592
+    },
+    "notes": "Estrofa inicial de la Rima LIII de Bécquer, que contrapone el ciclo eterno de la naturaleza con lo irrepetible del amor perdido."
+  },
+  {
+    "id": "es-015",
+    "deck": "es",
+    "number": 15,
+    "author": {
+      "name": "Sor Juana Inés de la Cruz",
+      "work": "Soneto CXLV"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Este que ves, engaño colorido,",
+        "que del arte ostentando los primores,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "con falsos silogismos de colores",
+        "es cauteloso engaño del sentido;"
+      ]
+    },
+    "kimariji": {
+      "text": "este",
+      "display": "Este",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-015.mp3",
+      "durationMs": 10536
+    },
+    "notes": "Cuarteto inicial del célebre soneto barroco de la poetisa novohispana Sor Juana Inés de la Cruz ante su propio retrato."
+  },
+  {
+    "id": "es-016",
+    "deck": "es",
+    "number": 16,
+    "author": {
+      "name": "José de Espronceda",
+      "work": "Canción del pirata"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Con diez cañones por banda,",
+        "viento en popa, a toda vela,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no corta el mar, sino vuela",
+        "un velero bergantín."
+      ]
+    },
+    "kimariji": {
+      "text": "con",
+      "display": "Con",
+      "length": 3
+    },
+    "audio": {
+      "src": "/audio/es/es-016.mp3",
+      "durationMs": 14040
+    },
+    "notes": "Estrofa inicial de la Canción del pirata (1835), himno romántico a la libertad de José de Espronceda."
+  },
+  {
+    "id": "es-017",
+    "deck": "es",
+    "number": 17,
+    "author": {
+      "name": "Rubén Darío",
+      "work": "Canción de otoño en primavera"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Juventud, divino tesoro,",
+        "¡ya te vas para no volver!"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Cuando quiero llorar, no lloro...",
+        "y a veces lloro sin querer."
+      ]
+    },
+    "kimariji": {
+      "text": "juventud",
+      "display": "Juventud",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-017.mp3",
+      "durationMs": 11520
+    },
+    "notes": "Estribillo inmortal de Cantos de vida y esperanza (1905) del poeta nicaragüense Rubén Darío."
+  },
+  {
+    "id": "es-018",
+    "deck": "es",
+    "number": 18,
+    "author": {
+      "name": "Francisco de Quevedo",
+      "work": "Letrilla satírica"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Y pues quien le trae al lado",
+        "es hermoso, aunque sea fiero,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "poderoso caballero",
+        "es don Dinero."
+      ]
+    },
+    "kimariji": {
+      "text": "y pues quien",
+      "display": "Y pues quien",
+      "length": 12
+    },
+    "audio": {
+      "src": "/audio/es/es-018.mp3",
+      "durationMs": 10464
+    },
+    "notes": "Vuelta y estribillo de la célebre letrilla satírica barroca de Francisco de Quevedo sobre el poder del dinero."
+  },
+  {
+    "id": "es-019",
+    "deck": "es",
+    "number": 19,
+    "author": {
+      "name": "Amado Nervo",
+      "work": "En paz"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Mas no me prometiste tan solo noches buenas,",
+        "y en cambio tuve algunas santamente serenas..."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Amé, fui amado, el sol acarició mi faz.",
+        "¡Vida, nada me debes! ¡Vida, estamos en paz!"
+      ]
+    },
+    "kimariji": {
+      "text": "mas",
+      "display": "Mas",
+      "length": 3
+    },
+    "audio": {
+      "src": "/audio/es/es-019.mp3",
+      "durationMs": 17712
+    },
+    "notes": "Versos finales de 'En paz' (Elevación, 1917), poema testamentario del escritor mexicano Amado Nervo."
+  },
+  {
+    "id": "es-020",
+    "deck": "es",
+    "number": 20,
+    "author": {
+      "name": "Garcilaso de la Vega",
+      "work": "Soneto XXIII"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En tanto que de rosa y azucena",
+        "se muestra la color en vuestro gesto,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y que vuestro mirar ardiente, honesto,",
+        "enciende al corazón y lo refrena;"
+      ]
+    },
+    "kimariji": {
+      "text": "en tanto",
+      "display": "En tanto",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-020.mp3",
+      "durationMs": 12336
+    },
+    "notes": "Cuarteto inicial del soneto renacentista de Garcilaso de la Vega sobre el tópico clásico del carpe diem."
+  },
+  {
+    "id": "es-021",
+    "deck": "es",
+    "number": 21,
+    "author": {
+      "name": "Luis de Góngora",
+      "work": "Letrilla"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Y pues nadie me ha de ver",
+        "ni a mi necedad mirar,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ándeme yo caliente",
+        "y ríase la gente."
+      ]
+    },
+    "kimariji": {
+      "text": "y pues nadie",
+      "display": "Y pues nadie",
+      "length": 12
+    },
+    "audio": {
+      "src": "/audio/es/es-021.mp3",
+      "durationMs": 8184
+    },
+    "notes": "Vuelta y estribillo epicúreo de Luis de Góngora (1581) que reivindica los placeres sencillos frente a las ambiciones."
+  },
+  {
+    "id": "es-022",
+    "deck": "es",
+    "number": 22,
+    "author": {
+      "name": "Rosalía de Castro",
+      "work": "En las orillas del Sar"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Dicen que no hablan las plantas,",
+        "ni las fuentes, ni los pájaros,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ni el onda con sus rumores,",
+        "ni con su brillo los astros."
+      ]
+    },
+    "kimariji": {
+      "text": "dicen",
+      "display": "Dicen",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-022.mp3",
+      "durationMs": 10536
+    },
+    "notes": "Versos de En las orillas del Sar (1884) de Rosalía de Castro, obra cumbre del posromanticismo en lengua castellana."
+  },
+  {
+    "id": "es-023",
+    "deck": "es",
+    "number": 23,
+    "author": {
+      "name": "Lope de Vega",
+      "work": "La Dorotea"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A mis soledades voy,",
+        "de mis soledades vengo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "porque para andar conmigo",
+        "me bastan mis pensamientos."
+      ]
+    },
+    "kimariji": {
+      "text": "a",
+      "display": "A",
+      "length": 1
+    },
+    "audio": {
+      "src": "/audio/es/es-023.mp3",
+      "durationMs": 7296
+    },
+    "notes": "Célebre romancillo incluido en La Dorotea (1632) de Lope de Vega sobre la serenidad de la introspección."
+  },
+  {
+    "id": "es-024",
+    "deck": "es",
+    "number": 24,
+    "author": {
+      "name": "Jorge Luis Borges",
+      "work": "El remordimiento"
+    },
+    "kimariji": {
+      "text": "he",
+      "display": "He",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "He cometido el peor de los pecados",
+        "que un hombre puede cometer. No he sido feliz"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Que los glaciares del olvido",
+        "me arrastren y me pierdan, despiadados."
+      ]
+    },
+    "notes": "Cuarteto inicial del célebre soneto «El remordimiento» (La moneda de hierro, 1976) de Jorge Luis Borges.",
+    "audio": {
+      "src": "/audio/es/es-024.mp3",
+      "durationMs": 18240
+    }
+  },
+  {
+    "id": "es-025",
+    "deck": "es",
+    "number": 25,
+    "author": {
+      "name": "José Asunción Silva",
+      "work": "Nocturno"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Una noche,",
+        "una noche toda llena de perfumes,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "de murmullos y de músicas de alas,",
+        "una noche en que ardían en la sombra."
+      ]
+    },
+    "kimariji": {
+      "text": "una",
+      "display": "Una",
+      "length": 3
+    },
+    "audio": {
+      "src": "/audio/es/es-025.mp3",
+      "durationMs": 13896
+    },
+    "notes": "Arranque rítmico del célebre Nocturno del poeta colombiano José Asunción Silva, precursor del Modernismo."
+  },
+  {
+    "id": "es-026",
+    "deck": "es",
+    "number": 26,
+    "author": {
+      "name": "Alfonsina Storni",
+      "work": "Tú me quieres blanca"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ni un rayo de luna filtrado me haya.",
+        "Ni una margarita se diga mi hermana."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Tú me quieres nívea:",
+        "Tú me quieres blanca.",
+        "Tú me quieres alba."
+      ]
+    },
+    "kimariji": {
+      "text": "ni",
+      "display": "Ni",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-026.mp3",
+      "durationMs": 15288
+    },
+    "notes": "Poema de El dulce daño (1918) de la escritora argentina Alfonsina Storni, referente del posmodernismo hispanoamericano."
+  },
+  {
+    "id": "es-027",
+    "deck": "es",
+    "number": 27,
+    "author": {
+      "name": "José Santos Chocano",
+      "work": "Blasón"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cuando me siento inca, le rindo vasallaje,",
+        "al Sol, que me da el cetro de su poder real;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "cuando me siento hispano y evoco el coloniaje,",
+        "parecen mis estrofas trompetas de cristal."
+      ]
+    },
+    "kimariji": {
+      "text": "cuando me",
+      "display": "Cuando me",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-027.mp3",
+      "durationMs": 16296
+    },
+    "notes": "Soneto emblemático de Alma América (1906) del poeta peruano José Santos Chocano, figura clave del mundonovismo."
+  },
+  {
+    "id": "es-028",
+    "deck": "es",
+    "number": 28,
+    "author": {
+      "name": "Gutierre de Cetina",
+      "work": "Madrigal"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ojos claros, serenos,",
+        "si de un dulce mirar sois alabados,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¿por qué, si me miráis, miráis airados?"
+      ]
+    },
+    "kimariji": {
+      "text": "ojos",
+      "display": "Ojos",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-028.mp3",
+      "durationMs": 8784
+    },
+    "notes": "Madrigal renacentista por excelencia. La pregunta retórica a los ojos de la amada condensa la paradoja del amor cortés entre la dulzura y la ira."
+  },
+  {
+    "id": "es-029",
+    "deck": "es",
+    "number": 29,
+    "author": {
+      "name": "San Juan de la Cruz",
+      "work": "Noche oscura del alma"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En una noche oscura,",
+        "con ansias, en amores inflamada,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¡oh dichosa ventura!,",
+        "salí sin ser notada,",
+        "estando ya mi casa sosegada."
+      ]
+    },
+    "kimariji": {
+      "text": "en una",
+      "display": "En una",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-029.mp3",
+      "durationMs": 11280
+    },
+    "notes": "Lira inicial de la 'Noche oscura', cumbre de la mística española. La salida nocturna del alma hacia la unión con Dios se expresa con una sencillez lírica inigualable."
+  },
+  {
+    "id": "es-030",
+    "deck": "es",
+    "number": 30,
+    "author": {
+      "name": "Fray Luis de León",
+      "work": "Oda a la vida retirada"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Qué descansada vida",
+        "la del que huye del mundanal ruido,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y sigue la escondida",
+        "senda, por donde han ido",
+        "los pocos sabios que en el mundo han sido!"
+      ]
+    },
+    "kimariji": {
+      "text": "que descansada",
+      "display": "¡Qué descansada",
+      "length": 14
+    },
+    "audio": {
+      "src": "/audio/es/es-030.mp3",
+      "durationMs": 16728
+    },
+    "notes": "Lira inicial de la oda más famosa de Fray Luis. El elogio del retiro y la paz del campo frente al ruido del mundo resume el ideal renacentista del 'beatus ille'."
+  },
+  {
+    "id": "es-031",
+    "deck": "es",
+    "number": 31,
+    "author": {
+      "name": "Luis de Góngora",
+      "work": "Soneto a Córdoba"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Oh excelso muro, oh torres coronadas",
+        "de honor, de majestad, de gallardía!"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¡Oh gran río, gran rey de Andalucía,",
+        "de arenas nobles, ya que no doradas!"
+      ]
+    },
+    "kimariji": {
+      "text": "oh",
+      "display": "¡Oh",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-031.mp3",
+      "durationMs": 19704
+    },
+    "notes": "Cuarteto inicial del soneto dedicado a Córdoba. Góngora despliega la hipérbole y el apóstrofe barroco para exaltar la ciudad, con el Guadalquivir como 'rey de Andalucía'."
+  },
+  {
+    "id": "es-032",
+    "deck": "es",
+    "number": 32,
+    "author": {
+      "name": "Francisco de Quevedo",
+      "work": "Amor constante más allá de la muerte"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Su cuerpo dejará, no su cuidado;",
+        "serán ceniza, mas tendrá sentido;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "polvo serán, mas polvo enamorado."
+      ]
+    },
+    "kimariji": {
+      "text": "su",
+      "display": "Su",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-032.mp3",
+      "durationMs": 8904
+    },
+    "notes": "Terceto final del soneto metafísico más célebre del Barroco español, publicado póstumamente en El Parnaso español (1648)."
+  },
+  {
+    "id": "es-033",
+    "deck": "es",
+    "number": 33,
+    "author": {
+      "name": "Francisco de Quevedo",
+      "work": "Salmo XVII (Miré los muros de la patria mía)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Miré los muros de la patria mía,",
+        "si un tiempo fuertes, ya desmoronados,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "de la carrera de la edad cansados,",
+        "por quien caduca ya su valentía."
+      ]
+    },
+    "kimariji": {
+      "text": "mire",
+      "display": "Miré",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-033.mp3",
+      "durationMs": 11088
+    },
+    "notes": "Cuarteto inicial del soneto de la meditación sobre la decadencia y la muerte. La mirada a los muros derruidos de la patria abre el desengaño barroco sobre la fugacidad de todo lo humano."
+  },
+  {
+    "id": "es-034",
+    "deck": "es",
+    "number": 34,
+    "author": {
+      "name": "José de Espronceda",
+      "work": "Canción del pirata"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Que es mi barco mi tesoro,",
+        "que es mi dios la libertad,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "mi ley, la fuerza y el viento,",
+        "mi única patria, la mar."
+      ]
+    },
+    "kimariji": {
+      "text": "que es mi",
+      "display": "Que es mi",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-034.mp3",
+      "durationMs": 11064
+    },
+    "notes": "Estribillo inmortal de la 'Canción del pirata' (1835) de José de Espronceda, manifiesto del individualismo y la libertad romántica."
+  },
+  {
+    "id": "es-035",
+    "deck": "es",
+    "number": 35,
+    "author": {
+      "name": "Sor Juana Inés de la Cruz",
+      "work": "Soneto (Esta tarde, mi bien, cuando te hablaba)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Esta tarde, mi bien, cuando te hablaba,",
+        "como en tu rostro y tus acciones vía"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que con palabras no te persuadía,",
+        "que el corazón me vieses deseaba;"
+      ]
+    },
+    "kimariji": {
+      "text": "esta",
+      "display": "Esta",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-035.mp3",
+      "durationMs": 10752
+    },
+    "notes": "Cuarteto inicial del soneto en que Sor Juana confiesa el deseo de mostrar el amor con el corazón antes que con palabras. La 'Décima Musa' mexicana une conceptismo y emoción."
+  },
+  {
+    "id": "es-036",
+    "deck": "es",
+    "number": 36,
+    "author": {
+      "name": "José Martí",
+      "work": "Versos sencillos (XLIV)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Tiene el leopardo un abrigo",
+        "en su monte seco y pardo:"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "yo tengo más que el leopardo,",
+        "porque tengo un buen amigo."
+      ]
+    },
+    "kimariji": {
+      "text": "tiene",
+      "display": "Tiene",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-036.mp3",
+      "durationMs": 9552
+    },
+    "notes": "Redondilla octosílaba de los Versos sencillos (1891) de José Martí que exalta el valor de la amistad por encima de cualquier riqueza."
+  },
+  {
+    "id": "es-037",
+    "deck": "es",
+    "number": 37,
+    "author": {
+      "name": "Rubén Darío",
+      "work": "Sonatina"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "La princesa está triste... ¿Qué tendrá la princesa?",
+        "Los suspiros se escapan de su boca de fresa,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que ha perdido la risa, que ha perdido el color."
+      ]
+    },
+    "kimariji": {
+      "text": "la princesa",
+      "display": "La princesa",
+      "length": 11
+    },
+    "audio": {
+      "src": "/audio/es/es-037.mp3",
+      "durationMs": 11520
+    },
+    "notes": "Apertura de 'Sonatina', incluida en Prosas profanas (1896). Rubén Darío consolida el Modernismo con esta princesa melancólica y la musicalidad del verso alejandrino."
+  },
+  {
+    "id": "es-038",
+    "deck": "es",
+    "number": 38,
+    "author": {
+      "name": "Manuel Acuña",
+      "work": "Nocturno a Rosario"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Pues bien! yo necesito",
+        "decirte que te adoro,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "decirte que te quiero",
+        "con todo el corazón;"
+      ]
+    },
+    "kimariji": {
+      "text": "pues",
+      "display": "¡Pues",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-038.mp3",
+      "durationMs": 7128
+    },
+    "notes": "Arranque del 'Nocturno' más célebre de la poesía mexicana. Manuel Acuña escribió estos versos desesperados antes de suicidarse a los 24 años; el poema es emblema del romanticismo hispanoamericano."
+  },
+  {
+    "id": "es-039",
+    "deck": "es",
+    "number": 39,
+    "author": {
+      "name": "Antonio Machado",
+      "work": "Soledades, galerías y otros poemas"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Anoche cuando dormía",
+        "soñé, ¡bendita ilusión!,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que una fontana fluía",
+        "dentro de mi corazón."
+      ]
+    },
+    "kimariji": {
+      "text": "anoche",
+      "display": "Anoche",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-039.mp3",
+      "durationMs": 8664
+    },
+    "notes": "Primera cuarteta del poema en que Machado alegoriza el despertar espiritual. La fontana, la colmena y el sol son imágenes del corazón que se abre a la fe y al amor."
+  },
+  {
+    "id": "es-040",
+    "deck": "es",
+    "number": 40,
+    "author": {
+      "name": "Federico García Lorca",
+      "work": "La guitarra"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Empieza el llanto",
+        "de la guitarra."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Se rompen las copas",
+        "de la madrugada."
+      ]
+    },
+    "kimariji": {
+      "text": "empieza",
+      "display": "Empieza",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-040.mp3",
+      "durationMs": 10392
+    },
+    "notes": "Estrofa inicial de 'La guitarra' (Poema del cante jondo, 1931), donde Federico García Lorca convierte el toque flamenco en un lamento cósmico."
+  },
+  {
+    "id": "es-041",
+    "deck": "es",
+    "number": 41,
+    "author": {
+      "name": "Rafael Alberti",
+      "work": "Se equivocó la paloma"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Se equivocó la paloma.",
+        "Se equivocaba."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Por ir al Norte, fue al Sur.",
+        "Creyó que el trigo era agua."
+      ]
+    },
+    "kimariji": {
+      "text": "se equivoco",
+      "display": "Se equivocó",
+      "length": 11
+    },
+    "audio": {
+      "src": "/audio/es/es-041.mp3",
+      "durationMs": 11880
+    },
+    "notes": "Inicio del poema musicado por Carlos Guastavino. La paloma equivocada es imagen del extravío amoroso y existencial, con la aparente sencillez característica de Alberti."
+  },
+  {
+    "id": "es-042",
+    "deck": "es",
+    "number": 42,
+    "author": {
+      "name": "Miguel Hernández",
+      "work": "Vientos del pueblo me llevan"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Vientos del pueblo me llevan,",
+        "vientos del pueblo me arrastran,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "me esparcen el corazón",
+        "y me aventan la garganta."
+      ]
+    },
+    "kimariji": {
+      "text": "vientos",
+      "display": "Vientos",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-042.mp3",
+      "durationMs": 9744
+    },
+    "notes": "Cuarteta inicial de 'Vientos del pueblo me llevan' (1937), poema emblemático de la poesía cívica y comprometida de Miguel Hernández."
+  },
+  {
+    "id": "es-043",
+    "deck": "es",
+    "number": 43,
+    "author": {
+      "name": "Pablo Neruda",
+      "work": "Poema 20 (Puedo escribir los versos más tristes esta noche)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Puedo escribir los versos más tristes esta noche.",
+        "Escribir, por ejemplo: «La noche está estrellada,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y tiritan, azules, los astros, a lo lejos».",
+        "El viento de la noche gira en el cielo y canta."
+      ]
+    },
+    "kimariji": {
+      "text": "puedo",
+      "display": "Puedo",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-043.mp3",
+      "durationMs": 17160
+    },
+    "notes": "Apertura del poema más célebre de 'Veinte poemas de amor y una canción desesperada' (1924). La melancolía del amor perdido y la noche estrellada definen la voz inicial de Neruda."
+  },
+  {
+    "id": "es-044",
+    "deck": "es",
+    "number": 44,
+    "author": {
+      "name": "Gabriela Mistral",
+      "work": "Piececitos"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Piececitos de niño,",
+        "azulosos de frío,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¡cómo os ven y no os cubren,",
+        "Dios mío!"
+      ]
+    },
+    "kimariji": {
+      "text": "piececitos",
+      "display": "Piececitos",
+      "length": 10
+    },
+    "audio": {
+      "src": "/audio/es/es-044.mp3",
+      "durationMs": 9288
+    },
+    "notes": "Cuarteta inicial de uno de los poemas más conmovedores de 'Ternura'. Gabriela Mistral, Nobel de Literatura 1945, denuncia la indiferencia ante la infancia desvalida."
+  },
+  {
+    "id": "es-045",
+    "deck": "es",
+    "number": 45,
+    "author": {
+      "name": "César Vallejo",
+      "work": "Piedra negra sobre una piedra blanca"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Me moriré en París con aguacero,",
+        "un día del cual tengo ya el recuerdo."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Me moriré en París —y no me corro—",
+        "tal vez un jueves, como es hoy, de otoño."
+      ]
+    },
+    "kimariji": {
+      "text": "me morire",
+      "display": "Me moriré",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-045.mp3",
+      "durationMs": 14328
+    },
+    "notes": "Cuarteto inicial del célebre soneto póstumo de Poemas humanos (1939), donde el poeta peruano César Vallejo profetiza su propia muerte en París."
+  },
+  {
+    "id": "es-046",
+    "deck": "es",
+    "number": 46,
+    "author": {
+      "name": "Nicolás Guillén",
+      "work": "La muralla"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Para hacer esta muralla,",
+        "tráiganme todas las manos:"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "los negros, sus manos negras,",
+        "los blancos, sus blancas manos."
+      ]
+    },
+    "kimariji": {
+      "text": "para hacer",
+      "display": "Para hacer",
+      "length": 10
+    },
+    "audio": {
+      "src": "/audio/es/es-046.mp3",
+      "durationMs": 10176
+    },
+    "notes": "Estrofa inicial de 'La muralla' (La paloma de vuelo popular, 1958), célebre poema del poeta nacional cubano Nicolás Guillén en favor de la fraternidad."
+  },
+  {
+    "id": "es-047",
+    "deck": "es",
+    "number": 47,
+    "author": {
+      "name": "Jorge Luis Borges",
+      "work": "Poema de los dones"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Nadie rebaje a lágrima o reproche",
+        "esta declaración de la maestría"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "de Dios, que con magnífica ironía",
+        "me dio a la vez los libros y la noche."
+      ]
+    },
+    "kimariji": {
+      "text": "nadie",
+      "display": "Nadie",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-047.mp3",
+      "durationMs": 13176
+    },
+    "notes": "Cuarteto inicial del poema en que Borges asume su ceguera como don irónico. La biblioteca y la noche, los libros y la oscuridad, definen la paradoxa de su destino literario."
+  },
+  {
+    "id": "es-048",
+    "deck": "es",
+    "number": 48,
+    "author": {
+      "name": "Octavio Paz",
+      "work": "Hermandad"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Soy hombre: duro poco",
+        "y es enorme la noche."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Pero miro hacia arriba:",
+        "las estrellas escriben."
+      ]
+    },
+    "kimariji": {
+      "text": "soy hombre",
+      "display": "Soy hombre",
+      "length": 10
+    },
+    "audio": {
+      "src": "/audio/es/es-048.mp3",
+      "durationMs": 11232
+    },
+    "notes": "Estrofa inicial de 'Hermandad' (Árbol adentro, 1987), breve meditación cósmica de Octavio Paz sobre la condición humana frente al universo."
+  },
+  {
+    "id": "es-049",
+    "deck": "es",
+    "number": 49,
+    "author": {
+      "name": "Mario Benedetti",
+      "work": "Te quiero"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Tus manos son mi caricia,",
+        "mis acordes cotidianos;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "te quiero porque tus manos",
+        "trabajan por la justicia."
+      ]
+    },
+    "kimariji": {
+      "text": "tus",
+      "display": "Tus",
+      "length": 3
+    },
+    "audio": {
+      "src": "/audio/es/es-049.mp3",
+      "durationMs": 9336
+    },
+    "notes": "Cuarteta inicial del poema más popular de Benedetti. El amor cotidiano y comprometido, lejos del romanticismo idealizado, define la voz del poeta uruguayo."
+  },
+  {
+    "id": "es-050",
+    "deck": "es",
+    "number": 50,
+    "author": {
+      "name": "José Asunción Silva",
+      "work": "Los maderos de San Juan"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Aserrín, aserrán!",
+        "Los maderos de San Juan"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "piden queso, piden pan;",
+        "los de Roque, alfandoque."
+      ]
+    },
+    "kimariji": {
+      "text": "aserrin",
+      "display": "¡Aserrín",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-050.mp3",
+      "durationMs": 11472
+    },
+    "notes": "Estribillo popular con el que arranca 'Los maderos de San Juan' (1892), célebre poema nostálgico del modernista colombiano José Asunción Silva."
+  },
+  {
+    "id": "es-051",
+    "deck": "es",
+    "number": 51,
+    "author": {
+      "name": "Delmira Agustini",
+      "work": "El intruso"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Amor, la noche estaba trágica y sollozante",
+        "cuando tu llave de oro cantó en mi cerradura;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "luego, la puerta abierta sobre la sombra helante,",
+        "tu forma fue una mancha de luz y de blancura."
+      ]
+    },
+    "kimariji": {
+      "text": "amor",
+      "display": "Amor",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-051.mp3",
+      "durationMs": 15624
+    },
+    "notes": "Cuarteto inicial de 'El intruso'. Delmira Agustini, pionera del erotismo femenino en la poesía hispanoamericana, imagina la llegada del amante como una presencia fantasmal y luminosa."
+  },
+  {
+    "id": "es-052",
+    "deck": "es",
+    "number": 52,
+    "author": {
+      "name": "Alfonsina Storni",
+      "work": "Hombre pequeñito"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Hombre pequeñito, hombre pequeñito,",
+        "suelta a tu canario que quiere volar..."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Yo soy el canario, hombre pequeñito,",
+        "déjame saltar."
+      ]
+    },
+    "kimariji": {
+      "text": "hombre",
+      "display": "Hombre",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-052.mp3",
+      "durationMs": 16152
+    },
+    "notes": "Estrofa inicial de 'Hombre pequeñito' (Irremediablemente, 1919), alegato de libertad e independencia de la poeta argentina Alfonsina Storni."
+  },
+  {
+    "id": "es-053",
+    "deck": "es",
+    "number": 53,
+    "author": {
+      "name": "Emilio Prados",
+      "work": "Cerré mi puerta al mundo"
+    },
+    "kimariji": {
+      "text": "cerre",
+      "display": "Cerré",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cerré mi puerta al mundo;",
+        "se me perdió la carne por el sueño…"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Me quedé, interno, mágico, invisible,",
+        "desnudo como un ciego."
+      ]
+    },
+    "notes": "Poema de Emilio Prados (Generación del 27), de tono intimista y surrealista.",
+    "audio": {
+      "src": "/audio/es/es-053.mp3",
+      "durationMs": 14352
+    }
+  },
+  {
+    "id": "es-054",
+    "deck": "es",
+    "number": 54,
+    "author": {
+      "name": "Vicente Huidobro",
+      "work": "Arte poética"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Por qué cantáis la rosa, ¡oh Poetas!",
+        "Hacedla florecer en el poema;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "solo para nosotros",
+        "viven todas las cosas bajo el Sol."
+      ]
+    },
+    "kimariji": {
+      "text": "por que",
+      "display": "Por qué",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-054.mp3",
+      "durationMs": 11664
+    },
+    "notes": "Estrofa final de 'Arte poética' (El espejo de agua, 1916), donde Vicente Huidobro exige al poeta dar vida propia a las cosas dentro del poema."
+  },
+  {
+    "id": "es-055",
+    "deck": "es",
+    "number": 55,
+    "author": {
+      "name": "Juan Ramón Jiménez",
+      "work": "El viaje definitivo"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Y yo me iré. Y se quedarán los pájaros",
+        "cantando;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y se quedará mi huerto, con su verde árbol,",
+        "y con su pozo blanco."
+      ]
+    },
+    "kimariji": {
+      "text": "y yo",
+      "display": "Y yo",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-055.mp3",
+      "durationMs": 10272
+    },
+    "notes": "Arranque del poema más antologado de Juan Ramón. La serena aceptación de la muerte convive con la permanencia del mundo natural, en la línea de su poesía desnuda y esencial."
+  },
+  {
+    "id": "es-056",
+    "deck": "es",
+    "number": 56,
+    "author": {
+      "name": "Pedro Salinas",
+      "work": "La voz a ti debida (Para vivir no quiero)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Para vivir no quiero",
+        "islas, palacios, torres."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¡Qué alegría más alta:",
+        "vivir en los pronombres!"
+      ]
+    },
+    "kimariji": {
+      "text": "para vivir",
+      "display": "Para vivir",
+      "length": 10
+    },
+    "audio": {
+      "src": "/audio/es/es-056.mp3",
+      "durationMs": 20664
+    },
+    "notes": "Cuarteta emblemática de 'La voz a ti debida'. Salinas renuncia a la retórica del amor para quedarse con la esencia: el tú y el yo, los pronombres como patria del enamorado."
+  },
+  {
+    "id": "es-057",
+    "deck": "es",
+    "number": 57,
+    "author": {
+      "name": "Luis Cernuda",
+      "work": "Donde habite el olvido (I)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Allá, allá lejos;",
+        "donde habite el olvido."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "En los vastos jardines sin aurora",
+        "donde yo solo sea memoria de una piedra."
+      ]
+    },
+    "kimariji": {
+      "text": "alla",
+      "display": "Allá",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-057.mp3",
+      "durationMs": 13224
+    },
+    "notes": "Estrofa del poema titular de 'Donde habite el olvido' (1934), donde Luis Cernuda retoma el verso de Bécquer para expresar el anhelo de paz tras el desamor."
+  },
+  {
+    "id": "es-058",
+    "deck": "es",
+    "number": 58,
+    "author": {
+      "name": "Dulce María Loynaz",
+      "work": "Si me quieres, quiéreme entera"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Si me quieres, quiéreme entera,",
+        "no por zonas de luz o sombra..."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Si me quieres, quiéreme negra",
+        "y blanca, y gris, y verde, y rubia,"
+      ]
+    },
+    "kimariji": {
+      "text": "si",
+      "display": "Si",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-058.mp3",
+      "durationMs": 13296
+    },
+    "notes": "Cuarteta inicial del poema que la RAE difundió en la voz de Rozalén. La poeta cubana exige un amor total, sin fragmentos ni selecciones, en una de las declaraciones amorosas más rotundas del siglo XX."
+  },
+  {
+    "id": "es-059",
+    "deck": "es",
+    "number": 59,
+    "author": {
+      "name": "Jaime Gil de Biedma",
+      "work": "No volveré a ser joven"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Que la vida iba en serio",
+        "uno lo empieza a comprender más tarde"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "—como todos los jóvenes, yo vine",
+        "a llevarme la vida por delante."
+      ]
+    },
+    "kimariji": {
+      "text": "que la",
+      "display": "Que la",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-059.mp3",
+      "durationMs": 9888
+    },
+    "notes": "Arranque del poema más célebre de Gil de Biedma, incluido por la RAE en 'Amamos la poesía'. La toma de conciencia de la juventud perdida y de la seriedad de la vida define la poesía de la experiencia."
+  },
+  {
+    "id": "es-060",
+    "deck": "es",
+    "number": 60,
+    "author": {
+      "name": "Blas de Otero",
+      "work": "A la inmensa mayoría"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Aquí tenéis, en canto y alma, al hombre",
+        "aquel que amó, vivió, murió por dentro"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y un buen día bajó a la calle: entonces",
+        "comprendió: y rompió todos sus versos."
+      ]
+    },
+    "kimariji": {
+      "text": "aqui",
+      "display": "Aquí",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-060.mp3",
+      "durationMs": 14784
+    },
+    "notes": "Cuarteto inicial del poema que abre el libro homónimo de 1955. Blas de Otero representa el giro de la poesía existencial a la poesía social, con la calle y la colectividad como nuevo destinatario."
+  },
+  {
+    "id": "es-061",
+    "deck": "es",
+    "number": 61,
+    "author": {
+      "name": "Ángel González",
+      "work": "Quisiera, a veces, que borrase el tiempo"
+    },
+    "kimariji": {
+      "text": "quisieraa",
+      "display": "Quisiera,a",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quisiera,a veces,",
+        "que borrase el tiempo los nombres y los hechos de esta historia"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "como borrará un día mis palabras",
+        "que la repiten siempre tercas, roncas."
+      ]
+    },
+    "notes": "Poema de Ángel González sobre el paso del tiempo, el olvido y la persistencia de la memoria.",
+    "audio": {
+      "src": "/audio/es/es-061.mp3",
+      "durationMs": 12408
+    }
+  },
+  {
+    "id": "es-062",
+    "deck": "es",
+    "number": 62,
+    "author": {
+      "name": "Claudio Rodríguez",
+      "work": "Don de la ebriedad (Primera poesía)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Siempre la claridad viene del cielo;",
+        "es un don: no se halla entre las cosas"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "sino muy por encima, y las ocupa",
+        "haciendo de ellas vida."
+      ]
+    },
+    "kimariji": {
+      "text": "siempre",
+      "display": "Siempre",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-062.mp3",
+      "durationMs": 10872
+    },
+    "notes": "Arranque del libro que Claudio Rodríguez publicó con apenas veintitrés años. La claridad como don que desciende y transfigura lo real define una de las poéticas más originales de la posguerra española."
+  },
+  {
+    "id": "es-063",
+    "deck": "es",
+    "number": 63,
+    "author": {
+      "name": "Gloria Fuertes",
+      "work": "Pienso mesa y digo silla"
+    },
+    "kimariji": {
+      "text": "pienso",
+      "display": "Pienso",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Pienso mesa y digo silla,",
+        "compro pan y me lo dejo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "lo que aprendo se me olvida,",
+        "lo que pasa es que te quiero."
+      ]
+    },
+    "notes": "Poema breve y muy popular de Gloria Fuertes sobre el despiste enamorado.",
+    "audio": {
+      "src": "/audio/es/es-063.mp3",
+      "durationMs": 10320
+    }
+  },
+  {
+    "id": "es-064",
+    "deck": "es",
+    "number": 64,
+    "author": {
+      "name": "José Hierro",
+      "work": "Toca la vida sus palmas"
+    },
+    "kimariji": {
+      "text": "toca",
+      "display": "Toca",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Toca la vida sus palmas",
+        "y tañe sus instrumentos."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Acaso encienda su música",
+        "sólo para que olvidemos."
+      ]
+    },
+    "notes": "Poema breve de José Hierro sobre la música de la vida como consuelo frente al paso del tiempo.",
+    "audio": {
+      "src": "/audio/es/es-064.mp3",
+      "durationMs": 11088
+    }
+  },
+  {
+    "id": "es-065",
+    "deck": "es",
+    "number": 65,
+    "author": {
+      "name": "Octavio Paz",
+      "work": "Entre irse y quedarse duda el día"
+    },
+    "kimariji": {
+      "text": "entre",
+      "display": "Entre",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Entre irse y quedarse duda el día,",
+        "enamorado de su transparencia."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "La tarde circular es ya bahía:",
+        "en su quieto vaivén se mece el mundo."
+      ]
+    },
+    "notes": "Estrofas iniciales de «Entre irse y quedarse duda el día» (Árbol adentro, 1987) del poeta mexicano Octavio Paz, Premio Nobel de Literatura 1990.",
+    "audio": {
+      "src": "/audio/es/es-065.mp3",
+      "durationMs": 13368
+    }
+  },
+  {
+    "id": "es-066",
+    "deck": "es",
+    "number": 66,
+    "author": {
+      "name": "Silvio Rodríguez",
+      "work": "Ojalá"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ojalá pase algo que te borre de pronto",
+        "Una luz cegadora, un disparo de nieve"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Ojalá por lo menos que me lleve la muerte",
+        "Para no verte tanto, para no verte siempre"
+      ]
+    },
+    "kimariji": {
+      "text": "ojala",
+      "display": "Ojalá",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-066.mp3",
+      "durationMs": 15024
+    },
+    "notes": "Estrofa de 'Ojalá', una de las composiciones más emblemáticas del cantautor cubano Silvio Rodríguez."
+  },
+  {
+    "id": "es-067",
+    "deck": "es",
+    "number": 67,
+    "author": {
+      "name": "Garcilaso de la Vega",
+      "work": "Égloga I"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El dulce lamentar de dos pastores,",
+        "Salicio juntamente y Nemoroso,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "he de cantar, sus quejas imitando;",
+        "cuyas ovejas al cantar sabroso"
+      ]
+    },
+    "kimariji": {
+      "text": "el dulce",
+      "display": "El dulce",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-067.mp3",
+      "durationMs": 11976
+    },
+    "notes": "Apertura de la Égloga I, considerada la obra maestra de Garcilaso. Los pastores Salicio y Nemoroso encarnan el amor correspondido y el amor perdido, en la cumbre de la poesía pastoril renacentista."
+  },
+  {
+    "id": "es-068",
+    "deck": "es",
+    "number": 68,
+    "author": {
+      "name": "Vicente Aleixandre",
+      "work": "Se querían"
+    },
+    "kimariji": {
+      "text": "se que",
+      "display": "Sé que",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Sé que lunas se extinguen, renacen, viven, lloran."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Sé que dos cuerpos aman, dos almas se confunden."
+      ]
+    },
+    "notes": "Versos del poema «Se querían» (La destrucción o el amor, 1935) de Vicente Aleixandre, Premio Nobel de Literatura.",
+    "audio": {
+      "src": "/audio/es/es-068.mp3",
+      "durationMs": 18888
+    }
+  },
+  {
+    "id": "es-069",
+    "deck": "es",
+    "number": 69,
+    "author": {
+      "name": "Miguel de Unamuno",
+      "work": "Castilla"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Tú me levantas, tierra de Castilla,",
+        "en la rugosa palma de tu mano,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "al cielo que te enciende y te refresca,",
+        "al cielo, tu amo."
+      ]
+    },
+    "kimariji": {
+      "text": "tu me",
+      "display": "Tú me",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-069.mp3",
+      "durationMs": 12840
+    },
+    "notes": "Estrofa inicial de 'Castilla' (Poesías, 1907), donde Miguel de Unamuno convierte el paisaje austero de la meseta en símbolo espiritual."
+  },
+  {
+    "id": "es-070",
+    "deck": "es",
+    "number": 70,
+    "author": {
+      "name": "José Santos Chocano",
+      "work": "Blasón"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Soy el cantor de América autóctono y salvaje:",
+        "mi lira tiene un alma, mi canto un ideal."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Mi verso no se mece colgado de un ramaje",
+        "con un vaivén pausado de hamaca tropical."
+      ]
+    },
+    "kimariji": {
+      "text": "soy el",
+      "display": "Soy el",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-070.mp3",
+      "durationMs": 18000
+    },
+    "notes": "Cuarteto inicial de 'Blasón' (Alma América, 1906), célebre manifiesto poético del modernista peruano José Santos Chocano."
+  },
+  {
+    "id": "es-071",
+    "deck": "es",
+    "number": 71,
+    "author": {
+      "name": "Manuel Machado",
+      "work": "Cante hondo (Copla)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Vino, sentimiento,",
+        "guitarra y poesía"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "hacen los cantares",
+        "de la patria mía."
+      ]
+    },
+    "kimariji": {
+      "text": "vino",
+      "display": "Vino",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-071.mp3",
+      "durationMs": 8736
+    },
+    "notes": "Seguidilla emblemática de 'Cante hondo' (1912), donde Manuel Machado condensa la esencia lírica del folclore andaluz."
+  },
+  {
+    "id": "es-072",
+    "deck": "es",
+    "number": 72,
+    "author": {
+      "name": "Nicolás Guillén",
+      "work": "Balada de los dos abuelos"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Sombras que sólo yo veo,",
+        "me escoltan mis dos abuelos."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Lanza con punta de hueso,",
+        "tambor de cuero y madera:"
+      ]
+    },
+    "kimariji": {
+      "text": "sombras",
+      "display": "Sombras",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-072.mp3",
+      "durationMs": 17256
+    },
+    "notes": "Arranque de la 'Balada de los dos abuelos', poema central de la negritud hispanoamericana. Guillén funde las raíces africana y española en una sola identidad mestiza, con el ritmo del son como base."
+  },
+  {
+    "id": "es-073",
+    "deck": "es",
+    "number": 73,
+    "author": {
+      "name": "Francisco de Quevedo",
+      "work": "A una nariz"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Érase un hombre a una nariz pegado,",
+        "érase una nariz superlativa,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "érase una alquitara medio viva,",
+        "érase un pez espada mal barbado;"
+      ]
+    },
+    "kimariji": {
+      "text": "erase",
+      "display": "Érase",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-073.mp3",
+      "durationMs": 12936
+    },
+    "notes": "Soneto burlesco de Quevedo, probablemente dirigido contra Góngora. La acumulación hiperbólica de metáforas sobre la nariz es un ejemplo supremo del conceptismo y del humor satírico barroco."
+  },
+  {
+    "id": "es-074",
+    "deck": "es",
+    "number": 74,
+    "author": {
+      "name": "Jorge Guillén",
+      "work": "Cántico (Las doce en el reloj)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Queda curvo el firmamento,",
+        "compacto azul, sobre el día."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Es el redondeamiento",
+        "del esplendor: mediodía."
+      ]
+    },
+    "kimariji": {
+      "text": "queda",
+      "display": "Queda",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-074.mp3",
+      "durationMs": 12648
+    },
+    "notes": "Cuarteta de 'Cántico', obra cumbre de la poesía pura en la Generación del 27. Guillén celebra la plenitud del mediodía como epifanía del ser y de la alegría de existir."
+  },
+  {
+    "id": "es-075",
+    "deck": "es",
+    "number": 75,
+    "author": {
+      "name": "Gerardo Diego",
+      "work": "El ciprés de Silos"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Enhiesto surtidor de sombra y sueño",
+        "que acongojas el cielo con tu lanza."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Chorro que a las estrellas casi alcanza",
+        "devanado a sí mismo en loco empeño."
+      ]
+    },
+    "kimariji": {
+      "text": "enhiesto",
+      "display": "Enhiesto",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-075.mp3",
+      "durationMs": 16056
+    },
+    "notes": "Cuarteto inicial del soneto más famoso de Gerardo Diego, dedicado al ciprés del monasterio de Silos. La fusión de tradición clásica y vanguardia caracteriza la poética del autor."
+  },
+  {
+    "id": "es-076",
+    "deck": "es",
+    "number": 76,
+    "author": {
+      "name": "Anónimo",
+      "work": "Romance de Abenámar"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Abenámar, Abenámar,",
+        "moro de la morería!"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "el día que tú naciste",
+        "grandes señales había."
+      ]
+    },
+    "kimariji": {
+      "text": "abenamar",
+      "display": "¡Abenámar",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-076.mp3",
+      "durationMs": 9336
+    },
+    "notes": "Arranque del romance fronterizo más célebre del Romancero viejo. El diálogo entre el rey Juan II y el moro Abenámar sobre la belleza de Granada es una de las cimas de la poesía tradicional española."
+  },
+  {
+    "id": "es-077",
+    "deck": "es",
+    "number": 77,
+    "author": {
+      "name": "Jorge Manrique",
+      "work": "Coplas por la muerte de su padre (I)"
+    },
+    "kimariji": {
+      "text": "cuan",
+      "display": "cuán",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "cuán presto se va el placer,",
+        "cómo, después de acordado,",
+        "da dolor;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "cómo, a nuestro parecer,",
+        "cualquier tiempo pasado",
+        "fue mejor."
+      ]
+    },
+    "notes": "Segunda sextilla de la Copla I de Jorge Manrique (siglo XV), adaptada a la ortografía moderna.",
+    "audio": {
+      "src": "/audio/es/es-077.mp3",
+      "durationMs": 14208
+    }
+  },
+  {
+    "id": "es-078",
+    "deck": "es",
+    "number": 78,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima XXI (¿Qué es poesía?)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¿Qué es poesía?, dices mientras clavas",
+        "en mi pupila tu pupila azul."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¡Qué es poesía! ¿Y tú me lo preguntas?",
+        "Poesía... eres tú."
+      ]
+    },
+    "kimariji": {
+      "text": "que es poesia",
+      "display": "¿Qué es poesía?",
+      "length": 13
+    },
+    "audio": {
+      "src": "/audio/es/es-078.mp3",
+      "durationMs": 13464
+    },
+    "notes": "La rima más breve y célebre de Bécquer. La identificación entre poesía y la persona amada condensa el ideal romántico del amor como experiencia estética suprema."
+  },
+  {
+    "id": "es-079",
+    "deck": "es",
+    "number": 79,
+    "author": {
+      "name": "Rosalía de Castro",
+      "work": "Negra sombra"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cuando pienso que te fuiste,",
+        "negra sombra que me asombras,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "al pie de mi cabecera",
+        "tornas haciéndome mofa."
+      ]
+    },
+    "kimariji": {
+      "text": "cuando pienso",
+      "display": "Cuando pienso",
+      "length": 13
+    },
+    "audio": {
+      "src": "/audio/es/es-079.mp3",
+      "durationMs": 16008
+    },
+    "notes": "Estrofa central de 'Negra sombra', el poema más universal de Rosalía de Castro. La obsesión por la figura fantasmal del ser ausente define la poética doliente de la autora gallega."
+  },
+  {
+    "id": "es-080",
+    "deck": "es",
+    "number": 80,
+    "author": {
+      "name": "Antonio Machado",
+      "work": "Retrato"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Mi infancia son recuerdos de un patio de Sevilla,",
+        "y un huerto claro donde madura el limonero;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "mi juventud, veinte años en tierra de Castilla;",
+        "mi historia, algunos casos que recordar no quiero."
+      ]
+    },
+    "kimariji": {
+      "text": "mi",
+      "display": "Mi",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-080.mp3",
+      "durationMs": 15336
+    },
+    "notes": "Arranque del poema autobiográfico más célebre de Machado, incluido en 'Campos de Castilla'. La síntesis de su vida entre Sevilla y Castilla se ha convertido en una de las cuartetas más reconocibles de la poesía española."
+  },
+  {
+    "id": "es-081",
+    "deck": "es",
+    "number": 81,
+    "author": {
+      "name": "Federico García Lorca",
+      "work": "La aurora"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "La aurora de Nueva York tiene",
+        "cuatro columnas de cieno"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y un huracán de negras palomas",
+        "que chapotean en las aguas podridas."
+      ]
+    },
+    "kimariji": {
+      "text": "la aurora",
+      "display": "La aurora",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-081.mp3",
+      "durationMs": 8880
+    },
+    "notes": "Arranque de 'La aurora', de 'Poeta en Nueva York'. La visión desgarrada de la ciudad moderna como espacio de injusticia y deshumanización marca la etapa surrealista de Lorca."
+  },
+  {
+    "id": "es-082",
+    "deck": "es",
+    "number": 82,
+    "author": {
+      "name": "Vicente Aleixandre",
+      "work": "Unidad en ella"
+    },
+    "kimariji": {
+      "text": "cuerpo",
+      "display": "Cuerpo",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cuerpo feliz que fluye entre mis manos,",
+        "rostro amado donde contemplo el mundo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "donde graciosos pájaros se copian fugitivos,",
+        "volando a la región donde nada se olvida."
+      ]
+    },
+    "notes": "Cuarteto inicial de «Unidad en ella» (La destrucción o el amor, 1935) de Vicente Aleixandre, Premio Nobel de Literatura 1977.",
+    "audio": {
+      "src": "/audio/es/es-082.mp3",
+      "durationMs": 15792
+    }
+  },
+  {
+    "id": "es-083",
+    "deck": "es",
+    "number": 83,
+    "author": {
+      "name": "Pablo Neruda",
+      "work": "Poema 15 (Me gustas cuando callas)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Me gustas cuando callas porque estás como ausente,",
+        "y me oyes desde lejos, y mi voz no te toca."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Parece que los ojos se te hubieran volado",
+        "y parece que un beso te cerrara la boca."
+      ]
+    },
+    "kimariji": {
+      "text": "me gustas",
+      "display": "Me gustas",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-083.mp3",
+      "durationMs": 21480
+    },
+    "notes": "Arranque del poema más popular de 'Veinte poemas de amor'. La contemplación del silencio de la amada como forma de presencia ausente es una de las imágenes más replicadas de Neruda."
+  },
+  {
+    "id": "es-084",
+    "deck": "es",
+    "number": 84,
+    "author": {
+      "name": "Marqués de Santillana",
+      "work": "Serranilla de la vaquera de la Finojosa"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Moza tan fermosa",
+        "non vi en la frontera,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "como una vaquera",
+        "de la Finojosa."
+      ]
+    },
+    "kimariji": {
+      "text": "moza",
+      "display": "Moza",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-084.mp3",
+      "durationMs": 10200
+    },
+    "notes": "Arranque de la serranilla más célebre del Marqués de Santillana, figura central de la lírica culta del siglo XV. La belleza de la vaquera en la frontera de Castilla inaugura el paisaje pastoril en la poesía castellana."
+  },
+  {
+    "id": "es-085",
+    "deck": "es",
+    "number": 85,
+    "author": {
+      "name": "José Hernández",
+      "work": "Martín Fierro (La vuelta)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Los hermanos sean unidos,",
+        "porque esa es la ley primera;"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "tengan unión verdadera",
+        "en cualquier tiempo que sea,"
+      ]
+    },
+    "kimariji": {
+      "text": "los hermanos",
+      "display": "Los hermanos",
+      "length": 12
+    },
+    "audio": {
+      "src": "/audio/es/es-085.mp3",
+      "durationMs": 12264
+    },
+    "notes": "Célebres versos de 'La vuelta de Martín Fierro' (1879), máxima moral y fraterna de la poesía gauchesca argentina de José Hernández."
+  },
+  {
+    "id": "es-086",
+    "deck": "es",
+    "number": 86,
+    "author": {
+      "name": "Gertrudis Gómez de Avellaneda",
+      "work": "Al partir"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "¡Perla del mar! ¡Estrella de Occidente!",
+        "¡Hermosa Cuba! tu brillante cielo"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "la noche cubre con su opaco velo",
+        "como cubre el dolor mi triste frente."
+      ]
+    },
+    "kimariji": {
+      "text": "perla",
+      "display": "¡Perla",
+      "length": 5
+    },
+    "audio": {
+      "src": "/audio/es/es-086.mp3",
+      "durationMs": 14472
+    },
+    "notes": "Cuarteto inicial del soneto 'Al partir', escrito al abandonar Cuba rumbo a España. Gómez de Avellaneda, la 'Tula', inaugura el romanticismo hispanoamericano con esta despedida entre el amor a la patria y el dolor del destierro."
+  },
+  {
+    "id": "es-087",
+    "deck": "es",
+    "number": 87,
+    "author": {
+      "name": "Manuel Gutiérrez Nájera",
+      "work": "La duquesa Job"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En dulce charla de sobremesa,",
+        "mientras me fumo un rico cigarro,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "dice don Pedro: ¡Cuán bella es esa",
+        "que pasa ahora con tanto garbo!"
+      ]
+    },
+    "kimariji": {
+      "text": "en dulce",
+      "display": "En dulce",
+      "length": 8
+    },
+    "audio": {
+      "src": "/audio/es/es-087.mp3",
+      "durationMs": 10872
+    },
+    "notes": "Arranque del poema más popular de Gutiérrez Nájera, pionero del Modernismo mexicano. La descripción elegante y mundana de la duquesa Job retrata la vida burguesa del Porfiriato con ironía y gracia."
+  },
+  {
+    "id": "es-088",
+    "deck": "es",
+    "number": 88,
+    "author": {
+      "name": "Rodrigo Caro",
+      "work": "Canción a las ruinas de Itálica"
+    },
+    "kimariji": {
+      "text": "estos",
+      "display": "Estos",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Estos, Fabio, ¡ay dolor!, que ves ahora",
+        "campos de soledad, mustio collado,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "fueron un tiempo Itálica famosa:",
+        "aquí ya de laurel ya de jazmines",
+        "coronados los héroes se sentaron;"
+      ]
+    },
+    "notes": "Arranque de la «Canción a las ruinas de Itálica» (1595), cumbre de la poesía barroca sevillana en la que Rodrigo Caro contempla las ruinas romanas como emblema del tempus fugit.",
+    "audio": {
+      "src": "/audio/es/es-088.mp3",
+      "durationMs": 16488
+    }
+  },
+  {
+    "id": "es-089",
+    "deck": "es",
+    "number": 89,
+    "author": {
+      "name": "Francisco de Rioja",
+      "work": "A la rosa"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Pura, encendida rosa,",
+        "émula de la llama"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que sale con el día,",
+        "¿cómo naces tan llena de alegría?"
+      ]
+    },
+    "kimariji": {
+      "text": "pura",
+      "display": "Pura",
+      "length": 4
+    },
+    "audio": {
+      "src": "/audio/es/es-089.mp3",
+      "durationMs": 9360
+    },
+    "notes": "Arranque de la 'Silva a la rosa' de Francisco de Rioja, poeta sevillano del Siglo de Oro. La rosa como símbolo de la belleza efímera que nace y muere en un solo día es uno de los motivos más bellos del barroco español."
+  },
+  {
+    "id": "es-090",
+    "deck": "es",
+    "number": 90,
+    "author": {
+      "name": "José María Heredia",
+      "work": "En una tempestad"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Huracán, huracán, venir te siento,",
+        "y en tu soplo abrasado"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "respiro entusiasmado",
+        "del señor de los aires el aliento."
+      ]
+    },
+    "kimariji": {
+      "text": "huracan",
+      "display": "Huracán",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-090.mp3",
+      "durationMs": 9936
+    },
+    "notes": "Arranque de la oda 'En una tempestad', del cubano José María Heredia, considerado el primer romántico de América. La exaltación de la fuerza sublime de la naturaleza anticipa el gusto romántico por lo grandioso y lo terrible."
+  },
+  {
+    "id": "es-091",
+    "deck": "es",
+    "number": 91,
+    "author": {
+      "name": "Baldomero Fernández Moreno",
+      "work": "Setenta balcones y ninguna flor"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Setenta balcones hay en esta casa,",
+        "setenta balcones y ninguna flor."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "¿A sus habitantes, Señor, qué les pasa?",
+        "¿Odian el perfume, odian el color?"
+      ]
+    },
+    "kimariji": {
+      "text": "setenta",
+      "display": "Setenta",
+      "length": 7
+    },
+    "audio": {
+      "src": "/audio/es/es-091.mp3",
+      "durationMs": 12888
+    },
+    "notes": "Cuarteto inicial del poema más célebre de Fernández Moreno, poeta argentino del sencillismo. La pregunta a Dios ante la ausencia de flores en los balcones porteños es una crítica tierna a la deshumanización de la ciudad moderna."
+  },
+  {
+    "id": "es-092",
+    "deck": "es",
+    "number": 92,
+    "author": {
+      "name": "Gabriela Mistral",
+      "work": "Meciendo"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El mar sus millares de olas",
+        "mece, divino."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Oyendo a los mares amantes,",
+        "mezo a mi niño."
+      ]
+    },
+    "kimariji": {
+      "text": "el mar",
+      "display": "El mar",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-092.mp3",
+      "durationMs": 10752
+    },
+    "notes": "Estrofa inicial de 'Meciendo' (Ternura, 1924), una de las canciones de cuna más célebres de la poeta chilena Gabriela Mistral, Premio Nobel de Literatura 1945."
+  },
+  {
+    "id": "es-093",
+    "deck": "es",
+    "number": 93,
+    "author": {
+      "name": "Jaime Sabines",
+      "work": "Los amorosos"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Los amorosos callan.",
+        "El amor es el silencio más fino,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "el más tembloroso, el más insoportable."
+      ]
+    },
+    "kimariji": {
+      "text": "los amorosos",
+      "display": "Los amorosos",
+      "length": 12
+    },
+    "audio": {
+      "src": "/audio/es/es-093.mp3",
+      "durationMs": 8832
+    },
+    "notes": "Arranque de 'Los amorosos', el poema más célebre de Jaime Sabines, poeta chiapaneco de la generación del 50. La definición del amor como silencio ha convertido estos versos en un clásico contemporáneo."
+  },
+  {
+    "id": "es-094",
+    "deck": "es",
+    "number": 94,
+    "author": {
+      "name": "Nicanor Parra",
+      "work": "Poemas y antipoemas"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Los poetas bajaron del Olimpo.",
+        "No crean ustedes que esto es una humorada,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "una simple manera de llamar la atención.",
+        "Es una cosa seria."
+      ]
+    },
+    "kimariji": {
+      "text": "los poetas",
+      "display": "Los poetas",
+      "length": 10
+    },
+    "audio": {
+      "src": "/audio/es/es-094.mp3",
+      "durationMs": 9264
+    },
+    "notes": "Arranque del poema-manifiesto de la antipoesía, publicado en 'Poemas y antipoemas' (1954). Parra, Premio Cervantes 2011, derriba la solemnidad del poeta vate y propone una poesía conversacional, irónica y cotidiana."
+  },
+  {
+    "id": "es-095",
+    "deck": "es",
+    "number": 95,
+    "author": {
+      "name": "Salvador Díaz Mirón",
+      "work": "A Gloria"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No intentes convencerme de torpeza",
+        "con los delirios de tu mente loca:"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "mi razón es al par luz y firmeza,",
+        "firmeza y luz como el cristal de roca."
+      ]
+    },
+    "kimariji": {
+      "text": "no intentes",
+      "display": "No intentes",
+      "length": 11
+    },
+    "audio": {
+      "src": "/audio/es/es-095.mp3",
+      "durationMs": 13824
+    },
+    "notes": "Cuarteto inicial de 'A Gloria' (1892), poema más célebre del poeta mexicano Salvador Díaz Mirón, precursor del Modernismo."
+  },
+  {
+    "id": "es-096",
+    "deck": "es",
+    "number": 96,
+    "author": {
+      "name": "Idea Vilariño",
+      "work": "Poemas de amor (Ya no será)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ya no será,",
+        "ya no viviremos juntos,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no criaremos más gatos,",
+        "no tendremos más hijos."
+      ]
+    },
+    "kimariji": {
+      "text": "ya",
+      "display": "Ya",
+      "length": 2
+    },
+    "audio": {
+      "src": "/audio/es/es-096.mp3",
+      "durationMs": 7848
+    },
+    "notes": "Arranque del poema más famoso de Idea Vilariño, poeta uruguaya de la generación del 45. La enumeración negativa del amor que no fue, con su tono coloquial y desgarrado, la consagró como una de las grandes voces amorosas del Río de la Plata."
+  },
+  {
+    "id": "es-097",
+    "deck": "es",
+    "number": 97,
+    "author": {
+      "name": "Gioconda Belli",
+      "work": "Y Dios me hizo mujer"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Y Dios me hizo mujer,",
+        "de pelo largo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ojos, nariz y boca de mujer.",
+        "Y Dios me hizo mujer..."
+      ]
+    },
+    "kimariji": {
+      "text": "y dios",
+      "display": "Y Dios",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-097.mp3",
+      "durationMs": 11832
+    },
+    "notes": "Arranque del poema más célebre de la nicaragüense Gioconda Belli. La afirmación gozosa de la identidad femenina y del cuerpo como territorio de libertad la convirtió en un himno del feminismo latinoamericano."
+  },
+  {
+    "id": "es-098",
+    "deck": "es",
+    "number": 98,
+    "author": {
+      "name": "Miguel de Unamuno",
+      "work": "La oración del ateo"
+    },
+    "kimariji": {
+      "text": "sufro",
+      "display": "Sufro",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Sufro yo a tu costa,",
+        "Dios no existente,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "pues si Tú existieras,",
+        "existiría yo también de veras."
+      ]
+    },
+    "notes": "Terceto final de «La oración del ateo» (Rosario de sonetos líricos, 1911), paradoja existencial con la que Miguel de Unamuno culmina uno de sus sonetos más célebres.",
+    "audio": {
+      "src": "/audio/es/es-098.mp3",
+      "durationMs": 9600
+    }
+  },
+  {
+    "id": "es-099",
+    "deck": "es",
+    "number": 99,
+    "author": {
+      "name": "José Emilio Pacheco",
+      "work": "Alta traición"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No amo mi patria.",
+        "Su fulgor abstracto es inasible."
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Pero (aunque suene mal) daría la vida",
+        "por diez lugares suyos, cierta gente."
+      ]
+    },
+    "kimariji": {
+      "text": "no amo",
+      "display": "No amo",
+      "length": 6
+    },
+    "audio": {
+      "src": "/audio/es/es-099.mp3",
+      "durationMs": 11208
+    },
+    "notes": "Arranque de 'Alta traición', el poema más célebre del mexicano José Emilio Pacheco. La distinción entre la patria abstracta y los lugares concretos que se aman ha convertido estos versos en una de las declaraciones de amor a México más citadas."
+  },
+  {
+    "id": "es-100",
+    "deck": "es",
+    "number": 100,
+    "author": {
+      "name": "Gustavo Adolfo Bécquer",
+      "work": "Rima IV (No digáis que agotado su tesoro)"
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No digáis que agotado su tesoro,",
+        "de asuntos falta, enmudeció la lira:"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "podrá no haber poetas; pero siempre",
+        "habrá poesía."
+      ]
+    },
+    "kimariji": {
+      "text": "no digais",
+      "display": "No digáis",
+      "length": 9
+    },
+    "audio": {
+      "src": "/audio/es/es-100.mp3",
+      "durationMs": 15576
+    },
+    "notes": "Estrofa inicial de la Rima IV de Gustavo Adolfo Bécquer, declaración universal sobre la eternidad de la poesía y cierre simbólico perfecto para una antología de cien poemas."
+  }
+]

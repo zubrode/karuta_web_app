@@ -1,4 +1,4 @@
-export type DeckId = 'jp' | 'es';
+export type DeckId = 'jp' | 'es' | 'ref';
 
 export interface PoemAuthor {
   name: string;

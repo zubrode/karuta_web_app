@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
-import poemsData from './data/poems.json';
-import type { DeckId, Poem } from './types/karuta';
+import { allPoems } from './data/decks';
+import type { DeckId } from './types/karuta';
 import { StudyFlashcard, type AnkiRating } from './components/StudyFlashcard';
 import { MatchBoard } from './components/MatchBoard';
 import { WelcomeScreen } from './components/WelcomeScreen';
@@ -13,8 +13,8 @@ import {
   formatIntervalLabel,
 } from './utils/srsEngine';
 
-const allPoems = poemsData as Poem[];
 const STORAGE_KEY = 'karuta_dual_srs_v2';
+const getNow = () => Date.now();
 
 type AppSection = 'home' | 'study' | 'match';
 
@@ -58,6 +58,19 @@ const DECK_CATALOG: DeckCatalogItem[] = [
     accentCardTint: 'bg-emerald-950/5 border-[#1b6b3a]/45',
     accentText: 'text-[#1b6b3a]',
   },
+  {
+    id: 'ref',
+    flag: '🪙',
+    badge: 'Sabiduría Popular',
+    title: 'Mazo Refranes',
+    subtitle: '100 refranes • Clásicos, pícaros y castizos',
+    description:
+      'Refranero español tradicional y humor popular con lenguaje castizo, perfecto para reflejos rápidos.',
+    accentBg: 'bg-[#b5892e]',
+    accentHoverBorder: 'hover:border-[#b5892e]',
+    accentCardTint: 'bg-amber-950/5 border-[#b5892e]/50',
+    accentText: 'text-[#8a651a]',
+  },
 ];
 
 function App() {
@@ -70,6 +83,7 @@ function App() {
   const [sessionQueue, setSessionQueue] = useState<string[]>([]);
   const [sessionHardCounts, setSessionHardCounts] = useState<Record<string, number>>({});
   const [roundCount, setRoundCount] = useState(1);
+  const [now, setNow] = useState(() => getNow());
 
   const [srsMap, setSrsMap] = useState<Record<string, CardSRSData>>(() => {
     try {
@@ -94,7 +108,6 @@ function App() {
   }
 
   const deckPoems = activeDeck ? allPoems.filter((p) => p.deck === activeDeck) : [];
-  const now = Date.now();
 
   const duePoems = deckPoems.filter((p) => {
     const data = srsMap[p.id];
@@ -109,6 +122,7 @@ function App() {
   };
 
   const handleSelectDeck = (deckId: DeckId) => {
+    setNow(getNow());
     setActiveDeck(deckId);
     setAppSection('home');
     setStudyMode(null);
@@ -120,7 +134,8 @@ function App() {
     setRoundCount(1);
 
     if (mode === 'scheduled') {
-      const currentNow = Date.now();
+      const currentNow = getNow();
+      setNow(currentNow);
       const pending = deckPoems.filter((p) => {
         const data = srsMap[p.id];
         return !data || data.dueDate <= currentNow;
@@ -136,12 +151,14 @@ function App() {
   };
 
   const handleRate = (poemId: string, rating: AnkiRating) => {
+    const currentNow = getNow();
+    setNow(currentNow);
     const hardCount = sessionHardCounts[poemId] ?? 0;
     const { nextData, requeueToday } = calculateNextSRS(
       srsMap[poemId],
       rating,
       hardCount,
-      Date.now()
+      currentNow
     );
 
     setSrsMap((prev) => ({ ...prev, [poemId]: nextData }));
@@ -215,7 +232,7 @@ function App() {
         </header>
 
         <section className="flex-1 flex items-center justify-center px-4 py-6">
-          <div className="w-full max-w-4xl bg-[#fcf8ee]/95 backdrop-blur-sm rounded-3xl border-2 border-stone-400/40 shadow-2xl p-6 sm:p-10 flex flex-col gap-6">
+          <div className="w-full max-w-6xl bg-[#fcf8ee]/95 backdrop-blur-sm rounded-3xl border-2 border-stone-400/40 shadow-2xl p-6 sm:p-10 flex flex-col gap-6">
             <div className="text-center">
               <span className="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest bg-stone-800 text-amber-100 mb-2">
                 Paso 1 • Barajas disponibles
@@ -228,7 +245,7 @@ function App() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
               {DECK_CATALOG.map((deckItem) => {
                 const count = allPoems.filter((p) => p.deck === deckItem.id).length;
                 const dueCount = allPoems.filter((p) => {
@@ -242,7 +259,7 @@ function App() {
                     key={deckItem.id}
                     type="button"
                     onClick={() => handleSelectDeck(deckItem.id)}
-                    className={`group p-6 sm:p-7 rounded-2xl border-2 text-left transition-all cursor-pointer shadow-md hover:shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4 ${deckItem.accentCardTint} ${deckItem.accentHoverBorder}`}
+                    className={`group p-6 rounded-2xl border-2 text-left transition-all cursor-pointer shadow-md hover:shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4 ${deckItem.accentCardTint} ${deckItem.accentHoverBorder}`}
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2 mb-3">
@@ -408,19 +425,13 @@ function App() {
                   setStudyMode(null);
                   setAppSection('study');
                 }}
-                className={`group p-6 sm:p-7 rounded-2xl border-2 text-left transition-all cursor-pointer shadow-md hover:shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4 ${
-                  activeDeck === 'es'
-                    ? 'bg-red-950/5 border-[#8b1e24]/45 hover:border-[#8b1e24]'
-                    : 'bg-emerald-950/5 border-[#1b6b3a]/45 hover:border-[#1b6b3a]'
-                }`}
+                className={`group p-6 sm:p-7 rounded-2xl border-2 text-left transition-all cursor-pointer shadow-md hover:shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4 ${currentDeckMeta.accentCardTint} ${currentDeckMeta.accentHoverBorder}`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
                     <span className="text-4xl">📚</span>
                     <span
-                      className={`px-3 py-1 rounded-full text-xs font-bold text-white ${
-                        activeDeck === 'es' ? 'bg-[#8b1e24]' : 'bg-[#1b6b3a]'
-                      }`}
+                      className={`px-3 py-1 rounded-full text-xs font-bold text-white ${currentDeckMeta.accentBg}`}
                     >
                       {duePoems.length} repasos hoy
                     </span>
@@ -434,11 +445,7 @@ function App() {
                 </div>
 
                 <span
-                  className={`inline-flex items-center justify-center w-full py-3 rounded-xl text-white font-bold text-sm transition ${
-                    activeDeck === 'es'
-                      ? 'bg-[#8b1e24] group-hover:bg-[#6e161b]'
-                      : 'bg-[#1b6b3a] group-hover:bg-[#14522c]'
-                  }`}
+                  className={`inline-flex items-center justify-center w-full py-3 rounded-xl text-white font-bold text-sm transition group-hover:brightness-110 ${currentDeckMeta.accentBg}`}
                 >
                   Entrar a Estudiar →
                 </span>
@@ -472,7 +479,7 @@ function App() {
           </div>
         </section>
       ) : appSection === 'match' ? (
-        <MatchBoard deck={activeDeck} poems={deckPoems} />
+        <MatchBoard key={activeDeck} deck={activeDeck} poems={deckPoems} />
       ) : studyMode === null ? (
         <section className="flex-1 flex items-center justify-center px-4">
           <div className="w-full max-w-xl bg-[#fcf8ee]/95 backdrop-blur-sm rounded-2xl border-2 border-stone-400/40 shadow-xl p-6 sm:p-8 flex flex-col gap-5">
@@ -488,11 +495,7 @@ function App() {
             <button
               type="button"
               onClick={() => startSession('scheduled')}
-              className={`w-full flex items-center justify-between p-4 rounded-xl border-2 text-left transition cursor-pointer shadow-sm hover:scale-[1.01] ${
-                activeDeck === 'es'
-                  ? 'bg-red-950/5 border-[#8b1e24]/40 hover:border-[#8b1e24]'
-                  : 'bg-emerald-950/5 border-[#1b6b3a]/40 hover:border-[#1b6b3a]'
-              }`}
+              className={`w-full flex items-center justify-between p-4 rounded-xl border-2 text-left transition cursor-pointer shadow-sm hover:scale-[1.01] ${currentDeckMeta.accentCardTint} ${currentDeckMeta.accentHoverBorder}`}
             >
               <div>
                 <span className="text-base sm:text-lg font-bold text-stone-900 block">
@@ -504,11 +507,7 @@ function App() {
               </div>
               <span
                 className={`px-3 py-1.5 rounded-full text-xs font-bold text-white shrink-0 ${
-                  duePoems.length === 0
-                    ? 'bg-stone-500'
-                    : activeDeck === 'es'
-                    ? 'bg-[#8b1e24]'
-                    : 'bg-[#1b6b3a]'
+                  duePoems.length === 0 ? 'bg-stone-500' : currentDeckMeta.accentBg
                 }`}
               >
                 {duePoems.length} hoy
@@ -570,6 +569,7 @@ function App() {
         </section>
       ) : currentPoem ? (
         <StudyFlashcard
+          key={currentPoem.id}
           poem={currentPoem}
           currentRating={srsMap[currentPoem.id]?.box}
           intervalLabels={getPreviewLabels(

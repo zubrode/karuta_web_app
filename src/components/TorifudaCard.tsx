@@ -81,6 +81,7 @@ export function TorifudaCard({
   isOpponent = false,
 }: TorifudaCardProps) {
   const isJapanese = poem.deck === 'jp';
+  const isRef = poem.deck === 'ref';
 
   const sizeClasses =
     size === 'study'
@@ -93,10 +94,26 @@ export function TorifudaCard({
     size === 'board'
       ? isJapanese
         ? 'karuta-frame-jp-board'
+        : isRef
+        ? 'karuta-frame-ref-board'
         : 'karuta-frame-es-board'
       : isJapanese
       ? 'karuta-frame-jp'
+      : isRef
+      ? 'karuta-frame-ref'
       : 'karuta-frame-es';
+
+  const dividerClass = isJapanese
+    ? 'border-emerald-900/20'
+    : isRef
+    ? 'border-[#b5892e]/30'
+    : 'border-red-900/20';
+
+  const kimarijiBadgeClass = isJapanese
+    ? 'bg-emerald-900/10 text-emerald-950'
+    : isRef
+    ? 'bg-amber-900/10 text-[#6e5013]'
+    : 'bg-red-900/10 text-red-950';
 
   const jpColumns = isJapanese
     ? splitIntoKarutaColumns(poem.shimoNoKu.kana, poem.shimoNoKu.lines)
@@ -131,18 +148,8 @@ export function TorifudaCard({
         }`}
       >
         {showKimariji && size !== 'board' && (
-          <div
-            className={`flex justify-center border-b pb-1 mb-1 ${
-              isJapanese ? 'border-emerald-900/20' : 'border-red-900/20'
-            }`}
-          >
-            <span
-              className={`text-xs font-semibold px-2.5 py-0.5 rounded ${
-                isJapanese
-                  ? 'bg-emerald-900/10 text-emerald-950'
-                  : 'bg-red-900/10 text-red-950'
-              }`}
-            >
+          <div className={`flex justify-center border-b pb-1 mb-1 ${dividerClass}`}>
+            <span className={`text-xs font-semibold px-2.5 py-0.5 rounded ${kimarijiBadgeClass}`}>
               Kimariji:{' '}
               <strong className={isJapanese ? 'font-jp text-sm' : 'font-es text-sm'}>
                 {isJapanese ? poem.kimariji.text : poem.kimariji.display}
@@ -208,11 +215,7 @@ export function TorifudaCard({
         </div>
 
         {size !== 'board' && (
-          <div
-            className={`border-t pt-1.5 mt-1 text-center flex flex-col gap-0.5 ${
-              isJapanese ? 'border-emerald-900/20' : 'border-red-900/20'
-            }`}
-          >
+          <div className={`border-t pt-1.5 mt-1 text-center flex flex-col gap-0.5 ${dividerClass}`}>
             {isJapanese && showRomaji && poem.shimoNoKu.romaji && (
               <p className="text-[11px] font-medium text-emerald-950/80 leading-tight">
                 {poem.shimoNoKu.romaji}

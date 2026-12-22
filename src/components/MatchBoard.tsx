@@ -75,6 +75,7 @@ const COLS_PER_ROW = 16;
 const TOTAL_SLOTS = ROWS_COUNT * COLS_PER_ROW;
 const MAX_REARRANGES = 5;
 const FLASH_DURATION_MS = 2000;
+const getRandom = () => Math.random();
 
 type MatchPhase =
   | 'setup'
@@ -190,6 +191,35 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
   const phaseRef = useRef<MatchPhase>('setup');
 
   const isJapanese = deck === 'jp';
+  const isRef = deck === 'ref';
+
+  const deckTheme = isJapanese
+    ? {
+        btn: 'bg-[#1b6b3a] hover:bg-[#14522c]',
+        btnSolid: 'bg-[#1b6b3a]',
+        rankSelected: 'border-[#1b6b3a] bg-[#1b6b3a] text-white shadow-md scale-[1.03]',
+        kimarijiText: 'font-jp text-emerald-950',
+        frame: 'karuta-frame-jp',
+        divider: 'border-emerald-900/20',
+      }
+    : isRef
+    ? {
+        btn: 'bg-[#b5892e] hover:bg-[#967022]',
+        btnSolid: 'bg-[#b5892e]',
+        rankSelected: 'border-[#b5892e] bg-[#b5892e] text-white shadow-md scale-[1.03]',
+        kimarijiText: 'font-es text-[#8a651a]',
+        frame: 'karuta-frame-ref',
+        divider: 'border-[#b5892e]/30',
+      }
+    : {
+        btn: 'bg-[#8b1e24] hover:bg-[#6e161b]',
+        btnSolid: 'bg-[#8b1e24]',
+        rankSelected: 'border-[#8b1e24] bg-[#8b1e24] text-white shadow-md scale-[1.03]',
+        kimarijiText: 'font-es text-red-950',
+        frame: 'karuta-frame-es',
+        divider: 'border-red-900/20',
+      };
+
   const currentBotConfig = BOT_RANKS.find((b) => b.rank === botRank) ?? BOT_RANKS[2];
 
   const activePlayerCards = playerSlots.filter((c): c is Poem => c !== null);
@@ -244,16 +274,6 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
       stopAudio();
     };
   }, [clearTimers, stopAudio]);
-
-  useEffect(() => {
-    clearTimers();
-    stopAudio();
-    setFlipOpponentField(false);
-    setHoveredPreview(null);
-    setTakenCardModal(null);
-    setIsModalFlipped(false);
-    setPhase('setup');
-  }, [deck, clearTimers, stopAudio]);
 
   const showBanner = (
     text: string,
@@ -532,8 +552,22 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
   const handleSkipAudio = () => {
     if (!isPlayingAudioRef.current || phaseRef.current !== 'playing') return;
 
-    clearTimers();
+    const activePoem = readingDeck[readingIndex];
+    const isInPlay = activePoem
+      ? activePlayerCards.some((c) => c.id === activePoem.id) ||
+        activeBotCards.some((c) => c.id === activePoem.id)
+      : false;
+
     stopAudio();
+
+    if (isInPlay) {
+      // No cancelamos el temporizador del bot ni resolvemos la ronda:
+      // solo cortamos el audio y seguimos esperando a que alguien coja la carta.
+      showBanner('¡La carta está en el tablero! Cógela antes de que se la lleve el rival', 'warn');
+      return;
+    }
+
+    clearTimers();
 
     if (rearrangeRequestedRef.current) {
       setRoundResolved(true);
@@ -544,7 +578,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
 
     setRoundResolved(true);
     roundResolvedRef.current = true;
-    showBanner('Recitado saltado • Pulsa "Listo, siguiente lectura"', 'neutral');
+    showBanner('Recitado saltado (Carta muerta) • Pulsa "Listo, siguiente lectura"', 'neutral');
   };
 
   const checkVictory = (
@@ -585,7 +619,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     }
 
     const chosenIdx =
-      filledIndices[Math.floor(Math.random() * filledIndices.length)];
+      filledIndices[Math.floor(getRandom() * filledIndices.length)];
     const sentCard = slots[chosenIdx];
     const nextBotSlots = [...slots];
     nextBotSlots[chosenIdx] = null;
@@ -645,19 +679,23 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
       }
 
       setRoundResolved((alreadyResolved) => {
-        if (!alreadyResolved) {
-          const isInPlay =
-            pCards.some((c) => c.id === activePoem.id) ||
-            bCards.some((c) => c.id === activePoem.id);
+        if (alreadyResolved) return true;
 
-          if (!isInPlay) {
-            showBanner('Carta muerta (Karafuda) — Pulsa "Listo, siguiente lectura"', 'neutral');
-          } else {
-            showBanner('Lectura terminada — Pulsa "Listo, siguiente lectura"', 'warn');
-          }
+        const isInPlay =
+          pCards.some((c) => c.id === activePoem.id) ||
+          bCards.some((c) => c.id === activePoem.id);
+
+        if (!isInPlay) {
+          showBanner('Carta muerta (Karafuda) — Pulsa "Listo, siguiente lectura"', 'neutral');
+          roundResolvedRef.current = true;
+          return true;
         }
-        roundResolvedRef.current = true;
-        return true;
+
+        // Si la carta SÍ está en el tablero, no resolvemos la ronda todavía:
+        // seguimos esperando a que la cojas tú o el rival.
+        showBanner('¡La carta está en el tablero! Cógela antes de que se la lleve el rival', 'warn');
+        roundResolvedRef.current = false;
+        return false;
       });
     };
 
@@ -675,7 +713,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
 
     if (inBotField || inPlayerField) {
       const kLen = Math.max(1, activePoem.kimariji.length || 2);
-      const jitter = 0.88 + Math.random() * 0.24;
+      const jitter = 0.88 + getRandom() * 0.24;
       let reactionMs =
         (currentBotConfig.baseReactionMs + kLen * currentBotConfig.perKimarijiUnitMs) *
         jitter;
@@ -687,7 +725,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
       botTimerRef.current = window.setTimeout(() => {
         handleBotTakesCard(activePoem, currentPSlots, currentBSlots);
       }, Math.round(reactionMs));
-    } else if (Math.random() < currentBotConfig.deadCardErrorRate) {
+    } else if (getRandom() < currentBotConfig.deadCardErrorRate) {
       const fakeTime = currentBotConfig.baseReactionMs + 900;
       botTimerRef.current = window.setTimeout(() => {
         if (roundResolvedRef.current) return;
@@ -1099,12 +1137,46 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     setIsOverDropZone(false);
   };
 
+const pickSideWeightedBotEmptySlot = (slots: (Poem | null)[]): number => {
+    const emptyIndices = slots
+      .map((c, i) => (c === null ? i : -1))
+      .filter((i) => i !== -1);
+
+    if (emptyIndices.length === 0) return -1;
+
+    const weighted = emptyIndices.map((idx) => {
+      const row = Math.floor(idx / COLS_PER_ROW);
+      const col = idx % COLS_PER_ROW;
+
+      // Distancia al lateral más cercano: 0 en los extremos (col 0 o 15), 7 en el centro
+      const distFromEdge = Math.min(col, COLS_PER_ROW - 1 - col);
+
+      // Peso alto en los bordes (ej. 8^2 = 64 en col 0/15 frente a 1^2 = 1 en col 7/8)
+      const edgeScore = Math.pow(COLS_PER_ROW / 2 - distFromEdge, 2);
+
+      // Ligera preferencia por sus filas delanteras/laterales (en el bot son 0 y 1)
+      const rowBonus = row === 0 ? 1.25 : row === 1 ? 1.05 : 0.85;
+
+      return { idx, weight: edgeScore * rowBonus };
+    });
+
+    const totalWeight = weighted.reduce((acc, item) => acc + item.weight, 0);
+    let r = getRandom() * totalWeight;
+
+    for (const item of weighted) {
+      r -= item.weight;
+      if (r <= 0) return item.idx;
+    }
+
+    return weighted[weighted.length - 1].idx;
+  };
+
   const completeSendCard = (fromSlotIdx: number, sentPoem: Poem) => {
     stopAudio();
     const nextPSlots = [...playerSlots];
     nextPSlots[fromSlotIdx] = null;
 
-    const emptyBotIdx = botSlots.findIndex((c) => c === null);
+    const emptyBotIdx = pickSideWeightedBotEmptySlot(botSlots);
     const nextBSlots = [...botSlots];
     if (emptyBotIdx !== -1) {
       nextBSlots[emptyBotIdx] = sentPoem;
@@ -1334,6 +1406,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     if (!takenCardModal) return null;
     const { poem, taker, title, onContinue } = takenCardModal;
     const isJP = poem.deck === 'jp';
+    const isRefPoem = poem.deck === 'ref';
 
     return (
       <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-[2px] flex items-center justify-center p-4">
@@ -1377,17 +1450,13 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
                   />
                 ) : (
                   <div
-                    className={`w-72 h-[23.5rem] sm:w-80 sm:h-[26rem] rounded-[3px] bg-washi text-stone-900 p-4 flex flex-col justify-between shadow-md ${
-                      isJP ? 'karuta-frame-jp' : 'karuta-frame-es'
-                    }`}
+                    className={`w-72 h-[23.5rem] sm:w-80 sm:h-[26rem] rounded-[3px] bg-washi text-stone-900 p-4 flex flex-col justify-between shadow-md ${deckTheme.frame}`}
                   >
                     <div
-                      className={`text-center border-b pb-1.5 ${
-                        isJP ? 'border-emerald-900/20' : 'border-red-900/20'
-                      }`}
+                      className={`text-center border-b pb-1.5 ${deckTheme.divider}`}
                     >
                       <span className="text-[11px] font-bold uppercase tracking-wider text-stone-600">
-                        Verso superior (Kami-no-ku)
+                        {isRefPoem ? 'Primera mitad' : 'Verso superior (Kami-no-ku)'}
                       </span>
                     </div>
 
@@ -1412,11 +1481,11 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
                     </div>
 
                     <div
-                      className={`text-center border-t pt-1.5 text-[11px] italic text-stone-600 ${
-                        isJP ? 'border-emerald-900/20' : 'border-red-900/20'
-                      }`}
+                      className={`text-center border-t pt-1.5 text-[11px] italic text-stone-600 ${deckTheme.divider}`}
                     >
-                      Pulsa la carta para volver al verso inferior
+                      {isRefPoem
+                        ? 'Pulsa la carta para volver a la segunda mitad'
+                        : 'Pulsa la carta para volver al verso inferior'}
                     </div>
                   </div>
                 )}
@@ -1428,7 +1497,11 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
                 className="px-3.5 py-1.5 rounded-lg bg-stone-200 hover:bg-stone-300 text-stone-800 text-xs font-bold cursor-pointer transition"
               >
                 {isModalFlipped
-                  ? '↺ Ver verso inferior (Shimo-no-ku)'
+                  ? isRefPoem
+                    ? '↺ Ver segunda mitad'
+                    : '↺ Ver verso inferior (Shimo-no-ku)'
+                  : isRefPoem
+                  ? '↻ Girar y ver primera mitad'
                   : '↻ Girar y ver verso superior (Kami-no-ku)'}
               </button>
             </div>
@@ -1437,13 +1510,13 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
             <div className="flex-1 flex flex-col gap-3 w-full">
               <div className="bg-stone-200/60 rounded-xl p-3.5 border border-stone-300/70">
                 <span className="block text-[11px] font-bold uppercase tracking-wider text-stone-500">
-                  Autor y obra
+                  {isRefPoem ? 'Origen' : 'Autor y obra'}
                 </span>
                 <p className="font-es text-lg font-bold text-stone-900 mt-0.5">
                   {poem.author.name}
                   {poem.author.nativeName ? ` (${poem.author.nativeName})` : ''}
                 </p>
-                {poem.author.work && (
+                {!isRefPoem && poem.author.work && (
                   <p className="text-sm italic text-stone-700 mt-0.5">
                     «{poem.author.work}»
                   </p>
@@ -1454,11 +1527,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
                 <span className="block text-[11px] font-bold uppercase tracking-wider text-stone-500">
                   Kimariji (sílaba / comienzo clave)
                 </span>
-                <p
-                  className={`text-base font-bold mt-0.5 ${
-                    isJP ? 'font-jp text-emerald-950' : 'font-es text-red-950'
-                  }`}
-                >
+                <p className={`text-base font-bold mt-0.5 ${deckTheme.kimarijiText}`}>
                   {isJP ? poem.kimariji.text : poem.kimariji.display}
                 </p>
               </div>
@@ -1466,7 +1535,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
               {poem.notes && (
                 <div className="bg-amber-50/90 rounded-xl p-3.5 border border-amber-200/90">
                   <span className="block text-[11px] font-bold uppercase tracking-wider text-amber-900">
-                    Contexto
+                    {isRefPoem ? 'Significado' : 'Contexto'}
                   </span>
                   <p className="text-sm text-stone-800 leading-relaxed mt-1">
                     {poem.notes}
@@ -1481,11 +1550,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
                   setIsModalFlipped(false);
                   onContinue();
                 }}
-                className={`mt-auto w-full py-3 rounded-xl text-white font-bold text-base shadow-lg cursor-pointer transition active:scale-95 ${
-                  isJP
-                    ? 'bg-[#1b6b3a] hover:bg-[#14522c]'
-                    : 'bg-[#8b1e24] hover:bg-[#6e161b]'
-                }`}
+                className={`mt-auto w-full py-3 rounded-xl text-white font-bold text-base shadow-lg cursor-pointer transition active:scale-95 ${deckTheme.btn}`}
               >
                 Continuar →
               </button>
@@ -1524,9 +1589,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
                     onClick={() => setBotRank(cfg.rank)}
                     className={`py-2.5 px-1 rounded-xl border-2 flex flex-col items-center justify-center transition cursor-pointer ${
                       selected
-                        ? isJapanese
-                          ? 'border-[#1b6b3a] bg-[#1b6b3a] text-white shadow-md scale-[1.03]'
-                          : 'border-[#8b1e24] bg-[#8b1e24] text-white shadow-md scale-[1.03]'
+                        ? deckTheme.rankSelected
                         : 'border-stone-300 bg-white/80 text-stone-800 hover:border-stone-400'
                     }`}
                   >
@@ -1569,11 +1632,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
           <button
             type="button"
             onClick={startDraftPhase}
-            className={`w-full py-3.5 rounded-xl text-white font-bold text-base shadow-lg transition cursor-pointer active:scale-95 mt-1 ${
-              isJapanese
-                ? 'bg-[#1b6b3a] hover:bg-[#14522c]'
-                : 'bg-[#8b1e24] hover:bg-[#6e161b]'
-            }`}
+            className={`w-full py-3.5 rounded-xl text-white font-bold text-base shadow-lg transition cursor-pointer active:scale-95 mt-1 ${deckTheme.btn}`}
           >
             Preparar Tatami 3×16 y Elegir Cartas →
           </button>
@@ -1861,9 +1920,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
             <button
               type="button"
               onClick={startDraftPhase}
-              className={`px-3.5 py-1.5 rounded-lg text-white text-xs font-bold cursor-pointer ${
-                isJapanese ? 'bg-[#1b6b3a]' : 'bg-[#8b1e24]'
-              }`}
+              className={`px-3.5 py-1.5 rounded-lg text-white text-xs font-bold cursor-pointer ${deckTheme.btnSolid}`}
             >
               Revancha
             </button>

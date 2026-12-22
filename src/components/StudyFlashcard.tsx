@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
 import type { Poem } from '../types/karuta';
 import { TorifudaCard } from './TorifudaCard';
 
@@ -71,6 +71,40 @@ export function StudyFlashcard({
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   const isJapanese = poem.deck === 'jp';
+  const isRef = poem.deck === 'ref';
+
+  const theme = isJapanese
+    ? {
+        frame: 'karuta-frame-jp',
+        border: 'border-emerald-900/35',
+        divider: 'border-emerald-900/20',
+        badge: 'bg-emerald-900/10 text-emerald-950',
+        label: 'text-emerald-900/80',
+        hint: 'text-emerald-900',
+        button: 'bg-[#1b6b3a] hover:bg-[#14522c]',
+        notesTitle: 'Traducción y sentido',
+      }
+    : isRef
+    ? {
+        frame: 'karuta-frame-ref',
+        border: 'border-[#b5892e]/50',
+        divider: 'border-[#b5892e]/30',
+        badge: 'bg-amber-900/10 text-[#6e5013]',
+        label: 'text-[#8a651a]',
+        hint: 'text-[#8a651a]',
+        button: 'bg-[#b5892e] hover:bg-[#967022]',
+        notesTitle: 'Significado popular',
+      }
+    : {
+        frame: 'karuta-frame-es',
+        border: 'border-red-900/35',
+        divider: 'border-red-900/20',
+        badge: 'bg-red-900/10 text-red-950',
+        label: 'text-red-900/80',
+        hint: 'text-red-900',
+        button: 'bg-[#8b1e24] hover:bg-[#6e161b]',
+        notesTitle: 'Contexto literario',
+      };
 
   const jpKamiKanaLines = isJapanese
     ? poem.kamiNoKu.kana
@@ -78,7 +112,7 @@ export function StudyFlashcard({
       : poem.kamiNoKu.lines
     : [];
 
-  const stopAudio = (e?: React.MouseEvent | React.PointerEvent) => {
+  const stopAudio = useCallback((e?: React.MouseEvent | React.PointerEvent) => {
     e?.stopPropagation();
     if (audioRef.current) {
       audioRef.current.pause();
@@ -86,9 +120,9 @@ export function StudyFlashcard({
       audioRef.current = null;
     }
     setIsPlaying(false);
-  };
+  }, []);
 
-  const playAudio = (e?: React.MouseEvent | React.PointerEvent) => {
+  const playAudio = useCallback((e?: React.MouseEvent | React.PointerEvent) => {
     e?.stopPropagation();
     stopAudio();
 
@@ -99,7 +133,7 @@ export function StudyFlashcard({
     audio.onended = () => setIsPlaying(false);
     audio.onerror = () => setIsPlaying(false);
     audio.play().catch(() => setIsPlaying(false));
-  };
+  }, [poem.audio.src, stopAudio]);
 
   const skipToSecondReading = (e?: React.MouseEvent | React.PointerEvent) => {
     e?.stopPropagation();
@@ -118,7 +152,7 @@ export function StudyFlashcard({
     }
   };
 
-  // Detener el audio al desmontar el componente (por ejemplo, al pulsar "← Modos")
+  // Detener el audio al desmontar el componente (por ejemplo, al cambiar de carta o pulsar "← Modos")
   useEffect(() => {
     return () => {
       if (audioRef.current) {
@@ -128,14 +162,6 @@ export function StudyFlashcard({
       }
     };
   }, []);
-
-  useEffect(() => {
-    setIsFlipped(false);
-    setDragOffset({ x: 0, y: 0 });
-    setIsDragging(false);
-    setHoveredDrawer(null);
-    stopAudio();
-  }, [poem.id]);
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -158,7 +184,7 @@ export function StudyFlashcard({
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isFlipped, isPlaying, showDrawers, poem.id, onRate, onNext]);
+  }, [isFlipped, isPlaying, showDrawers, poem.id, onRate, onNext, playAudio, stopAudio]);
 
   const detectHoveredDrawer = (clientX: number, clientY: number): AnkiRating | null => {
     for (const drawer of DRAWERS) {
@@ -232,21 +258,17 @@ export function StudyFlashcard({
       {/* ZONA CENTRAL: RECUADRO CONTEXTO/TRADUCCIÓN (IZQUIERDA) + CARTA CENTRADA */}
       <div className="flex-1 flex items-center justify-center w-full max-w-6xl mx-auto px-4 min-h-0">
         <div className="w-full grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] items-center gap-4 lg:gap-8">
-          {/* Columna izquierda: Traducción (JP) o Contexto (ES) visible SOLO tras girar */}
+          {/* Columna izquierda: Traducción (JP), Significado (REF) o Contexto (ES) visible SOLO tras girar */}
           <div className="flex justify-center md:justify-end order-2 md:order-1">
             {isFlipped && poem.notes && (
               <aside
-                className={`w-full max-w-sm bg-[#fcf8ee]/95 backdrop-blur-sm border-2 rounded-xl p-4 sm:p-5 shadow-lg text-stone-800 ${
-                  isJapanese ? 'border-emerald-900/35' : 'border-red-900/35'
-                }`}
+                className={`w-full max-w-sm bg-[#fcf8ee]/95 backdrop-blur-sm border-2 rounded-xl p-4 sm:p-5 shadow-lg text-stone-800 ${theme.border}`}
               >
                 <div className="flex items-center justify-between gap-2 mb-1.5">
                   <span
-                    className={`block text-[11px] font-bold uppercase tracking-widest ${
-                      isJapanese ? 'text-emerald-900/80' : 'text-red-900/80'
-                    }`}
+                    className={`block text-[11px] font-bold uppercase tracking-widest ${theme.label}`}
                   >
-                    {isJapanese ? 'Traducción y sentido' : 'Contexto literario'}
+                    {theme.notesTitle}
                   </span>
 
                   <div className="flex items-center gap-1">
@@ -255,11 +277,7 @@ export function StudyFlashcard({
                         type="button"
                         onClick={playAudio}
                         title="Repetir audio (tecla R)"
-                        className={`px-2 py-0.5 rounded-full text-[11px] font-semibold text-white cursor-pointer transition ${
-                          isJapanese
-                            ? 'bg-[#1b6b3a] hover:bg-[#14522c]'
-                            : 'bg-[#8b1e24] hover:bg-[#6e161b]'
-                        }`}
+                        className={`px-2 py-0.5 rounded-full text-[11px] font-semibold text-white cursor-pointer transition ${theme.button}`}
                       >
                         ▶ Repetir
                       </button>
@@ -291,7 +309,7 @@ export function StudyFlashcard({
                 <p className="font-es text-lg sm:text-xl leading-relaxed text-stone-900">
                   {poem.notes}
                 </p>
-                {poem.author.work && (
+                {!isRef && poem.author.work && (
                   <p className="mt-2 text-xs font-semibold text-red-950/80">
                     Obra: {poem.author.work}
                   </p>
@@ -324,24 +342,16 @@ export function StudyFlashcard({
               >
                 {/* CARA FRONTAL: YOMIFUDA */}
                 <div
-                  className={`backface-hidden absolute inset-0 rounded-[3px] bg-washi flex flex-col justify-between overflow-hidden ${
-                    isJapanese ? 'karuta-frame-jp' : 'karuta-frame-es'
-                  }`}
+                  className={`backface-hidden absolute inset-0 rounded-[3px] bg-washi flex flex-col justify-between overflow-hidden ${theme.frame}`}
                 >
                   <div className="p-3.5 pb-1 flex flex-col flex-1 justify-between overflow-hidden">
                     <div
-                      className={`flex items-center justify-between gap-1.5 border-b pb-2 ${
-                        isJapanese ? 'border-emerald-900/20' : 'border-red-900/20'
-                      }`}
+                      className={`flex items-center justify-between gap-1.5 border-b pb-2 ${theme.divider}`}
                     >
                       <span
-                        className={`text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded truncate ${
-                          isJapanese
-                            ? 'bg-emerald-900/10 text-emerald-950'
-                            : 'bg-red-900/10 text-red-950'
-                        }`}
+                        className={`text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded truncate ${theme.badge}`}
                       >
-                        #{String(poem.number).padStart(3, '0')} • Kami-no-ku
+                        #{String(poem.number).padStart(3, '0')} • {isRef ? 'Inicio' : 'Kami-no-ku'}
                       </span>
 
                       <div className="flex items-center gap-1 shrink-0">
@@ -349,11 +359,7 @@ export function StudyFlashcard({
                           <button
                             type="button"
                             onClick={playAudio}
-                            className={`px-3 py-1 rounded-full text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer ${
-                              isJapanese
-                                ? 'bg-[#1b6b3a] text-white hover:bg-[#14522c]'
-                                : 'bg-[#8b1e24] text-white hover:bg-[#6e161b]'
-                            }`}
+                            className={`px-3 py-1 rounded-full text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer text-white ${theme.button}`}
                           >
                             <span>▶ Audio</span>
                           </button>
@@ -409,20 +415,14 @@ export function StudyFlashcard({
                     </div>
 
                     <div
-                      className={`border-t pt-1.5 text-center flex flex-col gap-0.5 ${
-                        isJapanese ? 'border-emerald-900/20' : 'border-red-900/20'
-                      }`}
+                      className={`border-t pt-1.5 text-center flex flex-col gap-0.5 ${theme.divider}`}
                     >
                       {isJapanese && poem.kamiNoKu.romaji && (
                         <p className="text-[11px] font-medium text-stone-600 leading-tight">
                           {poem.kamiNoKu.romaji}
                         </p>
                       )}
-                      <span
-                        className={`text-xs font-semibold ${
-                          isJapanese ? 'text-emerald-900' : 'text-red-900'
-                        }`}
-                      >
+                      <span className={`text-xs font-semibold ${theme.hint}`}>
                         Toca la carta para revelar la Torifuda ↻
                       </span>
                     </div>
@@ -432,6 +432,11 @@ export function StudyFlashcard({
                     <div className="w-full shrink-0">
                       <div className="h-2.5 bg-[#7a9a3b] border-t border-[#1b6b3a]/40" />
                       <div className="h-2.5 bg-[#d98a2b]" />
+                    </div>
+                  ) : isRef ? (
+                    <div className="w-full shrink-0">
+                      <div className="h-2 bg-[#8a651a]" />
+                      <div className="h-2 bg-[#b5892e]" />
                     </div>
                   ) : (
                     <div className="w-full shrink-0">
@@ -514,11 +519,7 @@ export function StudyFlashcard({
             <button
               type="button"
               onClick={onNext}
-              className={`w-full py-3.5 px-6 rounded-xl text-white font-bold text-base shadow-lg transition cursor-pointer active:scale-95 ${
-                isJapanese
-                  ? 'bg-[#1b6b3a] hover:bg-[#14522c]'
-                  : 'bg-[#8b1e24] hover:bg-[#6e161b]'
-              }`}
+              className={`w-full py-3.5 px-6 rounded-xl text-white font-bold text-base shadow-lg transition cursor-pointer active:scale-95 ${theme.button}`}
             >
               Siguiente carta →
             </button>

@@ -1,0 +1,2902 @@
+[
+  {
+    "id": "ref-001",
+    "deck": "ref",
+    "number": 1,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "a caballo",
+      "display": "A caballo",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A caballo regalado,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no le mires el diente."
+      ]
+    },
+    "notes": "No conviene criticar ni buscar defectos a aquello que se recibe gratis o como un regalo.",
+    "audio": {
+      "src": "/audio/ref/ref-001.mp3",
+      "durationMs": 3456
+    }
+  },
+  {
+    "id": "ref-002",
+    "deck": "ref",
+    "number": 2,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "a falta",
+      "display": "A falta",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A falta de pan,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "buenas son tortas."
+      ]
+    },
+    "notes": "Cuando no tenemos lo ideal o lo que más deseamos, hay que conformarse con lo que hay disponible.",
+    "audio": {
+      "src": "/audio/ref/ref-002.mp3",
+      "durationMs": 3312
+    }
+  },
+  {
+    "id": "ref-003",
+    "deck": "ref",
+    "number": 3,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "a quien madruga",
+      "display": "A quien madruga",
+      "length": 15
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A quien madruga,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "Dios le ayuda."
+      ]
+    },
+    "notes": "Elogio del esfuerzo temprano y la diligencia para sacar adelante las tareas.",
+    "audio": {
+      "src": "/audio/ref/ref-003.mp3",
+      "durationMs": 3096
+    }
+  },
+  {
+    "id": "ref-004",
+    "deck": "ref",
+    "number": 4,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "al mal",
+      "display": "Al mal",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Al mal tiempo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "buena cara."
+      ]
+    },
+    "notes": "Invita a afrontar las adversidades y los malos momentos con entereza y optimismo.",
+    "audio": {
+      "src": "/audio/ref/ref-004.mp3",
+      "durationMs": 2592
+    }
+  },
+  {
+    "id": "ref-005",
+    "deck": "ref",
+    "number": 5,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "a palabras",
+      "display": "A palabras",
+      "length": 10
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A palabras necias,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "oídos sordos."
+      ]
+    },
+    "notes": "Lo mejor ante comentarios tontos, críticas malintencionadas o provocaciones es ignorarlos.",
+    "audio": {
+      "src": "/audio/ref/ref-005.mp3",
+      "durationMs": 3168
+    }
+  },
+  {
+    "id": "ref-006",
+    "deck": "ref",
+    "number": 6,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "aunque",
+      "display": "Aunque",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Aunque la mona se vista de seda,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "mona se queda."
+      ]
+    },
+    "notes": "Por mucho que alguien mejore su apariencia externa, su esencia no cambia.",
+    "audio": {
+      "src": "/audio/ref/ref-006.mp3",
+      "durationMs": 3624
+    }
+  },
+  {
+    "id": "ref-007",
+    "deck": "ref",
+    "number": 7,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "barriga",
+      "display": "Barriga",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Barriga llena,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "corazón contento."
+      ]
+    },
+    "notes": "Después de una buena comida, el ánimo mejora y todo se ve con mejores ojos.",
+    "audio": {
+      "src": "/audio/ref/ref-007.mp3",
+      "durationMs": 3144
+    }
+  },
+  {
+    "id": "ref-008",
+    "deck": "ref",
+    "number": 8,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "a perro",
+      "display": "A perro",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A perro flaco,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "todo son pulgas."
+      ]
+    },
+    "notes": "Al que ya está en mala situación o tiene mala suerte suelen acumularsele todos los problemas a la vez.",
+    "audio": {
+      "src": "/audio/ref/ref-008.mp3",
+      "durationMs": 3336
+    }
+  },
+  {
+    "id": "ref-009",
+    "deck": "ref",
+    "number": 9,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "cria",
+      "display": "Cría",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cría cuervos,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y te sacarán los ojos."
+      ]
+    },
+    "notes": "Advierte sobre el riesgo de ayudar o criar a alguien desagradecido que acabará volviéndose en tu contra.",
+    "audio": {
+      "src": "/audio/ref/ref-009.mp3",
+      "durationMs": 3024
+    }
+  },
+  {
+    "id": "ref-010",
+    "deck": "ref",
+    "number": 10,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "cuando el rio",
+      "display": "Cuando el río",
+      "length": 13
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cuando el río suena,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "agua lleva."
+      ]
+    },
+    "notes": "Si hay rumores insistentes sobre algo, suele haber al menos una parte de verdad.",
+    "audio": {
+      "src": "/audio/ref/ref-010.mp3",
+      "durationMs": 2928
+    }
+  },
+  {
+    "id": "ref-011",
+    "deck": "ref",
+    "number": 11,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "de tal",
+      "display": "De tal",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "De tal palo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "tal astilla."
+      ]
+    },
+    "notes": "Los hijos suelen heredar el carácter, las costumbres o la forma de ser de sus padres.",
+    "audio": {
+      "src": "/audio/ref/ref-011.mp3",
+      "durationMs": 3168
+    }
+  },
+  {
+    "id": "ref-012",
+    "deck": "ref",
+    "number": 12,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "dime",
+      "display": "Dime",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Dime con quién andas,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y te diré quién eres."
+      ]
+    },
+    "notes": "Las compañías y amistades que elegimos dicen mucho de nuestra propia personalidad.",
+    "audio": {
+      "src": "/audio/ref/ref-012.mp3",
+      "durationMs": 3672
+    }
+  },
+  {
+    "id": "ref-013",
+    "deck": "ref",
+    "number": 13,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "dios",
+      "display": "Dios",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Dios los cría,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y ellos se juntan."
+      ]
+    },
+    "notes": "Se usa con humor o sorna cuando dos personas con los mismos defectos o manías acaban haciéndose inseparables.",
+    "audio": {
+      "src": "/audio/ref/ref-013.mp3",
+      "durationMs": 3240
+    }
+  },
+  {
+    "id": "ref-014",
+    "deck": "ref",
+    "number": 14,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "en boca",
+      "display": "En boca",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En boca cerrada,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no entran moscas."
+      ]
+    },
+    "notes": "A veces es más prudente callar que hablar de más y meterse en problemas.",
+    "audio": {
+      "src": "/audio/ref/ref-014.mp3",
+      "durationMs": 3984
+    }
+  },
+  {
+    "id": "ref-015",
+    "deck": "ref",
+    "number": 15,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "en casa",
+      "display": "En casa",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En casa del herrero,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "cuchillo de palo."
+      ]
+    },
+    "notes": "Ironiza sobre cómo a menudo se carece de algo justo en el lugar donde debería sobrar.",
+    "audio": {
+      "src": "/audio/ref/ref-015.mp3",
+      "durationMs": 3096
+    }
+  },
+  {
+    "id": "ref-016",
+    "deck": "ref",
+    "number": 16,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "el habito",
+      "display": "El hábito",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El hábito,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no hace al monje."
+      ]
+    },
+    "notes": "La ropa o la apariencia externa no garantizan la virtud, el talento ni la autenticidad de alguien.",
+    "audio": {
+      "src": "/audio/ref/ref-016.mp3",
+      "durationMs": 2640
+    }
+  },
+  {
+    "id": "ref-017",
+    "deck": "ref",
+    "number": 17,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "el que mucho",
+      "display": "El que mucho",
+      "length": 12
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El que mucho abarca,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "poco aprieta."
+      ]
+    },
+    "notes": "Quien intenta hacer demasiadas cosas a la vez suele terminar haciéndolas mal o a medias.",
+    "audio": {
+      "src": "/audio/ref/ref-017.mp3",
+      "durationMs": 2928
+    }
+  },
+  {
+    "id": "ref-018",
+    "deck": "ref",
+    "number": 18,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "mas vale pajaro",
+      "display": "Más vale pájaro",
+      "length": 15
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Más vale pájaro en mano,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que ciento volando."
+      ]
+    },
+    "notes": "Es más sensato asegurar lo que ya se tiene que arriesgarlo por algo incierto.",
+    "audio": {
+      "src": "/audio/ref/ref-018.mp3",
+      "durationMs": 4800
+    }
+  },
+  {
+    "id": "ref-019",
+    "deck": "ref",
+    "number": 19,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "mas vale prevenir",
+      "display": "Más vale prevenir",
+      "length": 17
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Más vale prevenir,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que curar."
+      ]
+    },
+    "notes": "Siempre sale más a cuenta tomar precauciones a tiempo que arreglar el problema después.",
+    "audio": {
+      "src": "/audio/ref/ref-019.mp3",
+      "durationMs": 2952
+    }
+  },
+  {
+    "id": "ref-020",
+    "deck": "ref",
+    "number": 20,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "camaron",
+      "display": "Camarón",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Camarón que se duerme,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "se lo lleva la corriente."
+      ]
+    },
+    "notes": "Si te descuidas o te relajas demasiado, pierdes la oportunidad o te superan los acontecimientos.",
+    "audio": {
+      "src": "/audio/ref/ref-020.mp3",
+      "durationMs": 3624
+    }
+  },
+  {
+    "id": "ref-021",
+    "deck": "ref",
+    "number": 21,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "no hay mal",
+      "display": "No hay mal",
+      "length": 10
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No hay mal,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que por bien no venga."
+      ]
+    },
+    "notes": "Incluso las situaciones negativas pueden traer consigo alguna enseñanza o consecuencia positiva.",
+    "audio": {
+      "src": "/audio/ref/ref-021.mp3",
+      "durationMs": 4152
+    }
+  },
+  {
+    "id": "ref-022",
+    "deck": "ref",
+    "number": 22,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "no por",
+      "display": "No por",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No por mucho madrugar,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "amanece más temprano."
+      ]
+    },
+    "notes": "Por mucho que nos precipitemos, las cosas llevan su propio ritmo y no se pueden forzar.",
+    "audio": {
+      "src": "/audio/ref/ref-022.mp3",
+      "durationMs": 3576
+    }
+  },
+  {
+    "id": "ref-023",
+    "deck": "ref",
+    "number": 23,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "ojos",
+      "display": "Ojos",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ojos que no ven,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "corazón que no siente."
+      ]
+    },
+    "notes": "Aquello que desconocemos o no presenciamos no nos preocupa ni nos duele.",
+    "audio": {
+      "src": "/audio/ref/ref-023.mp3",
+      "durationMs": 3576
+    }
+  },
+  {
+    "id": "ref-024",
+    "deck": "ref",
+    "number": 24,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "perro",
+      "display": "Perro",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Perro ladrador,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "poco mordedor."
+      ]
+    },
+    "notes": "Quienes hablan mucho, amenazan o presumen de duros suelen ser los menos peligrosos.",
+    "audio": {
+      "src": "/audio/ref/ref-024.mp3",
+      "durationMs": 3096
+    }
+  },
+  {
+    "id": "ref-025",
+    "deck": "ref",
+    "number": 25,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "va",
+      "display": "Va",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Va a hablar de putas,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "la Tacones."
+      ]
+    },
+    "notes": "Se dice con sorna cuando alguien critica un defecto o conducta que él mismo practica todavía más.",
+    "audio": {
+      "src": "/audio/ref/ref-025.mp3",
+      "durationMs": 3240
+    }
+  },
+  {
+    "id": "ref-026",
+    "deck": "ref",
+    "number": 26,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "a quien no",
+      "display": "A quien no",
+      "length": 10
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A quien no quiere caldo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "se le dan dos tazas."
+      ]
+    },
+    "notes": "Ironía sobre cómo aquello que menos nos apetece o intentamos evitar acaba tocándonos por duplicado.",
+    "audio": {
+      "src": "/audio/ref/ref-026.mp3",
+      "durationMs": 4488
+    }
+  },
+  {
+    "id": "ref-027",
+    "deck": "ref",
+    "number": 27,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "al que",
+      "display": "Al que",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Al que no quiere polvo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que no vaya a la era."
+      ]
+    },
+    "notes": "Si no estás dispuesto a aguantar las molestias propias de un sitio o asunto, mejor no te metas en él.",
+    "audio": {
+      "src": "/audio/ref/ref-027.mp3",
+      "durationMs": 4080
+    }
+  },
+  {
+    "id": "ref-028",
+    "deck": "ref",
+    "number": 28,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "antes que",
+      "display": "Antes que",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Antes que te cases,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "mira lo que haces."
+      ]
+    },
+    "notes": "Aconseja meditar muy bien las decisiones importantes y sin vuelta atrás antes de dar el paso.",
+    "audio": {
+      "src": "/audio/ref/ref-028.mp3",
+      "durationMs": 2880
+    }
+  },
+  {
+    "id": "ref-029",
+    "deck": "ref",
+    "number": 29,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "burro",
+      "display": "Burro",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Burro grande,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ande o no ande."
+      ]
+    },
+    "notes": "Burla de quienes prefieren algo por el simple hecho de ser grande o llamativo, aunque no sea práctico.",
+    "audio": {
+      "src": "/audio/ref/ref-029.mp3",
+      "durationMs": 2808
+    }
+  },
+  {
+    "id": "ref-030",
+    "deck": "ref",
+    "number": 30,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "cada",
+      "display": "Cada",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cada uno en su casa,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y Dios en la de todos."
+      ]
+    },
+    "notes": "Recomienda mantener la independencia y no entrometerse en la vida ajena para conservar la paz.",
+    "audio": {
+      "src": "/audio/ref/ref-030.mp3",
+      "durationMs": 3840
+    }
+  },
+  {
+    "id": "ref-031",
+    "deck": "ref",
+    "number": 31,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "con",
+      "display": "Con",
+      "length": 3
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Con el culo al aire,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no se puede ir a misa."
+      ]
+    },
+    "notes": "Expresión castiza que señala que uno no debe presentarse a un sitio serio sin preparación ni decoro.",
+    "audio": {
+      "src": "/audio/ref/ref-031.mp3",
+      "durationMs": 3144
+    }
+  },
+  {
+    "id": "ref-032",
+    "deck": "ref",
+    "number": 32,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "cuando las",
+      "display": "Cuando las",
+      "length": 10
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cuando las barbas de tu vecino veas cortar,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "pon las tuyas a remojar."
+      ]
+    },
+    "notes": "Hay que escarmentar en cabeza ajena y prepararse cuando le ocurre un problema a alguien cercano.",
+    "audio": {
+      "src": "/audio/ref/ref-032.mp3",
+      "durationMs": 4296
+    }
+  },
+  {
+    "id": "ref-033",
+    "deck": "ref",
+    "number": 33,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "culo",
+      "display": "Culo",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Culo veo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "culo quiero."
+      ]
+    },
+    "notes": "Se dice de quien se antoja al instante de todo lo que ve que tienen o hacen los demás.",
+    "audio": {
+      "src": "/audio/ref/ref-033.mp3",
+      "durationMs": 2568
+    }
+  },
+  {
+    "id": "ref-034",
+    "deck": "ref",
+    "number": 34,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "dar",
+      "display": "Dar",
+      "length": 3
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Dar por culo es fácil,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "lo difícil es aguantarlo."
+      ]
+    },
+    "notes": "Humor soez y directo: molestar o criticar a otros no cuesta nada, pero soportar lo mismo ya es otra historia.",
+    "audio": {
+      "src": "/audio/ref/ref-034.mp3",
+      "durationMs": 4608
+    }
+  },
+  {
+    "id": "ref-035",
+    "deck": "ref",
+    "number": 35,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "de culo",
+      "display": "De culo",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "De culo y cuesta abajo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no hay freno que valga."
+      ]
+    },
+    "notes": "Cuando una situación se tuerce del todo y coge mala racha, cuesta muchísimo detener la caída.",
+    "audio": {
+      "src": "/audio/ref/ref-035.mp3",
+      "durationMs": 4152
+    }
+  },
+  {
+    "id": "ref-036",
+    "deck": "ref",
+    "number": 36,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "donde hay",
+      "display": "Donde hay",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Donde hay patrón,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no manda marinero."
+      ]
+    },
+    "notes": "Recuerda que en cualquier asunto se impone la autoridad de quien está al mando.",
+    "audio": {
+      "src": "/audio/ref/ref-036.mp3",
+      "durationMs": 3456
+    }
+  },
+  {
+    "id": "ref-037",
+    "deck": "ref",
+    "number": 37,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "el culo",
+      "display": "El culo",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El culo de la abuela,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no tiene remedio ni vela."
+      ]
+    },
+    "notes": "Dicho socarrón para dar por perdidos los males o situaciones que ya no tienen solución posible.",
+    "audio": {
+      "src": "/audio/ref/ref-037.mp3",
+      "durationMs": 4824
+    }
+  },
+  {
+    "id": "ref-038",
+    "deck": "ref",
+    "number": 38,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "el que nace",
+      "display": "El que nace",
+      "length": 11
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El que nace lechón,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "muere cochino."
+      ]
+    },
+    "notes": "Versión más cruda de «genio y figura»: los defectos de raíz difícilmente se corrigen con los años.",
+    "audio": {
+      "src": "/audio/ref/ref-038.mp3",
+      "durationMs": 2928
+    }
+  },
+  {
+    "id": "ref-039",
+    "deck": "ref",
+    "number": 39,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "el que no",
+      "display": "El que no",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El que no llora,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no mama."
+      ]
+    },
+    "notes": "Si no pides o no te quejas cuando toca, nadie va a venir a darte lo que necesitas.",
+    "audio": {
+      "src": "/audio/ref/ref-039.mp3",
+      "durationMs": 3168
+    }
+  },
+  {
+    "id": "ref-040",
+    "deck": "ref",
+    "number": 40,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "el que se",
+      "display": "El que se",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El que se pica,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ajos come."
+      ]
+    },
+    "notes": "Quien se enfada o se da por aludido ante un comentario general suele tener culpa en el asunto.",
+    "audio": {
+      "src": "/audio/ref/ref-040.mp3",
+      "durationMs": 2784
+    }
+  },
+  {
+    "id": "ref-041",
+    "deck": "ref",
+    "number": 41,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "en el",
+      "display": "En el",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En el país de los ciegos,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "el tuerto es el rey."
+      ]
+    },
+    "notes": "En un entorno donde nadie destaca, alguien con una capacidad mínima sobresale por encima del resto.",
+    "audio": {
+      "src": "/audio/ref/ref-041.mp3",
+      "durationMs": 3192
+    }
+  },
+  {
+    "id": "ref-042",
+    "deck": "ref",
+    "number": 42,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "en tiempos",
+      "display": "En tiempos",
+      "length": 10
+    },
+    "kamiNoKu": {
+      "lines": [
+        "En tiempos de guerra,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "todo agujero es trinchera."
+      ]
+    },
+    "notes": "Pícaro dicho popular: en momentos de necesidad o apuro, uno se apaña con cualquier cosa que tenga a mano.",
+    "audio": {
+      "src": "/audio/ref/ref-042.mp3",
+      "durationMs": 3792
+    }
+  },
+  {
+    "id": "ref-043",
+    "deck": "ref",
+    "number": 43,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "gato",
+      "display": "Gato",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Gato escaldado,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "del agua fría huye."
+      ]
+    },
+    "notes": "Quien ha sufrido una mala experiencia se vuelve extremadamente desconfiado ante cualquier señal parecida.",
+    "audio": {
+      "src": "/audio/ref/ref-043.mp3",
+      "durationMs": 3984
+    }
+  },
+  {
+    "id": "ref-044",
+    "deck": "ref",
+    "number": 44,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "haz",
+      "display": "Haz",
+      "length": 3
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Haz el bien,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y no mires a quién."
+      ]
+    },
+    "notes": "La generosidad y las buenas acciones deben hacerse de forma desinteresada, sin fijarse en el destinatario.",
+    "audio": {
+      "src": "/audio/ref/ref-044.mp3",
+      "durationMs": 2880
+    }
+  },
+  {
+    "id": "ref-045",
+    "deck": "ref",
+    "number": 45,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "jodete",
+      "display": "Jódete",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Jódete y baila,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que la fiesta no para."
+      ]
+    },
+    "notes": "Expresión burlona y cruda para decirle a alguien que no le queda otra que aguantarse y seguir adelante.",
+    "audio": {
+      "src": "/audio/ref/ref-045.mp3",
+      "durationMs": 2880
+    }
+  },
+  {
+    "id": "ref-046",
+    "deck": "ref",
+    "number": 46,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "la avaricia",
+      "display": "La avaricia",
+      "length": 11
+    },
+    "kamiNoKu": {
+      "lines": [
+        "La avaricia,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "rompe el saco."
+      ]
+    },
+    "notes": "Querer acaparar demasiado por codicia suele acabar provocando que lo pierdas todo.",
+    "audio": {
+      "src": "/audio/ref/ref-046.mp3",
+      "durationMs": 2856
+    }
+  },
+  {
+    "id": "ref-047",
+    "deck": "ref",
+    "number": 47,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "la cabra",
+      "display": "La cabra",
+      "length": 8
+    },
+    "kamiNoKu": {
+      "lines": [
+        "La cabra,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "siempre tira al monte."
+      ]
+    },
+    "notes": "Cada uno acaba volviendo tarde o temprano a sus costumbres naturales o a su manera original de ser.",
+    "audio": {
+      "src": "/audio/ref/ref-047.mp3",
+      "durationMs": 3096
+    }
+  },
+  {
+    "id": "ref-048",
+    "deck": "ref",
+    "number": 48,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "la mierda",
+      "display": "La mierda",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "La mierda,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "cuanto más se remueve, más huele."
+      ]
+    },
+    "notes": "Remover viejos rencores, chismes o asuntos feos solo sirve para empeorar la situación y que todo huela peor.",
+    "audio": {
+      "src": "/audio/ref/ref-048.mp3",
+      "durationMs": 3960
+    }
+  },
+  {
+    "id": "ref-049",
+    "deck": "ref",
+    "number": 49,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "las",
+      "display": "Las",
+      "length": 3
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Las cosas de palacio,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "van despacio."
+      ]
+    },
+    "notes": "Se usa con resignación cuando un trámite burocrático o un asunto importante avanza con desesperante lentitud.",
+    "audio": {
+      "src": "/audio/ref/ref-049.mp3",
+      "durationMs": 2952
+    }
+  },
+  {
+    "id": "ref-050",
+    "deck": "ref",
+    "number": 50,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "lo",
+      "display": "Lo",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Lo que no mata,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "engorda."
+      ]
+    },
+    "notes": "Tópico humorístico para quitarle importancia a una comida dudosa o a cualquier pequeño percance.",
+    "audio": {
+      "src": "/audio/ref/ref-050.mp3",
+      "durationMs": 3024
+    }
+  },
+  {
+    "id": "ref-051",
+    "deck": "ref",
+    "number": 51,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "mas vale caer",
+      "display": "Más vale caer",
+      "length": 13
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Más vale caer en gracia,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que ser gracioso."
+      ]
+    },
+    "notes": "La simpatía natural y caer bien de primeras suelen abrir más puertas que esforzarse en hacer chistes.",
+    "audio": {
+      "src": "/audio/ref/ref-051.mp3",
+      "durationMs": 3792
+    }
+  },
+  {
+    "id": "ref-052",
+    "deck": "ref",
+    "number": 52,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "mas vale solo",
+      "display": "Más vale solo",
+      "length": 13
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Más vale solo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que mal acompañado."
+      ]
+    },
+    "notes": "Es preferible disfrutar de la propia compañía antes que rodearse de gente que resta o da problemas.",
+    "audio": {
+      "src": "/audio/ref/ref-052.mp3",
+      "durationMs": 3456
+    }
+  },
+  {
+    "id": "ref-053",
+    "deck": "ref",
+    "number": 53,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "mas vale verguenza",
+      "display": "Más vale vergüenza",
+      "length": 18
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Más vale vergüenza en cara,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que mancilla en corazón."
+      ]
+    },
+    "notes": "Es preferible pasar un mal rato reconociendo la verdad o poniendo límites que quedarse callado con el peso de la culpa.",
+    "audio": {
+      "src": "/audio/ref/ref-053.mp3",
+      "durationMs": 4296
+    }
+  },
+  {
+    "id": "ref-054",
+    "deck": "ref",
+    "number": 54,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "me",
+      "display": "Me",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Me cago en la mar,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y en el que la hizo."
+      ]
+    },
+    "notes": "Exclamación castiza de enfado o asombro cuando algo sale mal de forma desesperante.",
+    "audio": {
+      "src": "/audio/ref/ref-054.mp3",
+      "durationMs": 2856
+    }
+  },
+  {
+    "id": "ref-055",
+    "deck": "ref",
+    "number": 55,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "mucha",
+      "display": "Mucha",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Mucha mierda,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y poca pala."
+      ]
+    },
+    "notes": "Dicho directo para señalar cuando hay un problema enorme o mucho desastre y muy pocos medios para arreglarlo.",
+    "audio": {
+      "src": "/audio/ref/ref-055.mp3",
+      "durationMs": 2952
+    }
+  },
+  {
+    "id": "ref-056",
+    "deck": "ref",
+    "number": 56,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "mas tiran",
+      "display": "Más tiran",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Más tiran dos tetas,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que dos carretas."
+      ]
+    },
+    "notes": "Clásico refrán picaresco que alude con sorna al enorme poder de persuasión de la atracción física.",
+    "audio": {
+      "src": "/audio/ref/ref-056.mp3",
+      "durationMs": 3984
+    }
+  },
+  {
+    "id": "ref-057",
+    "deck": "ref",
+    "number": 57,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "ni",
+      "display": "Ni",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ni tanto ni tan calvo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "dijo el peluquero."
+      ]
+    },
+    "notes": "Recomienda buscar el término medio y huir de los extremos exagerados.",
+    "audio": {
+      "src": "/audio/ref/ref-057.mp3",
+      "durationMs": 3576
+    }
+  },
+  {
+    "id": "ref-058",
+    "deck": "ref",
+    "number": 58,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "no hay peor",
+      "display": "No hay peor",
+      "length": 11
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No hay peor ciego,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que el que no quiere ver."
+      ]
+    },
+    "notes": "Es inútil mostrar la evidencia a alguien que se niega por cabezonería o interés a aceptar la realidad.",
+    "audio": {
+      "src": "/audio/ref/ref-058.mp3",
+      "durationMs": 4152
+    }
+  },
+  {
+    "id": "ref-059",
+    "deck": "ref",
+    "number": 59,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "no me",
+      "display": "No me",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No me toques los cojones,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que no son castañuelas."
+      ]
+    },
+    "notes": "Frase castiza y socarrona para pedir a alguien que deje de molestar o buscar pelea.",
+    "audio": {
+      "src": "/audio/ref/ref-059.mp3",
+      "durationMs": 3312
+    }
+  },
+  {
+    "id": "ref-060",
+    "deck": "ref",
+    "number": 60,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "no se",
+      "display": "No se",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No se hizo la miel,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "para la boca del asno."
+      ]
+    },
+    "notes": "Algunas cosas finas, valiosas o sutiles no son apreciadas por quien carece de gusto o criterio.",
+    "audio": {
+      "src": "/audio/ref/ref-060.mp3",
+      "durationMs": 3024
+    }
+  },
+  {
+    "id": "ref-061",
+    "deck": "ref",
+    "number": 61,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "nunca",
+      "display": "Nunca",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Nunca llueve,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "a gusto de todos."
+      ]
+    },
+    "notes": "Es imposible contentar a todo el mundo al mismo tiempo con una sola decisión o circunstancia.",
+    "audio": {
+      "src": "/audio/ref/ref-061.mp3",
+      "durationMs": 2928
+    }
+  },
+  {
+    "id": "ref-062",
+    "deck": "ref",
+    "number": 62,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "para",
+      "display": "Para",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Para este viaje,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no hacían falta alforjas."
+      ]
+    },
+    "notes": "Se dice cuando se hace un gran despliegue o esfuerzo para acabar obteniendo un resultado ridículo.",
+    "audio": {
+      "src": "/audio/ref/ref-062.mp3",
+      "durationMs": 3624
+    }
+  },
+  {
+    "id": "ref-063",
+    "deck": "ref",
+    "number": 63,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "puta",
+      "display": "Puta",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Puta pero honrada,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "como dicen en mi barrio."
+      ]
+    },
+    "notes": "Dicho irónico que se usa para presumir con humor de mantener ciertos principios a pesar de los defectos.",
+    "audio": {
+      "src": "/audio/ref/ref-063.mp3",
+      "durationMs": 3072
+    }
+  },
+  {
+    "id": "ref-064",
+    "deck": "ref",
+    "number": 64,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "que",
+      "display": "Qué",
+      "length": 3
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Qué más da un polvo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "en el desierto."
+      ]
+    },
+    "notes": "Expresión burlona para quitarle importancia a un detalle mínimo cuando ya hay un desastre mucho mayor.",
+    "audio": {
+      "src": "/audio/ref/ref-064.mp3",
+      "durationMs": 3672
+    }
+  },
+  {
+    "id": "ref-065",
+    "deck": "ref",
+    "number": 65,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "quien a",
+      "display": "Quien a",
+      "length": 7
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quien a buen árbol se arrima,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "buena sombra le cobija."
+      ]
+    },
+    "notes": "Rodearse de personas íntegras, capaces o influyentes suele traer buenos frutos y protección.",
+    "audio": {
+      "src": "/audio/ref/ref-065.mp3",
+      "durationMs": 4128
+    }
+  },
+  {
+    "id": "ref-066",
+    "deck": "ref",
+    "number": 66,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "quien con",
+      "display": "Quien con",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quien con niños se acuesta,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "mojado se levanta."
+      ]
+    },
+    "notes": "Confiar asuntos serios a gente inmadura o inexperta suele acabar en un disgusto.",
+    "audio": {
+      "src": "/audio/ref/ref-066.mp3",
+      "durationMs": 4056
+    }
+  },
+  {
+    "id": "ref-067",
+    "deck": "ref",
+    "number": 67,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "quien fue",
+      "display": "Quien fue",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quien fue a Sevilla,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "perdió su silla."
+      ]
+    },
+    "notes": "Broma clásica para cuando alguien deja su sitio o su puesto libre y otro se lo queda al instante.",
+    "audio": {
+      "src": "/audio/ref/ref-067.mp3",
+      "durationMs": 3312
+    }
+  },
+  {
+    "id": "ref-068",
+    "deck": "ref",
+    "number": 68,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "ladron",
+      "display": "Ladrón",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Ladrón que roba a ladrón,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "tiene cien años de perdón."
+      ]
+    },
+    "notes": "Se usa con humor para justificar el engaño o el robo cuando la víctima también se aprovechaba de los demás.",
+    "audio": {
+      "src": "/audio/ref/ref-068.mp3",
+      "durationMs": 3528
+    }
+  },
+  {
+    "id": "ref-069",
+    "deck": "ref",
+    "number": 69,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "quien mucho",
+      "display": "Quien mucho",
+      "length": 11
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quien mucho habla,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "mucho yerra."
+      ]
+    },
+    "notes": "Hablar sin parar aumenta inevitablemente las probabilidades de meter la pata o decir una tontería.",
+    "audio": {
+      "src": "/audio/ref/ref-069.mp3",
+      "durationMs": 2856
+    }
+  },
+  {
+    "id": "ref-070",
+    "deck": "ref",
+    "number": 70,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "quien no",
+      "display": "Quien no",
+      "length": 8
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quien no arriesga,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no gana."
+      ]
+    },
+    "notes": "Para conseguir algo valioso en la vida hay que atreverse a asumir cierto margen de riesgo.",
+    "audio": {
+      "src": "/audio/ref/ref-070.mp3",
+      "durationMs": 2640
+    }
+  },
+  {
+    "id": "ref-071",
+    "deck": "ref",
+    "number": 71,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "quien parte",
+      "display": "Quien parte",
+      "length": 11
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quien parte y reparte,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "se lleva la mejor parte."
+      ]
+    },
+    "notes": "Quien controla el reparto de algo suele arrimar el ascua a su sardina y salir beneficiado.",
+    "audio": {
+      "src": "/audio/ref/ref-071.mp3",
+      "durationMs": 3528
+    }
+  },
+  {
+    "id": "ref-072",
+    "deck": "ref",
+    "number": 72,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "quien rie",
+      "display": "Quien ríe",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quien ríe el último,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ríe mejor."
+      ]
+    },
+    "notes": "No conviene cantar victoria antes de tiempo; lo que importa es cómo termina el asunto.",
+    "audio": {
+      "src": "/audio/ref/ref-072.mp3",
+      "durationMs": 2952
+    }
+  },
+  {
+    "id": "ref-073",
+    "deck": "ref",
+    "number": 73,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "quien siembra",
+      "display": "Quien siembra",
+      "length": 13
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quien siembra vientos,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "recoge tempestades."
+      ]
+    },
+    "notes": "Quien provoca discordia o actúa con maldad termina sufriendo consecuencias mucho mayores.",
+    "audio": {
+      "src": "/audio/ref/ref-073.mp3",
+      "durationMs": 3912
+    }
+  },
+  {
+    "id": "ref-074",
+    "deck": "ref",
+    "number": 74,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "quien tiene boca",
+      "display": "Quien tiene boca",
+      "length": 16
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quien tiene boca,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "se equivoca."
+      ]
+    },
+    "notes": "Errar es humano; cualquiera que habla o actúa puede cometer un fallo en algún momento.",
+    "audio": {
+      "src": "/audio/ref/ref-074.mp3",
+      "durationMs": 2784
+    }
+  },
+  {
+    "id": "ref-075",
+    "deck": "ref",
+    "number": 75,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "quien tiene un",
+      "display": "Quien tiene un",
+      "length": 14
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Quien tiene un amigo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "tiene un tesoro."
+      ]
+    },
+    "notes": "Destaca el valor incalculable de una amistad sincera y leal.",
+    "audio": {
+      "src": "/audio/ref/ref-075.mp3",
+      "durationMs": 3408
+    }
+  },
+  {
+    "id": "ref-076",
+    "deck": "ref",
+    "number": 76,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "salir",
+      "display": "Salir",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Salir de Guatemala,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "para meterse en Guatepeor."
+      ]
+    },
+    "notes": "Se dice cuando alguien intenta escapar de una mala situación y acaba cayendo en otra todavía peor.",
+    "audio": {
+      "src": "/audio/ref/ref-076.mp3",
+      "durationMs": 3744
+    }
+  },
+  {
+    "id": "ref-077",
+    "deck": "ref",
+    "number": 77,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "cuando el gato",
+      "display": "Cuando el gato",
+      "length": 14
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cuando el gato no está,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "los ratones bailan."
+      ]
+    },
+    "notes": "En cuanto falta la autoridad o quien vigila, la gente suele relajarse y hacer lo que le da la gana.",
+    "audio": {
+      "src": "/audio/ref/ref-077.mp3",
+      "durationMs": 3456
+    }
+  },
+  {
+    "id": "ref-078",
+    "deck": "ref",
+    "number": 78,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "si",
+      "display": "Si",
+      "length": 2
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Si te he visto,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "no me acuerdo."
+      ]
+    },
+    "notes": "Expresión burlona para dar a entender que se olvida convenientemente a alguien o lo ocurrido tras un favor o lío.",
+    "audio": {
+      "src": "/audio/ref/ref-078.mp3",
+      "durationMs": 2928
+    }
+  },
+  {
+    "id": "ref-079",
+    "deck": "ref",
+    "number": 79,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "tanto",
+      "display": "Tanto",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Tanto va el cántaro a la fuente,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que al final se rompe."
+      ]
+    },
+    "notes": "Si se insiste demasiado en una conducta arriesgada o pesada, tarde o temprano acaba saliendo mal.",
+    "audio": {
+      "src": "/audio/ref/ref-079.mp3",
+      "durationMs": 4008
+    }
+  },
+  {
+    "id": "ref-080",
+    "deck": "ref",
+    "number": 80,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "no es",
+      "display": "No es",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No es oro,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "todo lo que reluce."
+      ]
+    },
+    "notes": "Las apariencias engañan: no todo lo que parece valioso o perfecto desde fuera lo es en realidad.",
+    "audio": {
+      "src": "/audio/ref/ref-080.mp3",
+      "durationMs": 2688
+    }
+  },
+  {
+    "id": "ref-081",
+    "deck": "ref",
+    "number": 81,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "a buen",
+      "display": "A buen",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A buen entendedor,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "pocas palabras bastan."
+      ]
+    },
+    "notes": "Con alguien atento e inteligente no hace falta dar demasiadas explicaciones para que pille la indirecta.",
+    "audio": {
+      "src": "/audio/ref/ref-081.mp3",
+      "durationMs": 3624
+    }
+  },
+  {
+    "id": "ref-082",
+    "deck": "ref",
+    "number": 82,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "a cada",
+      "display": "A cada",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A cada cerdo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "le llega su San Martín."
+      ]
+    },
+    "notes": "Tarde o temprano a todo el mundo le llega la hora de pagar por sus abusos o malas acciones.",
+    "audio": {
+      "src": "/audio/ref/ref-082.mp3",
+      "durationMs": 3744
+    }
+  },
+  {
+    "id": "ref-083",
+    "deck": "ref",
+    "number": 83,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "a grandes",
+      "display": "A grandes",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A grandes males,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "grandes remedios."
+      ]
+    },
+    "notes": "Los problemas graves requieren soluciones contundentes y decididas, no medidas a medias.",
+    "audio": {
+      "src": "/audio/ref/ref-083.mp3",
+      "durationMs": 3384
+    }
+  },
+  {
+    "id": "ref-084",
+    "deck": "ref",
+    "number": 84,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "a rey",
+      "display": "A rey",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "A rey muerto,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "rey puesto."
+      ]
+    },
+    "notes": "Recuerda que nadie es imprescindible y que cualquier puesto vacío se reemplaza con rapidez.",
+    "audio": {
+      "src": "/audio/ref/ref-084.mp3",
+      "durationMs": 2472
+    }
+  },
+  {
+    "id": "ref-085",
+    "deck": "ref",
+    "number": 85,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "agua",
+      "display": "Agua",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Agua que no has de beber,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "déjala correr."
+      ]
+    },
+    "notes": "No te metas en asuntos que no te conciernen ni retengas lo que no es para ti.",
+    "audio": {
+      "src": "/audio/ref/ref-085.mp3",
+      "durationMs": 3240
+    }
+  },
+  {
+    "id": "ref-086",
+    "deck": "ref",
+    "number": 86,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "al pan",
+      "display": "Al pan",
+      "length": 6
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Al pan, pan,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y al vino, vino."
+      ]
+    },
+    "notes": "Defiende la claridad y llamar a las cosas por su nombre, sin rodeos ni eufemismos.",
+    "audio": {
+      "src": "/audio/ref/ref-086.mp3",
+      "durationMs": 2688
+    }
+  },
+  {
+    "id": "ref-087",
+    "deck": "ref",
+    "number": 87,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "ano",
+      "display": "Año",
+      "length": 3
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Año bisiesto,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "año siniestro."
+      ]
+    },
+    "notes": "Superstición popular que achaca mala suerte o calamidades a los años con 366 días.",
+    "audio": {
+      "src": "/audio/ref/ref-087.mp3",
+      "durationMs": 3408
+    }
+  },
+  {
+    "id": "ref-088",
+    "deck": "ref",
+    "number": 88,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "bicho",
+      "display": "Bicho",
+      "length": 5
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Bicho malo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "nunca muere."
+      ]
+    },
+    "notes": "Broma clásica para señalar que las personas con mal carácter o los problemas pesados parecen indestructibles.",
+    "audio": {
+      "src": "/audio/ref/ref-088.mp3",
+      "durationMs": 2568
+    }
+  },
+  {
+    "id": "ref-089",
+    "deck": "ref",
+    "number": 89,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "antes se",
+      "display": "Antes se",
+      "length": 8
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Antes se coge a un mentiroso,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que a un cojo."
+      ]
+    },
+    "notes": "Las mentiras tienen las patas muy cortas y tarde o temprano la verdad acaba saliendo a la luz.",
+    "audio": {
+      "src": "/audio/ref/ref-089.mp3",
+      "durationMs": 3888
+    }
+  },
+  {
+    "id": "ref-090",
+    "deck": "ref",
+    "number": 90,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "cuando el diablo",
+      "display": "Cuando el diablo",
+      "length": 16
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Cuando el diablo no tiene nada que hacer,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "con el rabo mata moscas."
+      ]
+    },
+    "notes": "Se usa con humor para referirse a quien, por puro aburrimiento, se pone a hacer tonterías o a buscar líos.",
+    "audio": {
+      "src": "/audio/ref/ref-090.mp3",
+      "durationMs": 4800
+    }
+  },
+  {
+    "id": "ref-091",
+    "deck": "ref",
+    "number": 91,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "de noche",
+      "display": "De noche",
+      "length": 8
+    },
+    "kamiNoKu": {
+      "lines": [
+        "De noche,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "todos los gatos son pardos."
+      ]
+    },
+    "notes": "Con poca luz o falta de información es muy difícil distinguir lo bueno de lo malo o las diferencias reales.",
+    "audio": {
+      "src": "/audio/ref/ref-091.mp3",
+      "durationMs": 3480
+    }
+  },
+  {
+    "id": "ref-092",
+    "deck": "ref",
+    "number": 92,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "del",
+      "display": "Del",
+      "length": 3
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Del dicho al hecho,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "hay un trecho."
+      ]
+    },
+    "notes": "Prometer o decir cómo deberían ser las cosas es fácil; llevarlo a la práctica cuesta mucho más.",
+    "audio": {
+      "src": "/audio/ref/ref-092.mp3",
+      "durationMs": 2952
+    }
+  },
+  {
+    "id": "ref-093",
+    "deck": "ref",
+    "number": 93,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "donde dije",
+      "display": "Donde dije",
+      "length": 10
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Donde dije digo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "digo Diego."
+      ]
+    },
+    "notes": "Retrata a quien cambia de opinión o desdice sus propias palabras según le conviene en cada momento.",
+    "audio": {
+      "src": "/audio/ref/ref-093.mp3",
+      "durationMs": 2592
+    }
+  },
+  {
+    "id": "ref-094",
+    "deck": "ref",
+    "number": 94,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "el muerto",
+      "display": "El muerto",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El muerto al hoyo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y el vivo al bollo."
+      ]
+    },
+    "notes": "Dicho directo y pragmático: por mucha pena que haya, quienes siguen vivos tienen que continuar adelante.",
+    "audio": {
+      "src": "/audio/ref/ref-094.mp3",
+      "durationMs": 3480
+    }
+  },
+  {
+    "id": "ref-095",
+    "deck": "ref",
+    "number": 95,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "el perro",
+      "display": "El perro",
+      "length": 8
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El perro del hortelano,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "ni come ni deja comer."
+      ]
+    },
+    "notes": "Critica al egoísta que no aprovecha algo para sí mismo pero tampoco permite que otros lo disfruten.",
+    "audio": {
+      "src": "/audio/ref/ref-095.mp3",
+      "durationMs": 4680
+    }
+  },
+  {
+    "id": "ref-096",
+    "deck": "ref",
+    "number": 96,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "el que la",
+      "display": "El que la",
+      "length": 9
+    },
+    "kamiNoKu": {
+      "lines": [
+        "El que la sigue,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "la consigue."
+      ]
+    },
+    "notes": "La constancia y la perseverancia suelen acabar dando fruto frente a la impaciencia.",
+    "audio": {
+      "src": "/audio/ref/ref-096.mp3",
+      "durationMs": 3456
+    }
+  },
+  {
+    "id": "ref-097",
+    "deck": "ref",
+    "number": 97,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "mas vale mana",
+      "display": "Más vale maña",
+      "length": 13
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Más vale maña,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "que fuerza."
+      ]
+    },
+    "notes": "El ingenio, la destreza y la técnica suelen ser más eficaces que la simple fuerza bruta.",
+    "audio": {
+      "src": "/audio/ref/ref-097.mp3",
+      "durationMs": 2520
+    }
+  },
+  {
+    "id": "ref-098",
+    "deck": "ref",
+    "number": 98,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "no hay atajo",
+      "display": "No hay atajo",
+      "length": 12
+    },
+    "kamiNoKu": {
+      "lines": [
+        "No hay atajo,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "sin trabajo."
+      ]
+    },
+    "notes": "Para lograr algo que merezca la pena hace falta esfuerzo y dedicación; no existen soluciones mágicas.",
+    "audio": {
+      "src": "/audio/ref/ref-098.mp3",
+      "durationMs": 3024
+    }
+  },
+  {
+    "id": "ref-099",
+    "deck": "ref",
+    "number": 99,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "por",
+      "display": "Por",
+      "length": 3
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Por la boca,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "muere el pez."
+      ]
+    },
+    "notes": "Hablar de más o presumir sin cautela suele delatarnos y meternos en problemas.",
+    "audio": {
+      "src": "/audio/ref/ref-099.mp3",
+      "durationMs": 3072
+    }
+  },
+  {
+    "id": "ref-100",
+    "deck": "ref",
+    "number": 100,
+    "author": {
+      "name": "Refranero popular",
+      "work": "Tradición oral"
+    },
+    "kimariji": {
+      "text": "unos",
+      "display": "Unos",
+      "length": 4
+    },
+    "kamiNoKu": {
+      "lines": [
+        "Unos cardan la lana,"
+      ]
+    },
+    "shimoNoKu": {
+      "lines": [
+        "y otros se llevan la fama."
+      ]
+    },
+    "notes": "Ironía sobre las injusticias de la vida: unos se llevan todo el trabajo pesado y otros se quedan el mérito.",
+    "audio": {
+      "src": "/audio/ref/ref-100.mp3",
+      "durationMs": 4968
+    }
+  }
+]

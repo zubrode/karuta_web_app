@@ -28,14 +28,17 @@ AudioSegment.converter = ffmpeg_exe
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
-JSON_PATH = BASE_DIR / "src" / "data" / "poems.json"
+DECKS_DIR = BASE_DIR / "src" / "data" / "decks"
 BATCH_PATH = BASE_DIR / "scripts" / "new_poems.json"
 PUBLIC_AUDIO_DIR = BASE_DIR / "public" / "audio"
 RAW_JP_DIR = BASE_DIR / "scripts" / "raw_audio" / "jp"
 
+DECK_IDS = ("jp", "es", "ref")
+
 # Voces de respaldo con edge-tts
 EDGE_VOICES = {
     "es": {"male": "es-ES-AlvaroNeural", "female": "es-ES-XimenaNeural", "rate": "-18%", "pitch": "-4Hz"},
+    "ref": {"male": "es-ES-AlvaroNeural", "female": "es-ES-XimenaNeural", "rate": "-12%", "pitch": "-2Hz"},
     "jp": {"male": "ja-JP-KeitaNeural", "female": "ja-JP-NanamiNeural", "rate": "-18%", "pitch": "-2Hz"},
 }
 
@@ -45,7 +48,7 @@ GEMINI_ES_VOICES = {
     "female": "Aoede",
 }
 GEMINI_TTS_MODEL = "gemini-2.5-flash-preview-tts"
-GEMINI_ES_SPEED = 1.14  # Velocidad español (1.0 = original)
+GEMINI_ES_SPEED = 1.14  # Velocidad español / refranes (1.0 = original)
 
 # Configuración del Joka (Naniwa-zu ni)
 JOKA_VOICE = "Aoede"  # Cambia a "Charon" si tus audios reales son de voz masculina
@@ -56,6 +59,25 @@ JOKA_TEXT = (
     "いまははるべと\n"
     "さくやこのはな"
 )
+
+
+def get_deck_path(deck: str) -> Path:
+    return DECKS_DIR / f"{deck}.json"
+
+
+def load_deck(deck: str) -> list[dict]:
+    path = get_deck_path(deck)
+    if not path.exists():
+        return []
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_deck(deck: str, items: list[dict]) -> None:
+    DECKS_DIR.mkdir(parents=True, exist_ok=True)
+    path = get_deck_path(deck)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(items, f, ensure_ascii=False, indent=2)
 
 
 def load_audio_with_ffmpeg(file_path: Path) -> AudioSegment:
@@ -110,11 +132,11 @@ def get_norm_words(poem: dict) -> list[str]:
     return [normalize_word(w) for w in full_text.split() if normalize_word(w)]
 
 
-def filter_duplicate_or_prefix_poems(es_poems: list[dict]) -> list[dict]:
+def filter_duplicate_or_prefix_poems(items: list[dict]) -> list[dict]:
     kept: list[dict] = []
     kept_words: list[list[str]] = []
 
-    for p in es_poems:
+    for p in items:
         words = get_norm_words(p)
         if not words:
             continue
@@ -133,9 +155,9 @@ def filter_duplicate_or_prefix_poems(es_poems: list[dict]) -> list[dict]:
     return kept
 
 
-def compute_all_spanish_kimariji(es_poems: list[dict]) -> None:
+def compute_all_spanish_kimariji(items: list[dict]) -> None:
     tokenized = []
-    for p in es_poems:
+    for p in items:
         full_text = " ".join(p["kamiNoKu"]["lines"] + p["shimoNoKu"]["lines"])
         raw_words = [w for w in full_text.split() if normalize_word(w)]
         norm_words = [normalize_word(w) for w in raw_words]
@@ -206,12 +228,19 @@ def generate_spanish_gemini_tts(client: genai.Client, poem: dict, out_path: Path
     kami = "\n".join(poem["kamiNoKu"]["lines"])
     shimo = "\n".join(poem["shimoNoKu"]["lines"])
 
-    prompt = (
-        "Recita estos versos en español de España con tono elegante, sobrio y expresivo, "
-        "marcando suavemente la cadencia de cada verso sin exagerar ni alargar las palabras. "
-        "Haz una breve pausa entre la primera y la segunda estrofa:\n\n"
-        f"{kami}\n\n{shimo}"
-    )
+    if poem["deck"] == "ref":
+        prompt = (
+            "Lee este refrán popular español con acento de España, tono natural, cercano y con ligera picardía castiza, "
+            "sin exagerar. Haz una breve pausa clara entre la primera y la segunda mitad:\n\n"
+            f"{kami}\n\n{shimo}"
+        )
+    else:
+        prompt = (
+            "Recita estos versos en español de España con tono elegante, sobrio y expresivo, "
+            "marcando suavemente la cadencia de cada verso sin exagerar ni alargar las palabras. "
+            "Haz una breve pausa entre la primera y la segunda estrofa:\n\n"
+            f"{kami}\n\n{shimo}"
+        )
 
     response = client.models.generate_content(
         model=GEMINI_TTS_MODEL,
@@ -360,12 +389,12 @@ async def ensure_audio(
             print(f"  [+] Importado real JP: {out_path.name} ({dur_ms / 1000:.1f}s desde {raw_jp.name})", flush=True)
             return dur_ms, "raw_jp"
 
-    # 2. Mazo español: usar Gemini TTS (si se agota la cuota diaria, detenerse sin mezclar edge-tts)
-    if deck == "es" and use_gemini and gemini_client is not None:
+    # 2. Mazos español y refranes: usar Gemini TTS (si se agota la cuota diaria, detenerse sin mezclar edge-tts)
+    if deck in ("es", "ref") and use_gemini and gemini_client is not None:
         try:
             print(f"  [>] Solicitando Gemini TTS para {poem['id']}...", flush=True)
             generate_spanish_gemini_tts(gemini_client, poem, out_path)
-            print(f"  [+] Generado Gemini TTS: {out_path.name}", flush=True)
+            print(f"  [+] Generado Gemini TTS: {deck}/{out_path.name}", flush=True)
             info = MP3(str(out_path))
             return int(round(info.info.length * 1000)), "gemini"
         except Exception as exc:
@@ -378,7 +407,7 @@ async def ensure_audio(
 
     # 3. Respaldo con edge-tts
     cfg = EDGE_VOICES[deck]
-    voice = cfg["female"] if (deck == "jp" and poem["number"] % 2 != 0) or (deck == "es" and poem["number"] % 2 == 0) else cfg["male"]
+    voice = cfg["female"] if (deck == "jp" and poem["number"] % 2 != 0) or (deck in ("es", "ref") and poem["number"] % 2 == 0) else cfg["male"]
     text = build_edge_recitation_text(poem)
     communicate = edge_tts.Communicate(text=text, voice=voice, rate=cfg["rate"], pitch=cfg["pitch"])
     await communicate.save(str(out_path))
@@ -389,8 +418,8 @@ async def ensure_audio(
 
 
 async def main() -> None:
-    parser = argparse.ArgumentParser(description="Construye poems.json y audios para Karuta.")
-    parser.add_argument("--deck", choices=["all", "es", "jp"], default="all", help="Mazo a procesar")
+    parser = argparse.ArgumentParser(description="Construye los JSON por mazo y audios para Karuta.")
+    parser.add_argument("--deck", choices=["all", "es", "jp", "ref"], default="all", help="Mazo a procesar")
     parser.add_argument("--limit", type=int, default=0, help="Máximo de audios nuevos a generar (0 = sin límite)")
     parser.add_argument("--force", action="store_true", help="Regenerar audios aunque ya existan")
     parser.add_argument("--no-gemini", action="store_true", help="Forzar edge-tts en lugar de Gemini TTS")
@@ -406,71 +435,76 @@ async def main() -> None:
             generate_joka_audio(gemini_client)
         return
 
-    with open(JSON_PATH, "r", encoding="utf-8") as f:
-        poems = json.load(f)
-
-    jp_poems = [p for p in poems if p["deck"] == "jp"]
-    es_poems = [p for p in poems if p["deck"] == "es"]
-    es_poems.sort(key=lambda p: p["number"])
-
-    if BATCH_PATH.exists():
-        with open(BATCH_PATH, "r", encoding="utf-8") as f:
-            new_items = json.load(f)
-        es_poems.extend([p for p in new_items if p.get("deck") == "es"])
-
-    before_count = len(es_poems)
-    es_poems = filter_duplicate_or_prefix_poems(es_poems)
-    removed = before_count - len(es_poems)
-    if removed:
-        print(f"Descartados {removed} poemas duplicados o solapados.", flush=True)
-
-    for idx, p in enumerate(es_poems, start=1):
-        new_id = f"es-{idx:03d}"
-        p["number"] = idx
-        p["id"] = new_id
-        p["audio"]["src"] = f"/audio/es/{new_id}.mp3"
-
-    compute_all_spanish_kimariji(es_poems)
-    print(f"Kimariji recalculados sin ambigüedades para {len(es_poems)} poemas en español.", flush=True)
-
-    all_poems = sorted(jp_poems + es_poems, key=lambda p: (0 if p["deck"] == "jp" else 1, p["number"]))
-
     if not args.no_gemini and gemini_client is None:
         print("Aviso: No se encontró GEMINI_API_KEY en .env; se usará edge-tts.", flush=True)
 
+    target_decks = list(DECK_IDS) if args.deck == "all" else [args.deck]
+    new_items_batch: list[dict] = []
+    if BATCH_PATH.exists():
+        with open(BATCH_PATH, "r", encoding="utf-8") as f:
+            new_items_batch = json.load(f)
+
+    summary_parts = []
     generated_count = 0
-    for poem in all_poems:
-        if args.deck != "all" and poem["deck"] != args.deck:
-            continue
-        if args.limit > 0 and generated_count >= args.limit:
-            continue
 
-        duration_ms, source = await ensure_audio(
-            poem,
-            gemini_client=gemini_client,
-            use_gemini=not args.no_gemini,
-            force=args.force,
-        )
+    for deck in target_decks:
+        items = load_deck(deck)
+        items.sort(key=lambda p: p["number"])
 
-        if source == "quota_exceeded":
+        if deck in ("es", "ref"):
+            batch_for_deck = [p for p in new_items_batch if p.get("deck") == deck]
+            if batch_for_deck:
+                items.extend(batch_for_deck)
+
+            before_count = len(items)
+            items = filter_duplicate_or_prefix_poems(items)
+            removed = before_count - len(items)
+            if removed:
+                print(f"[{deck}] Descartados {removed} elementos duplicados o solapados.", flush=True)
+
+            for idx, p in enumerate(items, start=1):
+                new_id = f"{deck}-{idx:03d}"
+                p["number"] = idx
+                p["id"] = new_id
+                p["audio"]["src"] = f"/audio/{deck}/{new_id}.mp3"
+
+            compute_all_spanish_kimariji(items)
+            print(f"[{deck}] Kimariji recalculados sin ambigüedades para {len(items)} cartas.", flush=True)
+
+        quota_hit = False
+        for poem in items:
+            if args.limit > 0 and generated_count >= args.limit:
+                continue
+
+            duration_ms, source = await ensure_audio(
+                poem,
+                gemini_client=gemini_client,
+                use_gemini=not args.no_gemini,
+                force=args.force,
+            )
+
+            if source == "quota_exceeded":
+                quota_hit = True
+                break
+
+            poem["audio"]["durationMs"] = duration_ms
+
+            if source != "cached":
+                generated_count += 1
+                save_deck(deck, items)
+
+                if source == "gemini":
+                    await asyncio.sleep(4.5)
+                elif source == "edge":
+                    await asyncio.sleep(0.4)
+
+        save_deck(deck, items)
+        summary_parts.append(f"{deck.upper()}: {len(items)}/100")
+
+        if quota_hit:
             break
 
-        poem["audio"]["durationMs"] = duration_ms
-
-        if source != "cached":
-            generated_count += 1
-            with open(JSON_PATH, "w", encoding="utf-8") as f:
-                json.dump(all_poems, f, ensure_ascii=False, indent=2)
-
-            if source == "gemini":
-                await asyncio.sleep(4.5)
-            elif source == "edge":
-                await asyncio.sleep(0.4)
-
-    with open(JSON_PATH, "w", encoding="utf-8") as f:
-        json.dump(all_poems, f, ensure_ascii=False, indent=2)
-
-    print(f"Todo listo -> Japonés: {len(jp_poems)}/100 | Español: {len(es_poems)}/100 (procesados: {generated_count}).", flush=True)
+    print(f"Todo listo -> {' | '.join(summary_parts)} (procesados: {generated_count}).", flush=True)
 
 
 if __name__ == "__main__":

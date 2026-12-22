@@ -21,7 +21,7 @@ export function WelcomeScreen({ onEnter }: WelcomeScreenProps) {
         <div className="flex items-center gap-3 text-stone-600">
           <span className="h-[1px] w-8 bg-stone-500/50" />
           <span className="font-jp text-xs sm:text-sm font-bold tracking-[0.25em] uppercase">
-            競技かるた • 詩
+            競技かるた • 詩 • 諺
           </span>
           <span className="h-[1px] w-8 bg-stone-500/50" />
         </div>
@@ -32,14 +32,15 @@ export function WelcomeScreen({ onEnter }: WelcomeScreenProps) {
             Karuta Dōjō
           </h1>
           <p className="font-es text-sm sm:text-base italic text-stone-700 mt-1.5">
-            Hyakunin Isshu &amp; Antología Clásica en Español
+            Hyakunin Isshu, Poesía Clásica &amp; Refranero Español
           </p>
         </div>
 
         {/* Breve descripción */}
         <p className="text-xs sm:text-sm text-stone-700 leading-relaxed max-w-md">
-          Estudia los poemas con recitado de audio y repetición espaciada, o
-          enfréntate en el tatami oficial de 3×16 en una partida de Kyōgi Karuta.
+          Estudia los poemas y refranes con recitado de audio y repetición
+          espaciada, o enfréntate en el tatami oficial de 3×16 en una partida de
+          Kyōgi Karuta.
         </p>
 
         {/* Botón de entrada */}
@@ -52,16 +53,21 @@ export function WelcomeScreen({ onEnter }: WelcomeScreenProps) {
           <span className="text-lg">→</span>
         </button>
 
-        {/* Detalle inferior bicultural */}
-        <div className="flex items-center gap-4 pt-2 text-[11px] font-semibold text-stone-600">
+        {/* Detalle inferior de los 3 mazos */}
+        <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 pt-2 text-[11px] font-semibold text-stone-600">
           <span className="flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-full bg-[#1b6b3a]" />
             Mazo Japonés (100)
           </span>
-          <span className="text-stone-400">•</span>
+          <span className="hidden sm:inline text-stone-400">•</span>
           <span className="flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-full bg-[#8b1e24]" />
             Mazo Español (100)
+          </span>
+          <span className="hidden sm:inline text-stone-400">•</span>
+          <span className="flex items-center gap-1.5">
+            <span className="w-2.5 h-2.5 rounded-full bg-[#b5892e]" />
+            Mazo Refranes (100)
           </span>
         </div>
       </div>
