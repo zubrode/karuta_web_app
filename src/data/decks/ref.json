@@ -594,7 +594,7 @@
     },
     "kamiNoKu": {
       "lines": [
-        "No hay mal,"
+        "No hay mal"
       ]
     },
     "shimoNoKu": {
@@ -605,7 +605,7 @@
     "notes": "Incluso las situaciones negativas pueden traer consigo alguna enseñanza o consecuencia positiva.",
     "audio": {
       "src": "/audio/ref/ref-021.mp3",
-      "durationMs": 4152
+      "durationMs": 2952
     }
   },
   {
@@ -762,24 +762,24 @@
       "work": "Tradición oral"
     },
     "kimariji": {
-      "text": "al que",
-      "display": "Al que",
-      "length": 6
+      "text": "el que rie",
+      "display": "El que ríe",
+      "length": 10
     },
     "kamiNoKu": {
       "lines": [
-        "Al que no quiere polvo,"
+        "El que ríe último,"
       ]
     },
     "shimoNoKu": {
       "lines": [
-        "que no vaya a la era."
+        "ríe mejor."
       ]
     },
-    "notes": "Si no estás dispuesto a aguantar las molestias propias de un sitio o asunto, mejor no te metas en él.",
+    "notes": "Significa que lo que importa es el desenlace y que no conviene celebrar una victoria ni burlarse antes de tiempo.",
     "audio": {
       "src": "/audio/ref/ref-027.mp3",
-      "durationMs": 4080
+      "durationMs": 3168
     }
   },
   {
@@ -849,9 +849,9 @@
       "work": "Tradición oral"
     },
     "kimariji": {
-      "text": "cada",
-      "display": "Cada",
-      "length": 4
+      "text": "cada uno",
+      "display": "Cada uno",
+      "length": 8
     },
     "kamiNoKu": {
       "lines": [
@@ -965,24 +965,24 @@
       "work": "Tradición oral"
     },
     "kimariji": {
-      "text": "dar",
-      "display": "Dar",
+      "text": "mal",
+      "display": "Mal",
       "length": 3
     },
     "kamiNoKu": {
       "lines": [
-        "Dar por culo es fácil,"
+        "Mal de muchos,"
       ]
     },
     "shimoNoKu": {
       "lines": [
-        "lo difícil es aguantarlo."
+        "consuelo de tontos."
       ]
     },
-    "notes": "Humor soez y directo: molestar o criticar a otros no cuesta nada, pero soportar lo mismo ya es otra historia.",
+    "notes": "Significa que un problema o desgracia no deja de ser grave ni se soluciona por el simple hecho de que le pase a mucha gente",
     "audio": {
       "src": "/audio/ref/ref-034.mp3",
-      "durationMs": 4608
+      "durationMs": 3696
     }
   },
   {
@@ -1429,9 +1429,9 @@
       "work": "Tradición oral"
     },
     "kimariji": {
-      "text": "lo",
-      "display": "Lo",
-      "length": 2
+      "text": "lo que",
+      "display": "Lo que",
+      "length": 6
     },
     "kamiNoKu": {
       "lines": [
@@ -1545,24 +1545,24 @@
       "work": "Tradición oral"
     },
     "kimariji": {
-      "text": "me",
-      "display": "Me",
-      "length": 2
+      "text": "visteme",
+      "display": "Vísteme",
+      "length": 7
     },
     "kamiNoKu": {
       "lines": [
-        "Me cago en la mar,"
+        "Vísteme despacio,"
       ]
     },
     "shimoNoKu": {
       "lines": [
-        "y en el que la hizo."
+        "que tengo prisa."
       ]
     },
-    "notes": "Exclamación castiza de enfado o asombro cuando algo sale mal de forma desesperante.",
+    "notes": "Significa que, cuando quieres que algo salga bien, conviene ir con calma y cuidado en vez de precipitarte",
     "audio": {
       "src": "/audio/ref/ref-054.mp3",
-      "durationMs": 2856
+      "durationMs": 2880
     }
   },
   {
@@ -1777,24 +1777,24 @@
       "work": "Tradición oral"
     },
     "kimariji": {
-      "text": "para",
-      "display": "Para",
-      "length": 4
+      "text": "no dejes",
+      "display": "No dejes",
+      "length": 8
     },
     "kamiNoKu": {
       "lines": [
-        "Para este viaje,"
+        "No dejes para mañana,"
       ]
     },
     "shimoNoKu": {
       "lines": [
-        "no hacían falta alforjas."
+        "lo que puedas hacer hoy."
       ]
     },
-    "notes": "Se dice cuando se hace un gran despliegue o esfuerzo para acabar obteniendo un resultado ridículo.",
+    "notes": "Significa que no debes posponer una tarea, decisión o responsabilidad para el futuro si puedes resolverla ahora mismo.",
     "audio": {
       "src": "/audio/ref/ref-062.mp3",
-      "durationMs": 3624
+      "durationMs": 3456
     }
   },
   {
@@ -1835,24 +1835,24 @@
       "work": "Tradición oral"
     },
     "kimariji": {
-      "text": "que",
-      "display": "Qué",
-      "length": 3
+      "text": "para",
+      "display": "Para",
+      "length": 4
     },
     "kamiNoKu": {
       "lines": [
-        "Qué más da un polvo,"
+        "Para lo que me queda en el convento,"
       ]
     },
     "shimoNoKu": {
       "lines": [
-        "en el desierto."
+        "me cago dentro."
       ]
     },
-    "notes": "Expresión burlona para quitarle importancia a un detalle mínimo cuando ya hay un desastre mucho mayor.",
+    "notes": "Expresión burlona que muestra descaro ante una situación de la que ya no te importa salir mal parado.",
     "audio": {
       "src": "/audio/ref/ref-064.mp3",
-      "durationMs": 3672
+      "durationMs": 3960
     }
   },
   {
@@ -1980,24 +1980,24 @@
       "work": "Tradición oral"
     },
     "kimariji": {
-      "text": "quien mucho",
-      "display": "Quien mucho",
-      "length": 11
+      "text": "lo barato",
+      "display": "Lo barato",
+      "length": 9
     },
     "kamiNoKu": {
       "lines": [
-        "Quien mucho habla,"
+        "Lo barato,"
       ]
     },
     "shimoNoKu": {
       "lines": [
-        "mucho yerra."
+        "sale caro."
       ]
     },
-    "notes": "Hablar sin parar aumenta inevitablemente las probabilidades de meter la pata o decir una tontería.",
+    "notes": "Hablar del peligro de mirar las cosas solo a corto plazo.",
     "audio": {
       "src": "/audio/ref/ref-069.mp3",
-      "durationMs": 2856
+      "durationMs": 2208
     }
   },
   {
@@ -2502,24 +2502,24 @@
       "work": "Tradición oral"
     },
     "kimariji": {
-      "text": "ano",
-      "display": "Año",
-      "length": 3
+      "text": "cada palo",
+      "display": "Cada palo",
+      "length": 9
     },
     "kamiNoKu": {
       "lines": [
-        "Año bisiesto,"
+        "Cada palo,"
       ]
     },
     "shimoNoKu": {
       "lines": [
-        "año siniestro."
+        "que aguante su vela."
       ]
     },
-    "notes": "Superstición popular que achaca mala suerte o calamidades a los años con 366 días.",
+    "notes": "Significa que cada persona debe asumir las consecuencias de sus propios actos.",
     "audio": {
       "src": "/audio/ref/ref-087.mp3",
-      "durationMs": 3408
+      "durationMs": 2424
     }
   },
   {

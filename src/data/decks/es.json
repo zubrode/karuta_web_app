@@ -120,7 +120,7 @@
     "notes": "Romancero gitano (1928). Generación del 27.",
     "audio": {
       "src": "/audio/es/es-004.mp3",
-      "durationMs": 10272
+      "durationMs": 10488
     }
   },
   {
@@ -370,7 +370,7 @@
     },
     "audio": {
       "src": "/audio/es/es-012.mp3",
-      "durationMs": 10680
+      "durationMs": 8280
     },
     "notes": "Poema XXXIX de Versos sencillos (1891) de José Martí, célebre símbolo de amistad y nobleza en toda Hispanoamérica."
   },
@@ -494,7 +494,7 @@
     },
     "audio": {
       "src": "/audio/es/es-016.mp3",
-      "durationMs": 14040
+      "durationMs": 9648
     },
     "notes": "Estrofa inicial de la Canción del pirata (1835), himno romántico a la libertad de José de Espronceda."
   },
@@ -743,7 +743,7 @@
     "notes": "Cuarteto inicial del célebre soneto «El remordimiento» (La moneda de hierro, 1976) de Jorge Luis Borges.",
     "audio": {
       "src": "/audio/es/es-024.mp3",
-      "durationMs": 18240
+      "durationMs": 12624
     }
   },
   {
@@ -773,7 +773,7 @@
     },
     "audio": {
       "src": "/audio/es/es-025.mp3",
-      "durationMs": 13896
+      "durationMs": 11424
     },
     "notes": "Arranque rítmico del célebre Nocturno del poeta colombiano José Asunción Silva, precursor del Modernismo."
   },
@@ -805,7 +805,7 @@
     },
     "audio": {
       "src": "/audio/es/es-026.mp3",
-      "durationMs": 15288
+      "durationMs": 12072
     },
     "notes": "Poema de El dulce daño (1918) de la escritora argentina Alfonsina Storni, referente del posmodernismo hispanoamericano."
   },
@@ -930,7 +930,7 @@
     },
     "audio": {
       "src": "/audio/es/es-030.mp3",
-      "durationMs": 16728
+      "durationMs": 10992
     },
     "notes": "Lira inicial de la oda más famosa de Fray Luis. El elogio del retiro y la paz del campo frente al ruido del mundo resume el ideal renacentista del 'beatus ille'."
   },
@@ -961,7 +961,7 @@
     },
     "audio": {
       "src": "/audio/es/es-031.mp3",
-      "durationMs": 19704
+      "durationMs": 16128
     },
     "notes": "Cuarteto inicial del soneto dedicado a Córdoba. Góngora despliega la hipérbole y el apóstrofe barroco para exaltar la ciudad, con el Guadalquivir como 'rey de Andalucía'."
   },
@@ -1238,7 +1238,7 @@
     },
     "audio": {
       "src": "/audio/es/es-040.mp3",
-      "durationMs": 10392
+      "durationMs": 8616
     },
     "notes": "Estrofa inicial de 'La guitarra' (Poema del cante jondo, 1931), donde Federico García Lorca convierte el toque flamenco en un lamento cósmico."
   },
@@ -1455,7 +1455,7 @@
     },
     "audio": {
       "src": "/audio/es/es-047.mp3",
-      "durationMs": 13176
+      "durationMs": 11424
     },
     "notes": "Cuarteto inicial del poema en que Borges asume su ceguera como don irónico. La biblioteca y la noche, los libros y la oscuridad, definen la paradoxa de su destino literario."
   },
@@ -1486,7 +1486,7 @@
     },
     "audio": {
       "src": "/audio/es/es-048.mp3",
-      "durationMs": 11232
+      "durationMs": 7560
     },
     "notes": "Estrofa inicial de 'Hermandad' (Árbol adentro, 1987), breve meditación cósmica de Octavio Paz sobre la condición humana frente al universo."
   },
@@ -1548,7 +1548,7 @@
     },
     "audio": {
       "src": "/audio/es/es-050.mp3",
-      "durationMs": 11472
+      "durationMs": 10848
     },
     "notes": "Estribillo popular con el que arranca 'Los maderos de San Juan' (1892), célebre poema nostálgico del modernista colombiano José Asunción Silva."
   },
@@ -1610,7 +1610,7 @@
     },
     "audio": {
       "src": "/audio/es/es-052.mp3",
-      "durationMs": 16152
+      "durationMs": 10632
     },
     "notes": "Estrofa inicial de 'Hombre pequeñito' (Irremediablemente, 1919), alegato de libertad e independencia de la poeta argentina Alfonsina Storni."
   },
@@ -1734,7 +1734,7 @@
     },
     "audio": {
       "src": "/audio/es/es-056.mp3",
-      "durationMs": 20664
+      "durationMs": 10752
     },
     "notes": "Cuarteta emblemática de 'La voz a ti debida'. Salinas renuncia a la retórica del amor para quedarse con la esencia: el tú y el yo, los pronombres como patria del enamorado."
   },
@@ -1765,7 +1765,7 @@
     },
     "audio": {
       "src": "/audio/es/es-057.mp3",
-      "durationMs": 13224
+      "durationMs": 10800
     },
     "notes": "Estrofa del poema titular de 'Donde habite el olvido' (1934), donde Luis Cernuda retoma el verso de Bécquer para expresar el anhelo de paz tras el desamor."
   },
@@ -1983,7 +1983,7 @@
     "notes": "Poema breve de José Hierro sobre la música de la vida como consuelo frente al paso del tiempo.",
     "audio": {
       "src": "/audio/es/es-064.mp3",
-      "durationMs": 11088
+      "durationMs": 8928
     }
   },
   {
@@ -2105,7 +2105,7 @@
     "notes": "Versos del poema «Se querían» (La destrucción o el amor, 1935) de Vicente Aleixandre, Premio Nobel de Literatura.",
     "audio": {
       "src": "/audio/es/es-068.mp3",
-      "durationMs": 18888
+      "durationMs": 11280
     }
   },
   {
@@ -2166,7 +2166,7 @@
     },
     "audio": {
       "src": "/audio/es/es-070.mp3",
-      "durationMs": 18000
+      "durationMs": 17424
     },
     "notes": "Cuarteto inicial de 'Blasón' (Alma América, 1906), célebre manifiesto poético del modernista peruano José Santos Chocano."
   },
@@ -2228,7 +2228,7 @@
     },
     "audio": {
       "src": "/audio/es/es-072.mp3",
-      "durationMs": 17256
+      "durationMs": 11472
     },
     "notes": "Arranque de la 'Balada de los dos abuelos', poema central de la negritud hispanoamericana. Guillén funde las raíces africana y española en una sola identidad mestiza, con el ritmo del son como base."
   },
@@ -2274,7 +2274,7 @@
     "kamiNoKu": {
       "lines": [
         "Queda curvo el firmamento,",
-        "compacto azul, sobre el día."
+        "compacto, azul, sobre el día."
       ]
     },
     "shimoNoKu": {
@@ -2290,7 +2290,7 @@
     },
     "audio": {
       "src": "/audio/es/es-074.mp3",
-      "durationMs": 12648
+      "durationMs": 11088
     },
     "notes": "Cuarteta de 'Cántico', obra cumbre de la poesía pura en la Generación del 27. Guillén celebra la plenitud del mediodía como epifanía del ser y de la alegría de existir."
   },
@@ -2321,7 +2321,7 @@
     },
     "audio": {
       "src": "/audio/es/es-075.mp3",
-      "durationMs": 16056
+      "durationMs": 12792
     },
     "notes": "Cuarteto inicial del soneto más famoso de Gerardo Diego, dedicado al ciprés del monasterio de Silos. La fusión de tradición clásica y vanguardia caracteriza la poética del autor."
   },
@@ -2386,7 +2386,7 @@
     "notes": "Segunda sextilla de la Copla I de Jorge Manrique (siglo XV), adaptada a la ortografía moderna.",
     "audio": {
       "src": "/audio/es/es-077.mp3",
-      "durationMs": 14208
+      "durationMs": 13608
     }
   },
   {
@@ -2447,7 +2447,7 @@
     },
     "audio": {
       "src": "/audio/es/es-079.mp3",
-      "durationMs": 16008
+      "durationMs": 9960
     },
     "notes": "Estrofa central de 'Negra sombra', el poema más universal de Rosalía de Castro. La obsesión por la figura fantasmal del ser ausente define la poética doliente de la autora gallega."
   },
@@ -2571,7 +2571,7 @@
     },
     "audio": {
       "src": "/audio/es/es-083.mp3",
-      "durationMs": 21480
+      "durationMs": 13392
     },
     "notes": "Arranque del poema más popular de 'Veinte poemas de amor'. La contemplación del silencio de la amada como forma de presencia ausente es una de las imágenes más replicadas de Neruda."
   },
@@ -2602,7 +2602,7 @@
     },
     "audio": {
       "src": "/audio/es/es-084.mp3",
-      "durationMs": 10200
+      "durationMs": 7200
     },
     "notes": "Arranque de la serranilla más célebre del Marqués de Santillana, figura central de la lírica culta del siglo XV. La belleza de la vaquera en la frontera de Castilla inaugura el paisaje pastoril en la poesía castellana."
   },
@@ -2633,7 +2633,7 @@
     },
     "audio": {
       "src": "/audio/es/es-085.mp3",
-      "durationMs": 12264
+      "durationMs": 8280
     },
     "notes": "Célebres versos de 'La vuelta de Martín Fierro' (1879), máxima moral y fraterna de la poesía gauchesca argentina de José Hernández."
   },
@@ -2728,7 +2728,7 @@
     "notes": "Arranque de la «Canción a las ruinas de Itálica» (1595), cumbre de la poesía barroca sevillana en la que Rodrigo Caro contempla las ruinas romanas como emblema del tempus fugit.",
     "audio": {
       "src": "/audio/es/es-088.mp3",
-      "durationMs": 16488
+      "durationMs": 13968
     }
   },
   {
@@ -2758,7 +2758,7 @@
     },
     "audio": {
       "src": "/audio/es/es-089.mp3",
-      "durationMs": 9360
+      "durationMs": 10536
     },
     "notes": "Arranque de la 'Silva a la rosa' de Francisco de Rioja, poeta sevillano del Siglo de Oro. La rosa como símbolo de la belleza efímera que nace y muere en un solo día es uno de los motivos más bellos del barroco español."
   },
@@ -2851,7 +2851,7 @@
     },
     "audio": {
       "src": "/audio/es/es-092.mp3",
-      "durationMs": 10752
+      "durationMs": 10992
     },
     "notes": "Estrofa inicial de 'Meciendo' (Ternura, 1924), una de las canciones de cuna más célebres de la poeta chilena Gabriela Mistral, Premio Nobel de Literatura 1945."
   },
@@ -3098,7 +3098,7 @@
     },
     "audio": {
       "src": "/audio/es/es-100.mp3",
-      "durationMs": 15576
+      "durationMs": 10704
     },
     "notes": "Estrofa inicial de la Rima IV de Gustavo Adolfo Bécquer, declaración universal sobre la eternidad de la poesía y cierre simbólico perfecto para una antología de cien poemas."
   }

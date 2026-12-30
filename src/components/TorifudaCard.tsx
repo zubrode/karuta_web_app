@@ -36,6 +36,10 @@ function getSpanishTextStyle(
 ): CSSProperties {
   const totalChars = lines.join(' ').length;
   const maxLineLen = Math.max(...lines.map((l) => l.length), 1);
+  const maxWordLen = Math.max(
+    ...lines.flatMap((l) => l.split(/\s+/)).map((w) => w.length),
+    1
+  );
 
   if (size === 'board') {
     // Cartas muy largas (muchas líneas o muchos caracteres)
@@ -54,18 +58,21 @@ function getSpanishTextStyle(
     return { fontSize: 'clamp(9.5px, 0.82vw, 12.5px)', lineHeight: 1.12 };
   }
 
-  // Modo 'normal' (lupa)
+  // Modo 'normal' (lupa ampliada)
   if (size === 'normal') {
-    if (totalChars > 105 || lines.length >= 5 || maxLineLen > 28) {
-      return { fontSize: '13px', lineHeight: 1.15 };
+    if (totalChars > 115 || lines.length >= 5 || maxLineLen > 34) {
+      return { fontSize: '15.5px', lineHeight: 1.18 };
     }
-    if (totalChars > 75 || lines.length >= 4 || maxLineLen > 22) {
-      return { fontSize: '15.5px', lineHeight: 1.2 };
+    if (totalChars > 85 || lines.length >= 4 || maxLineLen > 28) {
+      return { fontSize: '17.5px', lineHeight: 1.2 };
     }
-    if (totalChars > 45) {
-      return { fontSize: '18px', lineHeight: 1.22 };
+    if (maxWordLen >= 13) {
+      return { fontSize: '18.5px', lineHeight: 1.22 };
     }
-    return { fontSize: '21px', lineHeight: 1.25 };
+    if (totalChars > 50) {
+      return { fontSize: '19.5px', lineHeight: 1.24 };
+    }
+    return { fontSize: '22px', lineHeight: 1.26 };
   }
 
   return {};
@@ -88,7 +95,7 @@ export function TorifudaCard({
       ? 'w-72 h-[23.5rem] sm:w-80 sm:h-[26rem]'
       : size === 'board'
       ? 'w-full h-full'
-      : 'w-44 h-60 sm:w-48 sm:h-64';
+      : 'w-52 h-[17.5rem] sm:w-56 sm:h-[19rem]';
 
   const frameClass =
     size === 'board'
@@ -203,7 +210,7 @@ export function TorifudaCard({
                     size === 'board'
                       ? 'w-full font-semibold text-stone-900 break-words hyphens-auto'
                       : size === 'normal'
-                      ? 'w-full font-semibold text-stone-900 break-words'
+                      ? 'w-full font-semibold text-stone-900'
                       : 'text-2xl sm:text-[27px] font-semibold leading-snug text-stone-900'
                   }
                 >
@@ -221,7 +228,7 @@ export function TorifudaCard({
                 {poem.shimoNoKu.romaji}
               </p>
             )}
-            <p className="text-[11px] italic text-stone-600 truncate">
+            <p className="text-[11px] italic text-stone-600 leading-tight">
               — {poem.author.name}
               {poem.author.nativeName ? ` (${poem.author.nativeName})` : ''}
             </p>

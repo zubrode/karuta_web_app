@@ -237,8 +237,7 @@ def generate_spanish_gemini_tts(client: genai.Client, poem: dict, out_path: Path
     else:
         prompt = (
             "Recita estos versos en español de España con tono elegante, sobrio y expresivo, "
-            "marcando suavemente la cadencia de cada verso sin exagerar ni alargar las palabras. "
-            "Haz una breve pausa entre la primera y la segunda estrofa:\n\n"
+            "marcando suavemente la cadencia de cada verso sin exagerar ni alargar las palabras:\n\n"
             f"{kami}\n\n{shimo}"
         )
 
