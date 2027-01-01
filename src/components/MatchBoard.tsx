@@ -30,8 +30,8 @@ const BOT_RANKS: BotRankConfig[] = [
   {
     rank: 'D',
     title: 'Clase D • Iniciado',
-    subtitle: 'Lectura tranquila (~7.5 s)',
-    baseReactionMs: 6400,
+    subtitle: 'Lectura tranquila (~7.6 s)',
+    baseReactionMs: 6525,
     perKimarijiUnitMs: 360,
     defenseBonus: 0.95,
     deadCardErrorRate: 0.18,
@@ -40,9 +40,9 @@ const BOT_RANKS: BotRankConfig[] = [
   {
     rank: 'C',
     title: 'Clase C • Intermedio',
-    subtitle: 'Ritmo cómodo y equilibrado (~5.8 s)',
-    baseReactionMs: 4900,
-    perKimarijiUnitMs: 310,
+    subtitle: 'Ritmo cómodo y equilibrado (~5.7 s)',
+    baseReactionMs: 4850,
+    perKimarijiUnitMs: 295,
     defenseBonus: 0.91,
     deadCardErrorRate: 0.12,
     badgeClass: 'bg-sky-800 text-sky-50',
@@ -50,9 +50,9 @@ const BOT_RANKS: BotRankConfig[] = [
   {
     rank: 'B',
     title: 'Clase B • Avanzado',
-    subtitle: 'Reconoce kimariji con soltura (~4.2 s)',
-    baseReactionMs: 3400,
-    perKimarijiUnitMs: 260,
+    subtitle: 'Reconoce kimariji con soltura (~3.9 s)',
+    baseReactionMs: 3175,
+    perKimarijiUnitMs: 235,
     defenseBonus: 0.87,
     deadCardErrorRate: 0.07,
     badgeClass: 'bg-amber-700 text-amber-50',
@@ -60,9 +60,9 @@ const BOT_RANKS: BotRankConfig[] = [
   {
     rank: 'A',
     title: 'Clase A • Maestro (Dan)',
-    subtitle: 'Desafío exigente (~3.0 s)',
-    baseReactionMs: 2300,
-    perKimarijiUnitMs: 220,
+    subtitle: 'Desafío exigente (~2.0 s)',
+    baseReactionMs: 1500,
+    perKimarijiUnitMs: 170,
     defenseBonus: 0.83,
     deadCardErrorRate: 0.03,
     badgeClass: 'bg-rose-800 text-rose-50',
@@ -277,6 +277,12 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     }
     setIsPlayingAudio(false);
     isPlayingAudioRef.current = false;
+  }, []);
+
+  const lowerAudioVolume = useCallback(() => {
+    if (audioRef.current) {
+      audioRef.current.volume = 0.28;
+    }
   }, []);
 
   useEffect(() => {
@@ -674,6 +680,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     showBanner(`Lectura ${idx + 1} • ¡Escucha con atención!`, 'neutral');
 
     const audio = new Audio(activePoem.audio.src);
+    audio.volume = 1;
     audioRef.current = audio;
     setIsPlayingAudio(true);
     isPlayingAudioRef.current = true;
@@ -742,7 +749,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
         if (roundResolvedRef.current) return;
         roundResolvedRef.current = true;
         setRoundResolved(true);
-        stopAudio();
+        lowerAudioVolume();
 
         const allInPlay = [...pCards, ...bCards];
         const randomMistakenCard =
@@ -787,7 +794,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     if (roundResolvedRef.current) return;
     roundResolvedRef.current = true;
     setRoundResolved(true);
-    stopAudio();
+    lowerAudioVolume();
     showBanner('El rival ha pulsado una carta...', 'warn');
 
     triggerCardFlash(targetPoem.id, 'red', () => {
@@ -873,7 +880,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     if (!activePoem) return;
 
     clearTimers();
-    stopAudio();
+    lowerAudioVolume();
     setRoundResolved(true);
     roundResolvedRef.current = true;
     showBanner('Comprobando carta pulsada...', 'neutral');
@@ -1183,7 +1190,6 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
   };
 
   const completeSendCard = (fromSlotIdx: number, sentPoem: Poem) => {
-    stopAudio();
     const nextPSlots = [...playerSlots];
     nextPSlots[fromSlotIdx] = null;
 
