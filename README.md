@@ -1,13 +1,13 @@
 # Karuta Dōjō 🎴
 
-Aplicación web interactiva para estudiar y jugar al **Kyōgi Karuta** (el tradicional juego de cartas poéticas japonés) con tres mazos temáticos: el clásico **Ogura Hyakunin Isshu** (japonés), una antología de **100 poemas clásicos en español** y una colección de **100 refranes populares** españoles.
+Aplicación web progresiva (**PWA**) interactiva para estudiar y jugar al **Kyōgi Karuta** (el tradicional juego de cartas poéticas japonés), diseñada para funcionar con fluidez tanto en **ordenador** como de forma **táctil en tablets y móviles**. Incluye tres mazos temáticos: el clásico **Ogura Hyakunin Isshu** (japonés), una antología de **100 poemas clásicos en español** y una colección de **100 refranes populares** españoles.
 
 ## ✨ Características principales
 
 ### 1. Tres mazos disponibles (300 cartas en total)
 - **🇯🇵 Mazo Japonés (*Hyakunin Isshu*):** 100 poemas tradicionales con disposición vertical de competición (3 columnas de 5 caracteres en hiragana), *kimariji*, *romaji*, traducción y recitado en audio.
 - **🇪🇸 Mazo Español (*Clásicos en Español*):** 100 estrofas clásicas con identificación de *kimariji*, tipografía adaptativa según la longitud del poema, contexto literario y recitado en audio.
-- **🪙 Mazo Refranes (*Sabiduría Popular*):** 100 refranes tradicionales, pícaros y castizos con estética dorada/ocre, significado popular, *kimariji* y recitado en audio.
+- **🪙 Mazo Refranes (*Sabiduría Popular*):** 100 refranes tradicionales, pícaros y castizos con estética dorada/ocre, significado popular, *kimariji* y recitado en audio (repertorio revisado y optimizado para una lectura más rítmica y fluida).
 
 ### 2. Modo Estudio (Sistema de Repetición Espaciada - SRS)
 Entrena la asociación entre el verso inicial (*Kami-no-ku* / inicio) y la carta del tablero (*Torifuda*) con un sistema de cajones tipo Anki:
@@ -28,8 +28,28 @@ Simulación fiel del reglamento y ritmo de una partida oficial en un tablero de 
   - Resolución obligatoria de cartas en juego: la ronda no avanza (ni aparece el botón de siguiente lectura) mientras la carta recitada siga en el tablero.
   - Reorganización táctica del campo (hasta 5 cambios por partida).
 - **Modal de aprendizaje tras cada punto:** cuando alguien se lleva una carta, se muestra en el centro sobre fondo semitransparente con su autor u origen, contexto/significado y posibilidad de girarla para ver ambas mitades antes de pulsar **«Continuar»**.
-- **Lupa de lectura y giro del rival:** vista previa ampliada al pasar el ratón y opción de girar el campo rival en las pausas.
+- **Lupa de lectura ampliada y giro del rival:**
+  - En **ordenador**: vista previa ampliada instantánea al pasar el ratón (*hover*).
+  - En **tablet / móvil**: vista previa mediante **pulsación larga (350 ms)** con cancelación segura al soltar o arrastrar para evitar *otetsuki* accidentales.
+  - Tipografía optimizada en la lupa y visualización completa de nombres de autores largos.
+  - Opción de girar el campo rival en las pausas.
+
+### 4. Experiencia Táctil e Instalación como App (PWA)
+- **Instalable en tablet y móvil:** configurada con `vite-plugin-pwa` en modo pantalla completa (`standalone`) y orientación horizontal (`landscape`), con iconos personalizados (`karuta192.png` y `karuta512.png`).
+- **Soporte offline:** caché de recursos estáticos y almacenamiento en caché bajo demanda para los audios (`karuta-audio-cache` con estrategia *CacheFirst*).
+- **Optimización táctil:** *Pointer Events* unificados para ratón, dedo y *stylus*, `viewport-fit=cover`, bloqueo de rebote de pantalla (`overscroll-behavior: none`) y eliminación del destello de pulsación en navegadores móviles.
 
 ## 🛠️ Tecnologías utilizadas
-- **Frontend:** React, TypeScript, Vite y Tailwind CSS.
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS y `vite-plugin-pwa` (Workbox).
 - **Audio y datos:** Scripts en Python (`scripts/build_karuta_data.py`) para la generación de recitados (Gemini TTS / `edge-tts`), cálculo de *kimariji* y estructuración de mazos en `src/data/decks/`.
+
+## 🚀 Instalación y uso local
+```bash
+# Instalar dependencias
+npm install
+
+# Arrancar en modo desarrollo (accesible desde tablet/móvil en la misma red Wi-Fi)
+npm run dev -- --host
+
+# Compilar para producción (genera también el manifest y Service Worker)
+npm run build

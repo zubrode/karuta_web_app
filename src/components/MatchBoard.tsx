@@ -185,6 +185,9 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
   const slotRefs = useRef<(HTMLDivElement | null)[]>([]);
   const dropZoneRef = useRef<HTMLDivElement | null>(null);
 
+  const longPressTimerRef = useRef<number | null>(null);
+  const longPressTriggeredRef = useRef<boolean>(false);
+
   const rearrangeRequestedRef = useRef<boolean>(false);
   const isPlayingAudioRef = useRef<boolean>(false);
   const roundResolvedRef = useRef<boolean>(false);
@@ -241,6 +244,13 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     phaseRef.current = phase;
   }, [phase]);
 
+  const cancelLongPress = useCallback(() => {
+    if (longPressTimerRef.current) {
+      window.clearTimeout(longPressTimerRef.current);
+      longPressTimerRef.current = null;
+    }
+  }, []);
+
   const clearTimers = useCallback(() => {
     if (botTimerRef.current) {
       window.clearTimeout(botTimerRef.current);
@@ -254,9 +264,10 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
       window.clearTimeout(rearrangeAlertTimerRef.current);
       rearrangeAlertTimerRef.current = null;
     }
+    cancelLongPress();
     setIsFlashing(false);
     setCardFlash(null);
-  }, []);
+  }, [cancelLongPress]);
 
   const stopAudio = useCallback(() => {
     if (audioRef.current) {
@@ -1137,7 +1148,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     setIsOverDropZone(false);
   };
 
-const pickSideWeightedBotEmptySlot = (slots: (Poem | null)[]): number => {
+  const pickSideWeightedBotEmptySlot = (slots: (Poem | null)[]): number => {
     const emptyIndices = slots
       .map((c, i) => (c === null ? i : -1))
       .filter((i) => i !== -1);
@@ -1284,19 +1295,57 @@ const pickSideWeightedBotEmptySlot = (slots: (Poem | null)[]): number => {
                   });
                 }
               }}
-              onMouseLeave={() => setHoveredPreview(null)}
+              onMouseLeave={() => {
+                cancelLongPress();
+                setHoveredPreview(null);
+              }}
               onClick={() => {
+                if (longPressTriggeredRef.current) {
+                  longPressTriggeredRef.current = false;
+                  return;
+                }
                 if (owner === 'player' && phase === 'draft' && pendingPlacementPoem) {
                   placePendingCardAtSlot(idx);
                 }
               }}
               onPointerDown={(e) => {
+                // Solo activamos pulsación larga en pantallas táctiles o lápiz (en ratón ya va con hover)
+                if (e.pointerType !== 'mouse' && !dragSource && !takenCardModal) {
+                  longPressTriggeredRef.current = false;
+                  const rect = e.currentTarget.getBoundingClientRect();
+                  cancelLongPress();
+                  longPressTimerRef.current = window.setTimeout(() => {
+                    longPressTriggeredRef.current = true;
+                    setHoveredPreview({ poem, rect });
+                  }, 350);
+                }
+
                 if (owner === 'player' && (canRearrangePlayer || phase === 'sending')) {
                   handleStartDragSlot(e, idx, poem);
                 }
               }}
-              onPointerMove={owner === 'player' ? handleBoardPointerMove : undefined}
-              onPointerUp={owner === 'player' ? handleBoardPointerUp : undefined}
+              onPointerMove={(e) => {
+                if (dragSource) {
+                  cancelLongPress();
+                }
+                if (owner === 'player') {
+                  handleBoardPointerMove(e);
+                }
+              }}
+              onPointerUp={(e) => {
+                cancelLongPress();
+                if (longPressTriggeredRef.current) {
+                  setHoveredPreview(null);
+                }
+                if (owner === 'player') {
+                  handleBoardPointerUp(e);
+                }
+              }}
+              onPointerCancel={() => {
+                cancelLongPress();
+                setHoveredPreview(null);
+                longPressTriggeredRef.current = false;
+              }}
               style={{
                 touchAction:
                   owner === 'player' && (canRearrangePlayer || phase === 'sending')
@@ -1332,7 +1381,13 @@ const pickSideWeightedBotEmptySlot = (slots: (Poem | null)[]): number => {
                 isHighlighted={highlightedId === poem.id || activeFlash !== null}
                 onClick={
                   phase === 'playing' && !roundResolved && !isFlashing && !takenCardModal
-                    ? (p) => handleCardTap(p, owner)
+                    ? (p) => {
+                        if (longPressTriggeredRef.current) {
+                          longPressTriggeredRef.current = false;
+                          return;
+                        }
+                        handleCardTap(p, owner);
+                      }
                     : undefined
                 }
               />
