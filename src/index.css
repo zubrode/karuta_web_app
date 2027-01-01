@@ -140,3 +140,14 @@ html {
     inset 0 0 0 1px #7a5914,
     0 6px 14px -3px rgba(0, 0, 0, 0.32);
 }
+
+/* Aviso automático en pantallas táctiles pequeñas/medianas en vertical */
+.rotate-overlay {
+  display: none;
+}
+
+@media (orientation: portrait) and (max-width: 1024px) {
+  .rotate-overlay {
+    display: flex;
+  }
+}

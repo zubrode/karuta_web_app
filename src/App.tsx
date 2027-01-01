@@ -73,6 +73,18 @@ const DECK_CATALOG: DeckCatalogItem[] = [
   },
 ];
 
+function RotateDeviceOverlay() {
+  return (
+    <div className="rotate-overlay fixed inset-0 z-[100] bg-[#d8cfa8] text-stone-900 flex-col items-center justify-center p-6 text-center gap-4">
+      <span className="text-6xl animate-pulse">📱↻</span>
+      <h2 className="font-es text-2xl font-bold">Gira tu dispositivo</h2>
+      <p className="text-sm text-stone-700 max-w-xs">
+        Karuta Dōjō se juega en horizontal para que el tablero de 3×16 cartas quepa cómodo y sea fácil de pulsar.
+      </p>
+    </div>
+  );
+}
+
 function App() {
   const [hasEntered, setHasEntered] = useState(false);
   const [activeDeck, setActiveDeck] = useState<DeckId | null>(null);
@@ -102,9 +114,33 @@ function App() {
     }
   }, [srsMap]);
 
+  // Intento de bloqueo automático en horizontal (Android / PWA instalada)
+  useEffect(() => {
+    const lockLandscape = () => {
+      const orientation = screen.orientation as ScreenOrientation & {
+        lock?: (orientation: string) => Promise<void>;
+      };
+      orientation?.lock?.('landscape').catch(() => {
+        // Silenciamos el error si el navegador o sistema no permiten bloquear la orientación
+      });
+    };
+
+    lockLandscape();
+    window.addEventListener('pointerdown', lockLandscape, { once: true });
+
+    return () => {
+      window.removeEventListener('pointerdown', lockLandscape);
+    };
+  }, []);
+
   // --- PANTALLA 0: PORTADA DEL DOJO ---
   if (!hasEntered) {
-    return <WelcomeScreen onEnter={() => setHasEntered(true)} />;
+    return (
+      <>
+        <WelcomeScreen onEnter={() => setHasEntered(true)} />
+        <RotateDeviceOverlay />
+      </>
+    );
   }
 
   const deckPoems = activeDeck ? allPoems.filter((p) => p.deck === activeDeck) : [];
@@ -301,6 +337,8 @@ function App() {
             </div>
           </div>
         </section>
+
+        <RotateDeviceOverlay />
       </main>
     );
   }
@@ -613,6 +651,8 @@ function App() {
           </div>
         </section>
       )}
+
+      <RotateDeviceOverlay />
     </main>
   );
 }
