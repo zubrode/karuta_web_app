@@ -29,7 +29,7 @@ export function WelcomeScreen({ onEnter }: WelcomeScreenProps) {
         {/* Título principal */}
         <div>
           <h1 className="font-es text-4xl sm:text-5xl font-black tracking-tight text-stone-900">
-            Karuta Dōjō
+            Karuta Dojo
           </h1>
           <p className="font-es text-sm sm:text-base italic text-stone-700 mt-1.5">
             Hyakunin Isshu, Poesía Clásica &amp; Refranero Español

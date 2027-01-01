@@ -11,8 +11,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['karuta_logo.svg', 'karuta192.png', 'karuta512.png'],
       manifest: {
-        name: 'Karuta Dōjō',
-        short_name: 'Karuta Dōjō',
+        name: 'Karuta Dojo',
+        short_name: 'Karuta Dojo',
         description: 'Estudia y juega al Kyōgi Karuta en español, japonés y refranes.',
         theme_color: '#d8cfa8',
         background_color: '#d8cfa8',
