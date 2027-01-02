@@ -34,7 +34,17 @@ Simulación fiel del reglamento y ritmo de una partida oficial en un tablero de 
   - Tipografía optimizada en la lupa y visualización completa de nombres de autores largos.
   - Opción de girar el campo rival en las pausas.
 
-### 4. Experiencia Táctil e Instalación como App (PWA)
+### 4. Modo Multijugador Local (2 Jugadores en la misma tablet)
+Enfrenta a dos jugadores cara a cara con la tablet colocada en horizontal entre ambos:
+- **Tableros enfrentados 3×16:** el campo del Jugador 2 está rotado 180° de forma nativa, con controles propios e independientes en su extremo.
+- **Rotación independiente y lupa orientada:** cada jugador puede activar **«Rotar tablero»** por su cuenta para leer las cartas del rival del derecho; la **lupa** respeta automáticamente la orientación exacta que tenía la carta al pulsarla.
+- **Confirmación de toque («¿Quién tocó primero?»):** al tocar una carta, se muestra un aviso enfrentado para asignar el punto o la falta (*otetsuki*) al jugador correspondiente.
+- **Cambios tácticos seguros (5 por jugador):** si un jugador solicita un cambio durante el recitado de una carta que **está en el tablero**, el sistema espera a que se resuelva la jugada (defensa, robo + envío o *otetsuki*) antes de abrir la fase de cambios.
+- **Confirmaciones dobles sincronizadas:**
+  - Tanto en el **modal de carta cogida** (*«Continuar»*) como en la franja central (**«Listo, siguiente lectura»**), ambos jugadores disponen de su propio botón y el juego espera a que los dos pulsen antes de avanzar.
+- **Fin de partida y revancha:** pantalla de **Victoria / Derrota** orientada hacia ambos jugadores con solicitud de **Revancha** y confirmación mediante botones **Sí / No** para el rival.
+
+### 5. Experiencia Táctil e Instalación como App (PWA)
 - **Instalable en tablet y móvil:** configurada con `vite-plugin-pwa` en modo pantalla completa (`standalone`) y orientación horizontal (`landscape`), con iconos personalizados (`karuta192.png` y `karuta512.png`).
 - **Soporte offline:** caché de recursos estáticos y almacenamiento en caché bajo demanda para los audios (`karuta-audio-cache` con estrategia *CacheFirst*).
 - **Optimización táctil:** *Pointer Events* unificados para ratón, dedo y *stylus*, `viewport-fit=cover`, bloqueo de rebote de pantalla (`overscroll-behavior: none`) y eliminación del destello de pulsación en navegadores móviles.

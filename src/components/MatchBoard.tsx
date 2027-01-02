@@ -116,6 +116,7 @@ interface MatchBoardProps {
 export function MatchBoard({ deck, poems }: MatchBoardProps) {
   const [botRank, setBotRank] = useState<BotRank>('C');
   const [cardsPerSide, setCardsPerSide] = useState<number>(25);
+  const [totalReadingCards, setTotalReadingCards] = useState<number>(poems.length);
   const [phase, setPhase] = useState<MatchPhase>('setup');
 
   // Fase de Draft (cartas esparcidas al azar)
@@ -147,6 +148,8 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
   const [hoveredPreview, setHoveredPreview] = useState<{
     poem: Poem;
     rect: DOMRect;
+    owner: 'player' | 'bot';
+    source: 'hover' | 'touch';
   } | null>(null);
   const [bannerMessage, setBannerMessage] = useState<string>('');
   const [bannerTone, setBannerTone] = useState<'neutral' | 'good' | 'bad' | 'warn'>('neutral');
@@ -501,12 +504,11 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     const bCards = finalBotSlots.filter((c): c is Poem => c !== null);
 
     const inPlayIds = new Set([...pCards, ...bCards].map((p) => p.id));
-    const deadCount = Math.max(4, Math.round(cardsPerSide * 0.4));
+    const maxDeadCards = Math.max(0, totalReadingCards - (pCards.length + bCards.length));
     const deadCards = shufflePoems(poems.filter((p) => !inPlayIds.has(p.id))).slice(
       0,
-      deadCount
+      maxDeadCards
     );
-
     const fullReadingOrder = shufflePoems([...pCards, ...bCards, ...deadCards]);
 
     setPlayerSlots(finalPlayerSlots);
@@ -689,29 +691,32 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
       setIsPlayingAudio(false);
       isPlayingAudioRef.current = false;
 
-      if (rearrangeRequestedRef.current && phaseRef.current === 'playing') {
-        setRoundResolved(true);
-        roundResolvedRef.current = true;
-        enterRearrangingPhase();
-        return;
-      }
+      const isInPlay =
+        pCards.some((c) => c.id === activePoem.id) ||
+        bCards.some((c) => c.id === activePoem.id);
 
       setRoundResolved((alreadyResolved) => {
         if (alreadyResolved) return true;
 
-        const isInPlay =
-          pCards.some((c) => c.id === activePoem.id) ||
-          bCards.some((c) => c.id === activePoem.id);
-
         if (!isInPlay) {
+          if (rearrangeRequestedRef.current && phaseRef.current === 'playing') {
+            roundResolvedRef.current = true;
+            enterRearrangingPhase();
+            return true;
+          }
           showBanner('Carta muerta (Karafuda) — Pulsa "Listo, siguiente lectura"', 'neutral');
           roundResolvedRef.current = true;
           return true;
         }
 
-        // Si la carta SÍ está en el tablero, no resolvemos la ronda todavía:
+        // Si la carta SÍ está en el tablero, no entramos al cambio todavía:
         // seguimos esperando a que la cojas tú o el rival.
-        showBanner('¡La carta está en el tablero! Cógela antes de que se la lleve el rival', 'warn');
+        showBanner(
+          rearrangeRequestedRef.current
+            ? '¡La carta está en el tablero! Cógela antes de hacer tu cambio'
+            : '¡La carta está en el tablero! Cógela antes de que se la lleve el rival',
+          'warn'
+        );
         roundResolvedRef.current = false;
         return false;
       });
@@ -1294,14 +1299,23 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
                   : undefined
               }
               onMouseEnter={(e) => {
-                if (!dragSource && !takenCardModal) {
-                  setHoveredPreview({
-                    poem,
-                    rect: e.currentTarget.getBoundingClientRect(),
+                if (!dragSource && !takenCardModal && !longPressTriggeredRef.current) {
+                  const rect = e.currentTarget.getBoundingClientRect();
+                  setHoveredPreview((prev) => {
+                    // Si ya está abierta en modo táctil (lupa en el lado opuesto), no la movemos
+                    if (prev?.source === 'touch') return prev;
+                    return {
+                      poem,
+                      rect,
+                      owner,
+                      source: 'hover',
+                    };
                   });
                 }
               }}
               onMouseLeave={() => {
+                // En táctil, el cierre lo controla onPointerUp / onPointerCancel
+                if (longPressTriggeredRef.current) return;
                 cancelLongPress();
                 setHoveredPreview(null);
               }}
@@ -1322,7 +1336,12 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
                   cancelLongPress();
                   longPressTimerRef.current = window.setTimeout(() => {
                     longPressTriggeredRef.current = true;
-                    setHoveredPreview({ poem, rect });
+                    setHoveredPreview({
+                      poem,
+                      rect,
+                      owner,
+                      source: 'touch',
+                    });
                   }, 350);
                 }
 
@@ -1428,7 +1447,9 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     );
   };
 
-  // Vista previa grande (lupa) centrada exactamente sobre la carta real
+  // Vista previa grande (lupa):
+  // - En ordenador (hover): centrada sobre la carta real.
+  // - En tablet/móvil (touch): centrada horizontalmente y en el lado opuesto al que se pulsa.
   const renderHoveredPreviewCard = () => {
     if (!hoveredPreview || dragSource || takenCardModal) return null;
 
@@ -1436,17 +1457,33 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
     const cardH = 256; // equivale a h-64 (size="normal")
     const margin = 12;
 
-    const centerX = hoveredPreview.rect.left + hoveredPreview.rect.width / 2;
-    const centerY = hoveredPreview.rect.top + hoveredPreview.rect.height / 2;
+    let left: number;
+    let top: number;
 
-    const left = Math.max(
-      margin,
-      Math.min(window.innerWidth - cardW - margin, centerX - cardW / 2)
-    );
-    const top = Math.max(
-      margin,
-      Math.min(window.innerHeight - cardH - margin, centerY - cardH / 2)
-    );
+    if (hoveredPreview.source === 'touch') {
+      left = (window.innerWidth - cardW) / 2;
+      // Si pulsas tu carta (abajo), se muestra en el lado del rival (arriba) y viceversa
+      const targetCenterY =
+        hoveredPreview.owner === 'player'
+          ? window.innerHeight * 0.28
+          : window.innerHeight * 0.72;
+      top = Math.max(
+        margin,
+        Math.min(window.innerHeight - cardH - margin, targetCenterY - cardH / 2)
+      );
+    } else {
+      const centerX = hoveredPreview.rect.left + hoveredPreview.rect.width / 2;
+      const centerY = hoveredPreview.rect.top + hoveredPreview.rect.height / 2;
+
+      left = Math.max(
+        margin,
+        Math.min(window.innerWidth - cardW - margin, centerX - cardW / 2)
+      );
+      top = Math.max(
+        margin,
+        Math.min(window.innerHeight - cardH - margin, centerY - cardH / 2)
+      );
+    }
 
     return (
       <div
@@ -1676,7 +1713,13 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
                   <button
                     key={count}
                     type="button"
-                    onClick={() => setCardsPerSide(count)}
+                    onClick={() => {
+                      setCardsPerSide(count);
+                      const minTotal = count * 2;
+                      if (totalReadingCards < minTotal) {
+                        setTotalReadingCards(Math.min(poems.length, minTotal));
+                      }
+                    }}
                     className={`py-2 rounded-xl border-2 text-xs sm:text-sm font-bold transition cursor-pointer ${
                       selected
                         ? 'border-stone-900 bg-stone-900 text-amber-50'
@@ -1688,6 +1731,41 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
                 );
               })}
             </div>
+          </div>
+
+          <div>
+            <span className="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-2">
+              Cartas totales en el mazo (incluye muertas / karafuda)
+            </span>
+            <div className="grid grid-cols-5 gap-1.5 sm:gap-2">
+              {[12, 20, 40, 60, poems.length]
+                .filter((val, idx, arr) => arr.indexOf(val) === idx && val <= poems.length)
+                .map((total) => {
+                  const minRequired = cardsPerSide * 2;
+                  const disabled = total < minRequired;
+                  const selected = totalReadingCards === total;
+                  return (
+                    <button
+                      key={total}
+                      type="button"
+                      disabled={disabled}
+                      onClick={() => setTotalReadingCards(total)}
+                      className={`py-2 rounded-xl border-2 text-xs sm:text-sm font-bold transition ${
+                        disabled
+                          ? 'border-stone-200 bg-stone-100 text-stone-400 cursor-not-allowed'
+                          : selected
+                          ? 'border-stone-900 bg-stone-900 text-amber-50 cursor-pointer'
+                          : 'border-stone-300 bg-white/80 text-stone-800 hover:border-stone-400 cursor-pointer'
+                      }`}
+                    >
+                      {total}
+                    </button>
+                  );
+                })}
+            </div>
+            <p className="text-[11px] text-stone-500 mt-1">
+              {cardsPerSide * 2} en juego + {Math.max(0, totalReadingCards - cardsPerSide * 2)} cartas muertas (karafuda).
+            </p>
           </div>
 
           <button
@@ -1842,7 +1920,7 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
         </div>
 
         <div
-          className={`px-3 py-1 rounded-lg text-xs sm:text-sm font-bold text-center truncate max-w-[42%] ${
+          className={`px-3 py-1 rounded-lg text-xs sm:text-sm font-bold text-center truncate max-w-[46%] flex items-center justify-center gap-2 ${
             bannerTone === 'good'
               ? 'bg-emerald-800 text-white'
               : bannerTone === 'bad'
@@ -1852,7 +1930,12 @@ export function MatchBoard({ deck, poems }: MatchBoardProps) {
               : 'bg-stone-200/80 text-stone-900'
           }`}
         >
-          {bannerMessage}
+          {readingDeck.length > 0 && phase !== 'memorize' && (
+            <span className="px-1.5 py-0.5 rounded bg-black/15 text-[11px] font-extrabold shrink-0">
+              {readingIndex + 1}/{readingDeck.length}
+            </span>
+          )}
+          <span className="truncate">{bannerMessage}</span>
         </div>
 
         <div className="flex items-center gap-1.5 shrink-0">

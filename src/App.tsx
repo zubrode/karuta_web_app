@@ -3,6 +3,7 @@ import { allPoems } from './data/decks';
 import type { DeckId } from './types/karuta';
 import { StudyFlashcard, type AnkiRating } from './components/StudyFlashcard';
 import { MatchBoard } from './components/MatchBoard';
+import { LocalMatchBoard } from './components/LocalMatchBoard';
 import { WelcomeScreen } from './components/WelcomeScreen';
 import {
   type CardSRSData,
@@ -91,6 +92,7 @@ function App() {
   const [appSection, setAppSection] = useState<AppSection>('home');
   const [studyMode, setStudyMode] = useState<StudyMode | null>(null);
   const [selectedLevel, setSelectedLevel] = useState<AnkiRating>(1);
+  const [matchMode, setMatchMode] = useState<'bot' | 'local' | null>(null);
 
   const [sessionQueue, setSessionQueue] = useState<string[]>([]);
   const [sessionHardCounts, setSessionHardCounts] = useState<Record<string, number>>({});
@@ -162,6 +164,7 @@ function App() {
     setActiveDeck(deckId);
     setAppSection('home');
     setStudyMode(null);
+    setMatchMode(null);
   };
 
   const startSession = (mode: StudyMode, level?: AnkiRating) => {
@@ -355,11 +358,18 @@ function App() {
         onClick: () => setStudyMode(null),
       };
     }
+    if (appSection === 'match' && matchMode !== null) {
+      return {
+        label: '← Partida',
+        onClick: () => setMatchMode(null),
+      };
+    }
     if (appSection === 'study' || appSection === 'match') {
       return {
         label: '← Modalidades',
         onClick: () => {
           setStudyMode(null);
+          setMatchMode(null);
           setAppSection('home');
         },
       };
@@ -368,6 +378,7 @@ function App() {
       label: '← Mazos',
       onClick: () => {
         setStudyMode(null);
+        setMatchMode(null);
         setAppSection('home');
         setActiveDeck(null);
       },
@@ -402,7 +413,11 @@ function App() {
               {appSection === 'home' &&
                 `Entrenamiento y competición (${currentDeckMeta.title})`}
               {appSection === 'match' &&
-                `Kyōgi Karuta • ${currentDeckMeta.title}`}
+                (matchMode === null
+                  ? `Elige tipo de partida • ${currentDeckMeta.title}`
+                  : matchMode === 'bot'
+                  ? `Contra Bot (IA) • ${currentDeckMeta.title}`
+                  : `Multijugador Local • ${currentDeckMeta.title}`)}
               {appSection === 'study' &&
                 studyMode === null &&
                 `${currentDeckMeta.title} (${deckPoems.length} cartas)`}
@@ -425,6 +440,7 @@ function App() {
             type="button"
             onClick={() => {
               setStudyMode(null);
+              setMatchMode(null);
               setAppSection('home');
               setActiveDeck(null);
             }}
@@ -491,21 +507,24 @@ function App() {
 
               <button
                 type="button"
-                onClick={() => setAppSection('match')}
+                onClick={() => {
+                  setMatchMode(null);
+                  setAppSection('match');
+                }}
                 className="group p-6 sm:p-7 rounded-2xl border-2 border-stone-400/60 hover:border-stone-900 bg-amber-950/5 text-left transition-all cursor-pointer shadow-md hover:shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4"
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
                     <span className="text-4xl">⚔️</span>
                     <span className="px-3 py-1 rounded-full text-xs font-bold bg-stone-900 text-amber-100">
-                      Clases E → A • Tablero 3×16
+                      IA o Local • 3×16
                     </span>
                   </div>
                   <h3 className="font-es text-2xl sm:text-3xl font-bold text-stone-900">
                     Modo Partida
                   </h3>
                   <p className="text-xs sm:text-sm text-stone-600 mt-1.5 leading-relaxed">
-                    Elige cartas boca abajo, organiza tu tablero oficial de 3×16, compite contra 5 rangos de rival y gestiona tus cambios.
+                    Elige cartas boca abajo, organiza tu tablero oficial de 3×16 y compite contra el bot o en modo local para 2 jugadores.
                   </p>
                 </div>
 
@@ -517,7 +536,57 @@ function App() {
           </div>
         </section>
       ) : appSection === 'match' ? (
-        <MatchBoard key={activeDeck} deck={activeDeck} poems={deckPoems} />
+        matchMode === null ? (
+          <section className="flex-1 flex items-center justify-center px-4">
+            <div className="w-full max-w-2xl bg-[#fcf8ee]/95 backdrop-blur-sm rounded-3xl border-2 border-stone-400/40 shadow-2xl p-6 sm:p-10 flex flex-col gap-6">
+              <div className="text-center">
+                <h2 className="font-es text-3xl font-bold text-stone-900">
+                  Elige el tipo de partida
+                </h2>
+                <p className="text-xs sm:text-sm text-stone-600 mt-1.5">
+                  Compite en solitario contra la IA o comparte la pantalla con otro jugador.
+                </p>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <button
+                  type="button"
+                  onClick={() => setMatchMode('bot')}
+                  className="p-6 rounded-2xl border-2 border-stone-400/60 hover:border-stone-900 bg-amber-950/5 text-left transition cursor-pointer shadow-md hover:-translate-y-0.5 flex flex-col gap-2"
+                >
+                  <span className="text-4xl">🤖</span>
+                  <h3 className="font-es text-2xl font-bold text-stone-900">
+                    Contra Bot (IA)
+                  </h3>
+                  <p className="text-xs text-stone-600">
+                    5 niveles de dificultad (Clases E → A) con tiempos de reacción realistas.
+                  </p>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setMatchMode('local')}
+                  className="p-6 rounded-2xl border-2 border-stone-400/60 hover:border-emerald-800 bg-emerald-950/5 text-left transition cursor-pointer shadow-md hover:-translate-y-0.5 flex flex-col gap-2"
+                >
+                  <span className="text-4xl">👥</span>
+                  <h3 className="font-es text-2xl font-bold text-stone-900">
+                    Multijugador Local
+                  </h3>
+                  <p className="text-xs text-stone-600">
+                    2 jugadores cara a cara en la misma tablet, con rotación y cambios independientes.
+                  </p>
+                </button>
+              </div>
+            </div>
+          </section>
+        ) : matchMode === 'bot' ? (
+          <MatchBoard key={activeDeck} deck={activeDeck} poems={deckPoems} />
+        ) : (
+          <LocalMatchBoard
+            key={`${activeDeck}-local`}
+            deck={activeDeck}
+            poems={deckPoems}
+            onExit={() => setMatchMode(null)}
+          />
+        )
       ) : studyMode === null ? (
         <section className="flex-1 flex items-center justify-center px-4">
           <div className="w-full max-w-xl bg-[#fcf8ee]/95 backdrop-blur-sm rounded-2xl border-2 border-stone-400/40 shadow-xl p-6 sm:p-8 flex flex-col gap-5">
